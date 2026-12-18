@@ -1,0 +1,27 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+% Section 3.2. Rows give the exceptions from U, the eligible holders
+% for reader 1, and the largest gap. V contributes 3,8,13 in both rows.
+\def\firstpos{4}
+\def\lastpos{8}
+\newcommand{\rowdata}[4]{%
+  \node at (32,#1) {$\{#2\}$};
+  \foreach \id in {0,...,14}
+    \draw[black!65,line width=.6pt,fill=white] (78+17*\id,#1) circle[radius=3.1pt];
+  \foreach \id in {#3}
+    \fill (78+17*\id,#1) circle[radius=3.9pt];
+  \node at (342,#1) {$#4$};}
+\begin{document}
+\begin{tikzpicture}[x=1pt,y=1pt,font=\small]
+  \path[fill=black!9,draw=black!65,line width=.55pt]
+    (78+17*\firstpos-8.5,-11) rectangle (78+17*\lastpos+8.5,56);
+  \node[font=\small\itshape] at (32,46) {From $U$};
+  \node at (342,46) {$\ell_1$};
+  \foreach \id in {0,...,14}
+    \node[font=\small\sffamily] at (78+17*\id,46) {\id};
+  \draw[black!60,line width=.5pt] (0,35)--(354,35);
+  \rowdata{22}{0,10,11}{0,3,9,11,13}{6}
+  \rowdata{0}{0,5,10}{0,3,5,9,13}{4}
+\end{tikzpicture}
+\end{document}

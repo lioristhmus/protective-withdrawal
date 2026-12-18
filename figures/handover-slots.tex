@@ -1,0 +1,35 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+% Appendix B.1. Each shift has two slots. A merged cell is a handover.
+\newcommand{\shift}[3]{%
+  \node at (6,#1) {$#2$};
+  \begin{scope}[shift={(17,#1)}]
+    #3
+    \draw[line width=.5pt] (0,-9) rectangle (90,9);
+  \end{scope}}
+\newcommand{\splitshift}[1]{%
+  \fill[black!9] (0,-9) rectangle (45,9);
+  \draw (45,-9)--(45,9);
+  \node at (22.5,0) {new};
+  \node at (67.5,0) {#1};}
+\newcommand{\normal}{\splitshift{own}}
+\newcommand{\twonew}{\fill[black!9] (45,-9) rectangle (90,9);\splitshift{new}}
+\newcommand{\handover}[1]{%
+  \fill[black!76] (0,-9) rectangle (90,9);
+  \node[text=white] at (45,0) {$#1$'s check};}
+\newcommand{\roster}[6]{%
+  \begin{scope}[shift={(#1,0)}]
+    \node[font=\small\bfseries] at (62,63) {\strut #2};
+    \shift{42}{A}{#3}
+    \shift{21}{B}{#4}
+    \shift{0}{C}{#5}
+    \node at (62,-23) {#6 new claims};
+  \end{scope}}
+\begin{document}
+\begin{tikzpicture}[x=1pt,y=1pt,font=\small]
+  \roster{0}{Ordinary date}{\normal}{\normal}{\normal}{3}
+  \roster{121}{Low date}{\handover{B}}{\normal}{\normal}{2}
+  \roster{242}{Double date}{\twonew}{\handover{A}}{\normal}{3}
+\end{tikzpicture}
+\end{document}

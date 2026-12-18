@@ -1,0 +1,499 @@
+[
+  {
+    "id": "AGMAIOct2026",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Advisory Group on Mathematics and Artificial Intelligence"
+      }
+    ],
+    "title": "Disadvantages of designating mathematicians for AI output releases",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          25
+        ]
+      ]
+    },
+    "URL": "https://agmai.org/",
+    "genre": "See “Denied agency” and “Borrowed reputation”"
+  },
+  {
+    "id": "AGMAI2026",
+    "type": "webpage",
+    "author": [
+      {
+        "literal": "Advisory Group on Mathematics and Artificial Intelligence"
+      }
+    ],
+    "title": "On transparency and accountability for results obtained with internal models",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "URL": "https://agmai.org/"
+  },
+  {
+    "id": "AkerlofKranton2005",
+    "type": "article-journal",
+    "title": "Identity and the economics of organizations",
+    "author": [
+      {
+        "family": "Akerlof",
+        "given": "George A."
+      },
+      {
+        "family": "Kranton",
+        "given": "Rachel E."
+      }
+    ],
+    "container-title": "Journal of Economic Perspectives",
+    "issued": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    },
+    "volume": "19",
+    "page": "9-32",
+    "issue": "1",
+    "DOI": "10.1257/0895330053147930"
+  },
+  {
+    "id": "AlpogeQuadrics2024",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Alpöge",
+        "given": "Levent"
+      }
+    ],
+    "title": "Quadrics in arithmetic statistics",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          14
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2110.03947v2",
+    "genre": "Author’s comments"
+  },
+  {
+    "id": "AlpogeRemark2026",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Alpöge",
+        "given": "Levent"
+      }
+    ],
+    "title": "Note accompanying the Riemann hypothesis announcement",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          20
+        ]
+      ]
+    },
+    "URL": "https://alpo.ge/remark.pdf",
+    "genre": "Untitled note, 4 pp., dated by the announcement"
+  },
+  {
+    "id": "AlpogeReply2026",
+    "type": "post",
+    "author": [
+      {
+        "family": "Alpöge",
+        "given": "Levent"
+      }
+    ],
+    "title": "Reply to Daniel Litt on the replacement of names",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "URL": "https://x.com/__alpoge__/status/2132615618272886987",
+    "container-title": "X, 23:16 UTC"
+  },
+  {
+    "id": "BernheimWhinston1986",
+    "type": "article-journal",
+    "title": "Common agency",
+    "author": [
+      {
+        "family": "Bernheim",
+        "given": "B. Douglas"
+      },
+      {
+        "family": "Whinston",
+        "given": "Michael D."
+      }
+    ],
+    "container-title": "Econometrica",
+    "issued": {
+      "date-parts": [
+        [
+          1986
+        ]
+      ]
+    },
+    "volume": "54",
+    "page": "923-942",
+    "issue": "4",
+    "URL": "https://bernheim.people.stanford.edu/publications/common-agency"
+  },
+  {
+    "id": "BrazdilKiefer2012",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Brázdil",
+        "given": "Tomáš"
+      },
+      {
+        "family": "Kiefer",
+        "given": "Stefan"
+      }
+    ],
+    "title": "Stabilization of branching queueing networks",
+    "container-title": "29th International Symposium on Theoretical Aspects of Computer Science (STACS 2012)",
+    "collection-title": "Leibniz International Proceedings in Informatics",
+    "volume": 14,
+    "page": "507-518",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "DOI": "10.4230/LIPIcs.STACS.2012.507"
+  },
+  {
+    "id": "Diekmann1985",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Diekmann",
+        "given": "Andreas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1985
+        ]
+      ]
+    },
+    "title": "Volunteer's dilemma",
+    "container-title": "Journal of Conflict Resolution",
+    "volume": "29",
+    "issue": "4",
+    "page": "605-610",
+    "DOI": "10.1177/0022002785029004003"
+  },
+  {
+    "id": "DughmiGhosh2011",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Dughmi",
+        "given": "Shaddin"
+      },
+      {
+        "family": "Ghosh",
+        "given": "Arpita"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "title": "Truthful assignment without money",
+    "URL": "https://arxiv.org/abs/1001.0436v5"
+  },
+  {
+    "id": "Gamburd2026",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Gamburd",
+        "given": "Alexander"
+      }
+    ],
+    "title": "Comment on the appeal by Álvaro Lozano-Robledo",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    },
+    "URL": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/comment-page-1/",
+    "container-title": "Comment 9, Proofs and Prompts"
+  },
+  {
+    "id": "Guo2023",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Guo",
+        "given": "Mingyu"
+      },
+      {
+        "family": "Goel",
+        "given": "Diksha"
+      },
+      {
+        "family": "Wang",
+        "given": "Guanhua"
+      },
+      {
+        "family": "Yang",
+        "given": "Yong"
+      },
+      {
+        "family": "Babar",
+        "given": "Muhammad Ali"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "title": "Cost sharing public project with minimum release delay",
+    "URL": "https://arxiv.org/abs/2305.11657"
+  },
+  {
+    "id": "Kakaes2026",
+    "type": "article-magazine",
+    "author": [
+      {
+        "family": "Kakaes",
+        "given": "Konstantin"
+      }
+    ],
+    "title": "Among a new set of huge AI-generated proofs, evidence of intentional obfuscation",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          17
+        ]
+      ]
+    },
+    "URL": "https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/",
+    "container-title": "Quanta Magazine"
+  },
+  {
+    "id": "Kuszmaul2022",
+    "type": "paper-conference",
+    "author": [
+      {
+        "family": "Kuszmaul",
+        "given": "John"
+      }
+    ],
+    "title": "Bamboo trimming revisited: Simple algorithms can do well too",
+    "container-title": "Proceedings of the 34th ACM Symposium on Parallelism in Algorithms and Architectures",
+    "page": "411-417",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "DOI": "10.1145/3490148.3538580"
+  },
+  {
+    "id": "LittReply2026",
+    "type": "post",
+    "author": [
+      {
+        "family": "Litt",
+        "given": "Daniel"
+      }
+    ],
+    "title": "Reply to Levent Alpöge on understanding the proofs",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "URL": "https://x.com/littmath/status/2132617439779475817",
+    "container-title": "X, 23:23 UTC"
+  },
+  {
+    "id": "LittFollow2026",
+    "type": "post",
+    "author": [
+      {
+        "family": "Litt",
+        "given": "Daniel"
+      }
+    ],
+    "title": "Subsequent comment on the circulation of the criticism",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "URL": "https://x.com/littmath/status/2132879875849494903",
+    "container-title": "X"
+  },
+  {
+    "id": "Lozano2026",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Lozano-Robledo",
+        "given": "Álvaro"
+      }
+    ],
+    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    },
+    "URL": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+    "container-title": "Proofs and Prompts"
+  },
+  {
+    "id": "Mendoza2026",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Mendoza-Cadena",
+        "given": "Mirabel"
+      },
+      {
+        "family": "Merino",
+        "given": "Arturo"
+      },
+      {
+        "family": "Nielsen",
+        "given": "Mads Anker"
+      },
+      {
+        "family": "Schewior",
+        "given": "Kevin"
+      }
+    ],
+    "title": "Combinatorial perpetual scheduling: Existence and computation of low-height schedules",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2602.11826v2"
+  },
+  {
+    "id": "Sahai2026",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Sahai",
+        "given": "Amit"
+      }
+    ],
+    "title": "We’re gonna need a lot more mathematicians",
+    "container-title": "Guest post on Terence Tao’s What’s New",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          24
+        ]
+      ]
+    },
+    "URL": "https://terrytao.wordpress.com/2026/09/24/were-gonna-need-a-lot-more-mathematicians/"
+  },
+  {
+    "id": "Sutherland2026",
+    "type": "webpage",
+    "author": [
+      {
+        "family": "Sutherland",
+        "given": "Andrew"
+      }
+    ],
+    "title": "Verification of the Alpöge–Anonymous–Claude Lean proofs",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          16
+        ]
+      ]
+    },
+    "URL": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+    "genre": "MIT, readable edition, updated at 16:08 UTC"
+  },
+  {
+    "id": "Zhang2026",
+    "type": "manuscript",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Robin"
+      }
+    ],
+    "title": "A preliminary note on Alpöge's proposed proof of the generalized Riemann hypothesis",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          22
+        ]
+      ]
+    },
+    "URL": "https://www.ihes.fr/~rzhang/files/GRH%20note.pdf",
+    "genre": "Opening statement, pp. 1–2"
+  }
+]

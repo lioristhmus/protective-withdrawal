@@ -1,0 +1,15 @@
+Copyright 2026 Lior Isthmus
+
+The paper in Markdown, LaTeX and PDF, all figures including their TikZ
+sources, the bibliography, citation metadata, documentation, reported
+results and checksums are licensed under Creative Commons Attribution
+4.0 International (CC BY 4.0). See LICENSE-CC-BY-4.0.txt.
+https://creativecommons.org/licenses/by/4.0/
+
+The Python verification programs verify-recovery.py, verify-pools.py and
+verify-figures.py, the command examples in VERIFICATION.md and the
+.gitignore file are licensed under the Apache License, Version 2.0.
+See LICENSE-APACHE-2.0.
+
+These grants apply to the author's contributions. Third-party quotations
+and cited works retain their own terms.

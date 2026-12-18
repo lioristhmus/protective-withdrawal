@@ -1,0 +1,55 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usetikzlibrary{shapes.geometric}
+% Section 3.1. The three lists give A_1 in clockwise order from position 0.
+\def\membersU{0,1,5,6,10,11}
+\def\membersV{2,3,7,8,12,13}
+\def\outside{4,9,14}
+\def\requester{1}
+\newcommand{\drawgroup}[3]{%
+  \foreach \id in #2 {
+    \ifcsname chosen#1x\id\endcsname
+      \node[#3,hit] at ({90-24*\id}:47pt) {\id};
+    \else
+      \node[#3] at ({90-24*\id}:47pt) {\id};
+    \fi
+  }}
+\newcommand{\panel}[5]{%
+  \begin{scope}[shift={(#1,0)}]
+    \node[font=\small\bfseries] at (0,68) {#2};
+    \draw[black!55,line width=.55pt] (0,0) circle[radius=47pt];
+    \foreach \id in {#3} {%
+      \expandafter\gdef\csname chosen#1x\id\endcsname{1}}
+    \drawgroup{#1}{\membersU}{memberU}
+    \drawgroup{#1}{\membersV}{memberV}
+    \drawgroup{#1}{\outside}{other}
+    \draw[line width=.8pt] ({90-24*\requester}:47pt) circle[radius=8.5pt];
+    \node at (0,6) {$|A_1|=#4$};
+    \node at (0,-7) {$B^*=#5$};
+  \end{scope}}
+\begin{document}
+\begin{tikzpicture}[x=1pt,y=1pt,font=\small,
+  reader/.style={draw=black!75,line width=.55pt,fill=white,inner sep=0pt,
+               minimum size=13pt,font=\fontsize{8.5}{9}\selectfont\sffamily},
+  memberU/.style={reader,circle},memberV/.style={reader,rectangle},
+  other/.style={reader,diamond,minimum size=18.5pt},
+  hit/.style={draw=black,fill=black,text=white}]
+  \panel{0}{Neither rule}{0,3,5,7,9,11,13}{7}{29}
+  \panel{122}{$U$ alone}{3,7,9,13}{4}{29}
+  \panel{244}{Both rules}{9}{1}{\infty}
+  \begin{scope}[xshift=13pt,yshift=-76pt]
+    \node[memberU] at (-40,0) {};
+    \node[right] at (-32,0) {$U$};
+    \node[memberV] at (0,0) {};
+    \node[right] at (8,0) {$V$};
+    \node[other] at (42,0) {};
+    \node[right] at (52,0) {Outside};
+    \node[memberU] at (111,0) {1};
+    \draw[line width=.8pt] (111,0) circle[radius=8.5pt];
+    \node[right] at (121,0) {Requester};
+    \node[memberU,hit] at (190,0) {};
+    \node[right] at (198,0) {Eligible holder};
+  \end{scope}
+\end{tikzpicture}
+\end{document}
