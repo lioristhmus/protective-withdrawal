@@ -1,0 +1,10 @@
+Copyright 2026 Lior Isthmus
+
+The Lean and Python sources, Lake files, .gitignore, Comparator configuration
+and formalization metadata in this directory are licensed under the Apache
+License, Version 2.0. See ../LICENSE-APACHE-2.0.
+
+The accompanying text, diagrams, reports and checksums are licensed under
+Creative Commons Attribution 4.0 International. See ../LICENSE-CC-BY-4.0.txt.
+
+The dependencies retain their own licenses.

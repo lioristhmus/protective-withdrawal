@@ -11,5 +11,9 @@ verify-figures.py, the command examples in VERIFICATION.md and the
 .gitignore file are licensed under the Apache License, Version 2.0.
 See LICENSE-APACHE-2.0.
 
+For files under lean/, see lean/LICENSE for the scope of the same two
+licenses. The Lean sources and formalization metadata use Apache 2.0.
+The proof guide and other accompanying text use CC BY 4.0.
+
 These grants apply to the author's contributions. Third-party quotations
 and cited works retain their own terms.

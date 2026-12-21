@@ -1,0 +1,848 @@
+version: "v0.4"
+project:
+  name: "Eligibility and recurring relief on an odd cycle"
+  description: "On a cycle of 2k + 1 readers with k ≥ 1, a coordinator must grant immediate breaks while keeping every load bounded. Each authorized holder puts the requester on break. Theorem 3.1 gives two tests. When requests are at least g rounds apart (g ≥ 3), finite capacity is possible exactly when g times the number of authorized holders is at least 2k + 1 for every potential requester. When all readers may request breaks, the lower bound of 4k + 1 is attained exactly when every clockwise window of g positions meets every reader’s authorized set. The proof gives a capacity bound of 4k(k + 1) whenever the count test holds. The companion library also treats recovery, commitment, delayed protection and follow-up deadlines. Only Theorem 3.1 is selected for comparison."
+  authors:
+    - "Lior Isthmus"
+  responsible_maintainers:
+    - "Lior Isthmus"
+  license: "Apache-2.0"
+classification:
+  arxiv:
+    - "math.CO"
+    - "math.OC"
+  msc2020:
+    - "90B35"
+    - "68W27"
+sources:
+  -
+    title: "When Protection Requires Withdrawal"
+    authors:
+      - "Lior Isthmus"
+    id: "https://github.com/lioristhmus/protective-withdrawal/blob/c46cc513720dff00a2daa8a61ed858d044b280c9/protective-withdrawal-v1.0.md"
+    type: "paper"
+    location: "Version 1.0, Sections 2, 2.1, 3 and 3.2, Theorem 3.1"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+    note: "The source author directed this project and confirmed the scope of the formal statement. The comparator target is the scheduling result. The paper gives the model and a proof. The wider library also treats Sections 4–6 and Appendices A–D."
+related_formalizations:
+  -
+    id: "https://github.com/TauCetiProject/TauCeti/blob/2dff457a7e804ea7005581a0250ae2bf38c2f644/TauCeti/GameTheory/PureNash.lean"
+    relationship: "other"
+    note: "The criterion isPureNashEquilibrium_univ_iff for unilateral deviations informed the game model in the companion library. No Tau Ceti source is imported or copied. The scheduling theorem does not require a Nash equilibrium hypothesis."
+status:
+  scope: "The only Comparator target is ProtectiveWithdrawal.Cards.recurring_relief in Solution.lean, proved by ProtectiveWithdrawal.Cards.C_eligibility. The separate Challenge.lean contains one deliberate placeholder. Its definitions and statement can be read without the project library. The companion library proves the mathematical results and worked examples of When Protection Requires Withdrawal, v1.0, in the ordinary logic of Lean and Mathlib. The two open questions, the narrative and the historical account are outside the formal claims."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "Classical.choice"
+    - "Quot.sound"
+    - "propext"
+  main_results:
+    -
+      name: "ProtectiveWithdrawal.Cards.recurring_relief"
+      declaration: "ProtectiveWithdrawal.Cards.recurring_relief"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_public_model"
+      declaration: "ProtectiveWithdrawal.Cards.C_public_model"
+      statement: "On each odd directed cycle of size 2k+1 with k positive and an allowance larger than one half, characterize the daily equilibria for any fixed offer and count breaks and covered shifts in safe rosters. For arbitrary work sequences the loads from zero equal the attained maximum over suffixes. With no requests, one sequence of offers, equilibrium rosters and corresponding loads respects a real bound B for all times and all readers if and only if 2k ≤ B. This statement does not concern the feasibility of a requested break."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_public_model.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_even"
+      declaration: "ProtectiveWithdrawal.Cards.C_even"
+      statement: "On a cycle of length 2k with k positive, a single alternating assignment covers every check and permits no profitable unilateral deviation without an allowance."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_even.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_eligibility"
+      declaration: "ProtectiveWithdrawal.Cards.C_eligibility"
+      statement: "Theorem 3.1. For every permitted set of requesters a finite capacity is feasible precisely when g times the number of authorized holders is at least 2k+1 for each such reader. Whenever feasible, a minimum exists and is at most 4k(k+1). With all readers allowed to ask the minimum is at least 4k+1, and it equals 4k+1 precisely when each clockwise window of g positions meets the authorized set of every reader."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_eligibility.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_fifteen"
+      declaration: "ProtectiveWithdrawal.Cards.C_fifteen"
+      statement: "All four departmental regimes, the spacing and single-request guarantees, and the 30 and 3 minimum repairs are obtained for the fifteen readers."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_fifteen.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_exchange"
+      declaration: "ProtectiveWithdrawal.Cards.C_exchange"
+      statement: "In Figure 2, each list gives reader 1 five eligible holders. The largest gaps are six and four, respectively. The first minimum is finite but above 29 and the second is 29."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_exchange.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_recovery"
+      declaration: "ProtectiveWithdrawal.Cards.C_recovery"
+      statement: "With five-round spacing and both departmental restrictions, a finite capacity for recovery R at least 8 exists exactly when R is at least 10.5. The least capacity is attained throughout that range. It equals 24.5 at R = 10.5."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_recovery.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_terminal"
+      declaration: "ProtectiveWithdrawal.Cards.C_terminal"
+      statement: "The quiet and full iterates decrease and are downward closed. Each contains every family satisfying the game closure conditions and containing zero. After five quiet steps, the twelfth full iterate is empty."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_terminal.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_all_replies"
+      declaration: "ProtectiveWithdrawal.Cards.C_all_replies"
+      statement: "Starting from zero, for each of the fifteen first holders exactly 252 ordered four-day continuations stay within six and end in the fifth quiet iterate. This includes all three forced holders."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_all_replies.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_quiet_fixed"
+      declaration: "ProtectiveWithdrawal.Cards.C_quiet_fixed"
+      statement: "Starting with the full cube of loads through four, the fifth and sixth quiet iterates agree on every natural load vector."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_quiet_fixed.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_quiet_count"
+      declaration: "ProtectiveWithdrawal.Cards.C_quiet_count"
+      statement: "Exactly 1,918,868,854 distinct load vectors survive five quiet iterations starting from the full cube."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_quiet_count.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_stage_eleven"
+      declaration: "ProtectiveWithdrawal.Cards.C_stage_eleven"
+      statement: "With the load update of Appendix A.3, five quiet predecessor steps and then eleven full steps leave exactly 128,948 distinct starting states."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_stage_eleven.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_stage_ten"
+      declaration: "ProtectiveWithdrawal.Cards.C_stage_ten"
+      statement: "After five quiet steps and ten full predecessor steps the cube contains exactly 30,181,884 surviving states."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_stage_ten.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_winning_states"
+      declaration: "ProtectiveWithdrawal.Cards.C_winning_states"
+      statement: "From any winning initial load vector, the coordinator can keep the next request date in the winning set. Every winning state lies in the cube and survives all quiet and full predecessor tests."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_winning_states.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_departments"
+      declaration: "ProtectiveWithdrawal.Cards.C_departments"
+      statement: "The three-point criterion and the minimum when at least one department remains. With only outsiders, no single reader retains a recurring guarantee at the prescribed spacing. A full turn between requests restores the minimum."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_departments.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_affordable"
+      declaration: "ProtectiveWithdrawal.Cards.C_affordable"
+      statement: "At least r+1 additional names are necessary. At that size the odd-gap test is both necessary and sufficient. The number of successful choices is positive and given by the coefficient formula."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_affordable.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_minimal_pool"
+      declaration: "ProtectiveWithdrawal.Cards.C_minimal_pool"
+      statement: "Keeping capacity 4k+1 requires at least 2r exceptions. With exactly 2r, the pools correspond to pairs of departments 0 ≤ j ≤ h < a. There are a(a+1)/2 such pools. Each occurrence of a department contributes r names."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_minimal_pool.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_commitment"
+      declaration: "ProtectiveWithdrawal.Cards.C_commitment"
+      statement: "All signatures allow agreement exactly when total value covers 2r. For the stated equal values and a = r every signature is necessary, a uniform lottery strictly benefits all departments, and zero registration is the only equilibrium without commitment, including independent mixing."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_commitment.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_volunteer"
+      declaration: "ProtectiveWithdrawal.Cards.C_volunteer"
+      statement: "If both values exceed six and actions are binary, at least one volunteer is necessary and sufficient for success. The pure equilibria have exactly one volunteer."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_volunteer.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_negotiation"
+      declaration: "ProtectiveWithdrawal.Cards.C_negotiation"
+      statement: "For individual choices the two numerical value pairs have the stated equilibria. A common public lottery gives both departments an expected gain of one half and leaves a strict incentive to withdraw after selection."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_negotiation.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_delay"
+      declaration: "ProtectiveWithdrawal.Cards.C_delay"
+      statement: "The least deadlines are attained for whole departments and for individual offers with and without required minimality. The theorem gives the exact whole-department formula, equality with unrestricted individual offers at two departments, the uniformities of the logarithmic estimates and the limiting ratio."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_delay.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_offer_examples"
+      declaration: "ProtectiveWithdrawal.Cards.C_offer_examples"
+      statement: "The fifteen-reader example gives the same sharp deadline test for both offer rules and least wait 3 at discount 9/10. Minimal lists have minimum size 2r and, for a at least 4r−2, maximum size 4r−2."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_offer_examples.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_harmonic"
+      declaration: "ProtectiveWithdrawal.Cards.C_harmonic"
+      statement: "When a ≥ K = 4r − 2 and b = ⌊a/K⌋, every admissible individual or single-offer deadline satisfies λ₀ H ≥ (K/v) Σ_{s=2}^b 1/s ≥ (K/v)(log b − 1), with or without minimality."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_harmonic.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_indifference"
+      declaration: "ProtectiveWithdrawal.Cards.C_indifference"
+      statement: "For two departments, a floor of 3/4 on expected discounts forces the same payoff at full reporting and after one's own complete withdrawal. For whole offers a fair coin with both suppliers and the latest date with one supplier suffice whenever δ^H ≤ 3/4."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_indifference.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_erasure"
+      declaration: "ProtectiveWithdrawal.Cards.C_erasure"
+      statement: "Least deadlines are attained. Their order under individual offers is uniform over tolerances in the unit interval. The sharper lower bound holds at power tolerances, with an endpoint estimate in the single-offer model."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_erasure.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_exact_names"
+      declaration: "ProtectiveWithdrawal.Cards.C_exact_names"
+      statement: "For the number M of minimal successful lists, 2 ≤ M ≤ Σ_{j=1}^K binom(2ra,j). For 0 < η ≤ 1, every H with δ^H ≤ η/M works for individual offers. The least H satisfying this sufficient condition is the ceiling of log(M/η)/log(1/δ)."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_exact_names.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_second_question"
+      declaration: "ProtectiveWithdrawal.Cards.C_second_question"
+      statement: "At full intake k+1 without refusals, with unrestricted eligibility, g=3 and capacity 4k+1, handovers plus idle slots equal pending checks on every prefix. The number pending is at most D rounds of intake. A causal policy meets deadline four by assigning one claim per worker and checking the preceding shift’s claim on return."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_second_question.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_work"
+      declaration: "ProtectiveWithdrawal.Cards.C_work"
+      statement: "Expected generation sizes are q times successive powers of the conditional offspring mean. Total expected work is finite and equals qh/(1−μ). The two examples have the same initial cost and totals of 80 and 120 hours."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_work.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_work_process"
+      declaration: "ProtectiveWithdrawal.Cards.C_work_process"
+      statement: "For measurable nonnegative review times with one assigned parent per follow-up, common per-review means, either conditional on occurrence or pooled within each generation, imply the expected generation sizes and finite expected workload."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_work_process.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_followup"
+      declaration: "ProtectiveWithdrawal.Cards.C_followup"
+      statement: "For a given capacity and arrival rate, a single causal policy meets a finite common deadline exactly when the roster capacity is feasible and the rate is at most k+1−1/(2L). This also gives the formulation in terms of the minimum capacity."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_followup.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_three"
+      declaration: "ProtectiveWithdrawal.Cards.C_three"
+      statement: "With three readers and refusals allowed daily, for every feasible roster capacity and each rate from zero through 3/2 there is a causal policy meeting deadline 21."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_three.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_five"
+      declaration: "ProtectiveWithdrawal.Cards.C_five"
+      statement: "For five readers with unrestricted eligibility, g=3, L=5, capacity 9 and rate 29/10, one policy achieves a common deadline of 24 and a return deadline of 19. The least positive common deadline lies between 2 and 24."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_five.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_one_slot"
+      declaration: "ProtectiveWithdrawal.Cards.C_one_slot"
+      statement: "Every feasible roster can be preserved at rate k+1 and deadline one when a handover costs a single slot."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_one_slot.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_uniform_blocks"
+      declaration: "ProtectiveWithdrawal.Cards.C_uniform_blocks"
+      statement: "A block parameter depending only on k, L and B suffices whenever k or L is at least two. Every feasible roster can be kept, with common deadline (4m+n+1)T and return deadline 2T−1 under the same policy."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_uniform_blocks.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_general_deadline"
+      declaration: "ProtectiveWithdrawal.Cards.C_general_deadline"
+      statement: "With at least three workers or refusal spacing at least two, every feasible capacity supports all rates up to the threshold. The same policy gives a common deadline of (4m+n+1)T and a return deadline of 2T−1 for a suitable T=2Lm."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_general_deadline.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_three_low"
+      declaration: "ProtectiveWithdrawal.Cards.C_three_low"
+      statement: "At rates from zero through one and with three readers, every feasible roster admits a causal two-slot plan completing all checks on the next day with another worker, including when a refusal is possible every day."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_three_low.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_queue_sizes"
+      declaration: "ProtectiveWithdrawal.Cards.C_queue_sizes"
+      statement: "For an initially empty queue, service before arrivals adds at most one to a uniform interval excess bound. Daily balance and block alternation give the bound 4m+n. For T=10, m=1 and n=5, the bound improves to seven if the reader never returns a check earlier in the same block as a double reading by that reader."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_queue_sizes.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_five_backlog"
+      declaration: "ProtectiveWithdrawal.Cards.C_five_backlog"
+      statement: "The block policy achieves both deadlines while each ordinary queue has at most 4m+n pending checks. In the five-reader example at rate 29/10, a single policy achieves deadlines 24 and 19 with at most seven pending ordinary checks per reader."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_five_backlog.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+    -
+      name: "ProtectiveWithdrawal.Cards.C_fifo"
+      declaration: "ProtectiveWithdrawal.Cards.C_fifo"
+      statement: "The cumulative inequalities hold exactly when arrivals and completions with the same number match in both directions, uniquely and within the deadline. The same causal policy works in either description."
+      file: "ProtectiveWithdrawal/Cards/Closed/C_fifo.lean"
+      sorry_count: 0
+      axioms:
+        - "Classical.choice"
+        - "Quot.sound"
+        - "propext"
+      literature_dependencies: []
+automation:
+  methods:
+    -
+      method: "agent"
+      models:
+        - "gpt-6.3-astra"
+      framework: "lean-card-formalizer"
+      tool_setup: "OpenAI Codex, Lean 4.35.0 and pinned Mathlib. A fresh offline build matched all checked library sources and axiom lists. Lean kernel replay checked the Solution theorem and its local proof dependencies."
+  notes: "Lior Isthmus directed the project. Codex drafted the Lean definitions, theorem statements and proofs and ran the checks. For the paper, the author supplied the arguments, GPT wrote the prose and mathematical formulation, and Gemini and Claude reviewed drafts. The paper records the models used for its own production separately."
+fidelity:
+  divergences: "In Theorem 3.1, existence of a feasible real bound represents finiteness. A minimum is attained, and each load is an integer compared with a real capacity. The largest gap is expressed by cyclic windows. The upper bound for a restricted requester set makes explicit a consequence of the proof in Section 3.2. The lower bound and the window equivalence require all readers to be eligible to request a break. The count test is vacuous when the requester set is empty. Windows may wrap around the cycle. An empty eligible set misses every window. A singleton has gap equal to the cycle length. Only propext, Quot.sound and Classical.choice are permitted. In Section 2.1 the rotation uses the opposite direction of labelling and achieves the same capacity. Appendix A.3 uses exact box counts and a separate rank argument for the empty twelfth iterate. The rank argument requires no intermediate state counts. In Appendix B.4 each block begins with the low day, which ends the block in the paper. The same deadlines of 19 for returns and 24 overall hold. The paper and the companion index describe the scope. The two interfaces agree on the type of Theorem 3.1 and the bodies and types of all eleven definitions. The proof uses only the three listed axioms. Lean kernel replay skipped one compiler-generated implementation helper."
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "OpenAI Codex (gpt-6.3-astra)"
+  notes: "Separate Codex agents read the formal statements without the manuscript, compared the recovered claims with the paper and reviewed the final correspondence. These are internal AI checks. No human peer review of the Lean development is claimed."
+alignment:
+  namespace: "ProtectiveWithdrawal.Cards"
+  comparison:
+    source: "Theorem 3.1"
+    lean: "ProtectiveWithdrawal.Cards.recurring_relief"
+    module: "Solution"
+    status: "proved"
+    note: "The proof applies ProtectiveWithdrawal.Cards.C_eligibility with the full type shown in Challenge.lean. On 21 December 2026, the local Lean 4.35.0 Comparator run matched the separately generated exports for Theorem 3.1. The default Lean kernel, nanoda and con-ron all accepted the proof."
+  statements:
+    -
+      source: "§2–2.1"
+      title: "Equilibrium rosters, reflected loads and capacity without requests"
+      declaration: "ProtectiveWithdrawal.Cards.C_public_model"
+      claim_ids: "claim-01"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_public_model.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_public_model"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_public_model"
+    -
+      source: "§2–2.1"
+      title: "An alternating equilibrium on every even cycle"
+      declaration: "ProtectiveWithdrawal.Cards.C_even"
+      claim_ids: "claim-01"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_even.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_even"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_even"
+    -
+      source: "Theorem 3.1"
+      title: "Eligibility and recurring relief"
+      declaration: "ProtectiveWithdrawal.Cards.C_eligibility"
+      claim_ids: "claim-02"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_eligibility.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_eligibility"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_eligibility"
+    -
+      source: "§3.1"
+      title: "The fifteen-reader example"
+      declaration: "ProtectiveWithdrawal.Cards.C_fifteen"
+      claim_ids: "claim-03"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_fifteen.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_fifteen"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_fifteen"
+    -
+      source: "§3.2, Figure 2"
+      title: "Replacing one volunteer"
+      declaration: "ProtectiveWithdrawal.Cards.C_exchange"
+      claim_ids: "claim-03"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_exchange.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_exchange"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_exchange"
+    -
+      source: "§3.3 / A.3"
+      title: "Recovery and optimal capacity"
+      declaration: "ProtectiveWithdrawal.Cards.C_recovery"
+      claim_ids: "claim-04"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_recovery.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_recovery"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_recovery"
+    -
+      source: "§3.3 / A.3"
+      title: "Empty twelfth iterate in the load model"
+      declaration: "ProtectiveWithdrawal.Cards.C_terminal"
+      claim_ids: "claim-04"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_terminal.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_terminal"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_terminal"
+    -
+      source: "§3.3 / A.3"
+      title: "Counting the continuations from zero"
+      declaration: "ProtectiveWithdrawal.Cards.C_all_replies"
+      claim_ids: "claim-04"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_all_replies.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_all_replies"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_all_replies"
+    -
+      source: "§3.3 / A.3"
+      title: "Stabilization of the quiet iterations"
+      declaration: "ProtectiveWithdrawal.Cards.C_quiet_fixed"
+      claim_ids: "claim-04"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_quiet_fixed.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_quiet_fixed"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_quiet_fixed"
+    -
+      source: "§3.3 / A.3"
+      title: "Number of states in the quiet fixed point"
+      declaration: "ProtectiveWithdrawal.Cards.C_quiet_count"
+      claim_ids: "claim-04"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_quiet_count.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_quiet_count"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_quiet_count"
+    -
+      source: "§3.3 / A.3"
+      title: "The penultimate state count"
+      declaration: "ProtectiveWithdrawal.Cards.C_stage_eleven"
+      claim_ids: "claim-04"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_stage_eleven.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_stage_eleven"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_stage_eleven"
+    -
+      source: "§3.3 / A.3"
+      title: "The tenth iterate"
+      declaration: "ProtectiveWithdrawal.Cards.C_stage_ten"
+      claim_ids: "claim-04"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_stage_ten.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_stage_ten"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_stage_ten"
+    -
+      source: "§3.3 / A.3"
+      title: "Winning states at a request date"
+      declaration: "ProtectiveWithdrawal.Cards.C_winning_states"
+      claim_ids: "claim-04"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_winning_states.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_winning_states"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_winning_states"
+    -
+      source: "A.1"
+      title: "Departments and recurring requests"
+      declaration: "ProtectiveWithdrawal.Cards.C_departments"
+      claim_ids: "claim-05"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_departments.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_departments"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_departments"
+    -
+      source: "A.2"
+      title: "Minimum exceptions for some finite capacity"
+      declaration: "ProtectiveWithdrawal.Cards.C_affordable"
+      claim_ids: "claim-06"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_affordable.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_affordable"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_affordable"
+    -
+      source: "A.2"
+      title: "Minimum exceptions at the original capacity"
+      declaration: "ProtectiveWithdrawal.Cards.C_minimal_pool"
+      claim_ids: "claim-06"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_minimal_pool.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_minimal_pool"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_minimal_pool"
+    -
+      source: "A.2"
+      title: "The fifteen-reader example"
+      declaration: "ProtectiveWithdrawal.Cards.C_fifteen"
+      claim_ids: "claim-06"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_fifteen.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_fifteen"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_fifteen"
+    -
+      source: "Theorem 4.1"
+      title: "Advance commitment"
+      declaration: "ProtectiveWithdrawal.Cards.C_commitment"
+      claim_ids: "claim-07"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_commitment.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_commitment"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_commitment"
+    -
+      source: "Theorem 4.1"
+      title: "Volunteering whole departments"
+      declaration: "ProtectiveWithdrawal.Cards.C_volunteer"
+      claim_ids: "claim-07"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_volunteer.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_volunteer"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_volunteer"
+    -
+      source: "Theorem 4.1"
+      title: "The negotiation over six names"
+      declaration: "ProtectiveWithdrawal.Cards.C_negotiation"
+      claim_ids: "claim-07"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_negotiation.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_negotiation"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_negotiation"
+    -
+      source: "Theorem C.1"
+      title: "Delay under private availability"
+      declaration: "ProtectiveWithdrawal.Cards.C_delay"
+      claim_ids: "claim-08"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_delay.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_delay"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_delay"
+    -
+      source: "Theorem C.1"
+      title: "Two departments and the extremal sizes of minimal lists"
+      declaration: "ProtectiveWithdrawal.Cards.C_offer_examples"
+      claim_ids: "claim-08"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_offer_examples.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_offer_examples"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_offer_examples"
+    -
+      source: "Theorem C.1"
+      title: "A finite harmonic lower bound"
+      declaration: "ProtectiveWithdrawal.Cards.C_harmonic"
+      claim_ids: "claim-08"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_harmonic.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_harmonic"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_harmonic"
+    -
+      source: "Theorem C.1"
+      title: "Indifference at the two-department boundary"
+      declaration: "ProtectiveWithdrawal.Cards.C_indifference"
+      claim_ids: "claim-08"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_indifference.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_indifference"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_indifference"
+    -
+      source: "Theorem D.1"
+      title: "An unused name"
+      declaration: "ProtectiveWithdrawal.Cards.C_erasure"
+      claim_ids: "claim-09"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_erasure.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_erasure"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_erasure"
+    -
+      source: "Theorem D.1"
+      title: "A bound using the exact number of minimal lists"
+      declaration: "ProtectiveWithdrawal.Cards.C_exact_names"
+      claim_ids: "claim-09"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_exact_names.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_exact_names"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_exact_names"
+    -
+      source: "§6.1"
+      title: "A second question without refusals"
+      declaration: "ProtectiveWithdrawal.Cards.C_second_question"
+      claim_ids: "claim-10"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_second_question.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_second_question"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_second_question"
+    -
+      source: "§6.1"
+      title: "Expected work over generations"
+      declaration: "ProtectiveWithdrawal.Cards.C_work"
+      claim_ids: "claim-10"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_work.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_work"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_work"
+    -
+      source: "§6.1"
+      title: "Work on a probability space"
+      declaration: "ProtectiveWithdrawal.Cards.C_work_process"
+      claim_ids: "claim-10"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_work_process.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_work_process"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_work_process"
+    -
+      source: "Theorem 6.1"
+      title: "A finite deadline with a right of refusal"
+      declaration: "ProtectiveWithdrawal.Cards.C_followup"
+      claim_ids: "claim-11"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_followup.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_followup"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_followup"
+    -
+      source: "Theorem 6.1"
+      title: "Three readers with daily refusals"
+      declaration: "ProtectiveWithdrawal.Cards.C_three"
+      claim_ids: "claim-11"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_three.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_three"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_three"
+    -
+      source: "Theorem 6.1"
+      title: "Five readers and 29 claims per ten rounds"
+      declaration: "ProtectiveWithdrawal.Cards.C_five"
+      claim_ids: "claim-11"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_five.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_five"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_five"
+    -
+      source: "Theorem 6.1"
+      title: "One-slot handovers restore the full rate"
+      declaration: "ProtectiveWithdrawal.Cards.C_one_slot"
+      claim_ids: "claim-11"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_one_slot.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_one_slot"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_one_slot"
+    -
+      source: "Theorem 6.1"
+      title: "A deadline uniform over all feasible rosters"
+      declaration: "ProtectiveWithdrawal.Cards.C_uniform_blocks"
+      claim_ids: "claim-11"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_uniform_blocks.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_uniform_blocks"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_uniform_blocks"
+    -
+      source: "Theorem 6.1"
+      title: "The block construction for a finite deadline"
+      declaration: "ProtectiveWithdrawal.Cards.C_general_deadline"
+      claim_ids: "claim-11"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_general_deadline.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_general_deadline"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_general_deadline"
+    -
+      source: "Theorem 6.1"
+      title: "Next-day handovers for three readers"
+      declaration: "ProtectiveWithdrawal.Cards.C_three_low"
+      claim_ids: "claim-11"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_three_low.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_three_low"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_three_low"
+    -
+      source: "Theorem 6.1"
+      title: "Personal queue sizes"
+      declaration: "ProtectiveWithdrawal.Cards.C_queue_sizes"
+      claim_ids: "claim-11"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_queue_sizes.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_queue_sizes"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_queue_sizes"
+    -
+      source: "Theorem 6.1"
+      title: "Queue sizes along the constructed schedules"
+      declaration: "ProtectiveWithdrawal.Cards.C_five_backlog"
+      claim_ids: "claim-11"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_five_backlog.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_five_backlog"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_five_backlog"
+    -
+      source: "Theorem 6.1"
+      title: "Individual deadlines in arrival order"
+      declaration: "ProtectiveWithdrawal.Cards.C_fifo"
+      claim_ids: "claim-11"
+      file: "ProtectiveWithdrawal/Cards/Closed/C_fifo.lean"
+      status: "proved"
+      lean: "ProtectiveWithdrawal.Cards.C_fifo"
+      module: "ProtectiveWithdrawal.Cards.Closed.C_fifo"
+acknowledgements: "The formalization uses Lean and Mathlib. The pure-strategy equilibrium formulation draws on Tau Ceti. All application-specific results are proved locally."
