@@ -4,7 +4,7 @@ source_freeze: "v1.0"
 project_slug: "protective-withdrawal"
 lean_package: "ProtectiveWithdrawal"
 declaration_namespace: "ProtectiveWithdrawal.Cards"
-scope: "Mathematical results in Lean and Mathlib. Section numbers refer to the fixed Markdown source."
+scope: "The mathematical results in Sections 2–6 and Appendices A–D. The lines fields refer to the original v1.0 source. Each lines_v1_1 field points to its published v1.1 counterpart."
 claims:
   -
     id: "claim-01"
@@ -14,7 +14,7 @@ claims:
       - 146
     kind: "Model"
     related_passages: []
-    informal_statement: "On each odd directed cycle of size 2k+1 with k positive and an allowance larger than one half, characterize the daily equilibria for any fixed offer and count breaks and covered shifts in safe rosters. For arbitrary work sequences the loads from zero equal the attained maximum over suffixes. With no requests, one sequence of offers, equilibrium rosters and corresponding loads respects a real bound B for all times and all readers if and only if 2k ≤ B. This statement does not concern the feasibility of a requested break. On a cycle of length 2k with k positive, a single alternating assignment covers every check and permits no profitable unilateral deviation without an allowance."
+    informal_statement: "On each odd directed cycle of size 2k+1 with k positive and an allowance larger than one half, characterize the daily equilibria for any fixed offer and count breaks and covered shifts in safe rosters. For arbitrary work sequences the loads from zero equal the attained maximum over suffixes. With no requests, one sequence of offers, equilibrium rosters and corresponding loads respects a real bound B for all times and all readers if and only if 2k ≤ B. This statement does not concern the feasibility of a requested break. On a cycle of length 2k with k positive, there exists an alternating assignment that covers every check and permits no profitable unilateral deviation without an allowance."
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_public_model"
       - "ProtectiveWithdrawal.Cards.C_even"
@@ -29,21 +29,38 @@ claims:
         lines:
           - 94
           - 138
+        lines_v1_1:
+          - 114
+          - 158
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_public_model.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_public_model_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_public_model.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_public_model"
+        challenge_line: 313
+        solution_line: 10
       -
         declaration: "ProtectiveWithdrawal.Cards.C_even"
         paper_label: "Section 2"
         lines:
           - 96
           - 102
+        lines_v1_1:
+          - 116
+          - 122
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_even.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_even_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_even.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_even"
+        challenge_line: 344
+        solution_line: 41
     supporting_lemmas:
       - "ProtectiveWithdrawal.Cards.C_best_response"
-      - "ProtectiveWithdrawal.Cards.C_roster"
       - "ProtectiveWithdrawal.Cards.C_interval"
+      - "ProtectiveWithdrawal.Cards.C_roster"
       - "ProtectiveWithdrawal.Cards.C_rotation"
+    lines_v1_1:
+      - 114
+      - 166
   -
     id: "claim-02"
     source_location: "Theorem 3.1"
@@ -57,31 +74,62 @@ claims:
         lines:
           - 214
           - 266
-    informal_statement: "Theorem 3.1. For every permitted set of requesters a finite capacity is feasible precisely when g times the number of authorized holders is at least 2k+1 for each such reader. Whenever feasible, a minimum exists and is at most 4k(k+1). With all readers allowed to ask the minimum is at least 4k+1, and it equals 4k+1 precisely when each clockwise window of g positions meets the authorized set of every reader."
+        lines_v1_1:
+          - 234
+          - 286
+    informal_statement: "Theorem 3.1. For every permitted set of requesters a finite capacity is feasible precisely when g times the number of authorized holders is at least 2k+1 for each such reader. Whenever feasible, a minimum exists and is at most 4k(k+1). With all readers allowed to ask the minimum is at least 4k+1, and it equals 4k+1 precisely when each clockwise window of g positions meets the authorized set of every reader. Every cyclic window hits the allowed set exactly when a finite largest positive gap exists and is at most the window length. This includes the empty and singleton sets and zero-length windows."
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_eligibility"
+      - "ProtectiveWithdrawal.Cards.C_gap_window"
     status: "proved"
     files:
       - "ProtectiveWithdrawal/Cards/Closed/C_eligibility.lean"
+      - "ProtectiveWithdrawal/Cards/Closed/C_gap_window.lean"
     statements:
       -
         declaration: "ProtectiveWithdrawal.Cards.C_eligibility"
-        paper_label: "Theorem 3.1 including the restricted-requester upper bound proved at lines 226–240"
+        paper_label: "Theorem 3.1 including the restricted-requester upper bound proved at v1.1 lines 246–260 (v1.0 lines 226–240)"
         lines:
           - 152
           - 170
+        lines_v1_1:
+          - 172
+          - 190
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_eligibility.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_eligibility_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_eligibility.lean"
+        comparator: "ProtectiveWithdrawal.Cards.recurring_relief"
+        challenge_line: 357
+        solution_line: 54
+      -
+        declaration: "ProtectiveWithdrawal.Cards.C_gap_window"
+        paper_label: "Section 3, the gap and window conventions"
+        lines:
+          - 152
+          - 152
+        lines_v1_1:
+          - 172
+          - 172
+        statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_gap_window.lean"
+        proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_gap_window_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_gap_window.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_gap_window"
+        challenge_line: 366
+        solution_line: 63
     supporting_lemmas:
-      - "ProtectiveWithdrawal.Cards.C_periodic_count"
       - "ProtectiveWithdrawal.Cards.C_cycle_count"
-      - "ProtectiveWithdrawal.Cards.C_policy_count"
       - "ProtectiveWithdrawal.Cards.C_greedy_count"
-      - "ProtectiveWithdrawal.Cards.C_spread_load"
+      - "ProtectiveWithdrawal.Cards.C_interval"
+      - "ProtectiveWithdrawal.Cards.C_periodic_count"
+      - "ProtectiveWithdrawal.Cards.C_policy_count"
       - "ProtectiveWithdrawal.Cards.C_quiet_tail"
       - "ProtectiveWithdrawal.Cards.C_quiet_window"
+      - "ProtectiveWithdrawal.Cards.C_rotation"
+      - "ProtectiveWithdrawal.Cards.C_spread_load"
       - "ProtectiveWithdrawal.Cards.C_window_lift"
-      - "ProtectiveWithdrawal.Cards.C_frequency"
+    lines_v1_1:
+      - 176
+      - 190
   -
     id: "claim-03"
     source_location: "§3.1"
@@ -95,33 +143,92 @@ claims:
         lines:
           - 260
           - 266
-    informal_statement: "All four departmental regimes, the spacing and single-request guarantees, and the 30 and 3 minimum repairs are obtained for the fifteen readers. In Figure 2, each list gives reader 1 five eligible holders. The largest gaps are six and four, respectively. The first minimum is finite but above 29 and the second is 29."
+        lines_v1_1:
+          - 280
+          - 286
+    informal_statement: "All four departmental regimes, the spacing and single-request guarantees, and the 30 and 3 minimum repairs are obtained for the fifteen readers. In Figure 2, each list gives reader 1 five eligible holders. The largest gaps are six and four, respectively. The first minimum is finite but above 29 and the second is 29. When reader 1 requests a break under both exclusions, only reader 9 is eligible. When reader 1 requests every fifth round, the loads of readers 8 and 9 cannot both stay bounded."
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_fifteen"
       - "ProtectiveWithdrawal.Cards.C_exchange"
+      - "ProtectiveWithdrawal.Cards.C_both_rules"
     status: "proved"
     files:
       - "ProtectiveWithdrawal/Cards/Closed/C_fifteen.lean"
       - "ProtectiveWithdrawal/Cards/Closed/C_exchange.lean"
+      - "ProtectiveWithdrawal/Cards/Closed/C_both_rules.lean"
     statements:
       -
         declaration: "ProtectiveWithdrawal.Cards.C_fifteen"
-        paper_label: "Section 3.1 and A.2"
+        paper_label: "Section 3.1, the fifteen-reader example"
         lines:
           - 173
-          - 211
+          - 210
+        lines_v1_1:
+          - 193
+          - 230
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_fifteen.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_fifteen_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_fifteen.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_fifteen"
+        challenge_line: 378
+        solution_line: 75
       -
         declaration: "ProtectiveWithdrawal.Cards.C_exchange"
         paper_label: "Figure 2"
         lines:
           - 260
           - 266
+        lines_v1_1:
+          - 280
+          - 286
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_exchange.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_exchange_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_exchange.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_exchange"
+        challenge_line: 411
+        solution_line: 108
+      -
+        declaration: "ProtectiveWithdrawal.Cards.C_both_rules"
+        paper_label: "Section 3.1, reader 9 under both exclusions"
+        lines:
+          - 173
+          - 200
+        lines_v1_1:
+          - 193
+          - 220
+        statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_both_rules.lean"
+        proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_both_rules_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_both_rules.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_both_rules"
+        challenge_line: 426
+        solution_line: 123
     supporting_lemmas:
-      - "ProtectiveWithdrawal.Cards.C_both_rules"
+      - "ProtectiveWithdrawal.Cards.C_affordable"
+      - "ProtectiveWithdrawal.Cards.C_block_weight"
+      - "ProtectiveWithdrawal.Cards.C_cycle_count"
+      - "ProtectiveWithdrawal.Cards.C_departments"
+      - "ProtectiveWithdrawal.Cards.C_eligibility"
+      - "ProtectiveWithdrawal.Cards.C_greedy_count"
+      - "ProtectiveWithdrawal.Cards.C_interval"
+      - "ProtectiveWithdrawal.Cards.C_minimal_pool"
+      - "ProtectiveWithdrawal.Cards.C_odd_pool"
+      - "ProtectiveWithdrawal.Cards.C_outside_count"
+      - "ProtectiveWithdrawal.Cards.C_pair_cost"
+      - "ProtectiveWithdrawal.Cards.C_periodic_count"
+      - "ProtectiveWithdrawal.Cards.C_policy_count"
+      - "ProtectiveWithdrawal.Cards.C_pool_blocks"
+      - "ProtectiveWithdrawal.Cards.C_quiet_tail"
+      - "ProtectiveWithdrawal.Cards.C_quiet_window"
+      - "ProtectiveWithdrawal.Cards.C_rotation"
+      - "ProtectiveWithdrawal.Cards.C_single_gaps"
+      - "ProtectiveWithdrawal.Cards.C_split_gaps"
+      - "ProtectiveWithdrawal.Cards.C_spread_load"
+      - "ProtectiveWithdrawal.Cards.C_three_residues"
+      - "ProtectiveWithdrawal.Cards.C_window_class"
+      - "ProtectiveWithdrawal.Cards.C_window_lift"
+    lines_v1_1:
+      - 193
+      - 230
   -
     id: "claim-04"
     source_location: "§3.3 / A.3"
@@ -135,7 +242,10 @@ claims:
         lines:
           - 589
           - 621
-    informal_statement: "With five-round spacing and both departmental restrictions, a finite capacity for recovery R at least 8 exists exactly when R is at least 10.5. The least capacity is attained throughout that range. It equals 24.5 at R = 10.5. The quiet and full iterates decrease and are downward closed. Each contains every family satisfying the game closure conditions and containing zero. After five quiet steps, the twelfth full iterate is empty. Starting from zero, for each of the fifteen first holders exactly 252 ordered four-day continuations stay within six and end in the fifth quiet iterate. This includes all three forced holders. Starting with the full cube of loads through four, the fifth and sixth quiet iterates agree on every natural load vector. Exactly 1,918,868,854 distinct load vectors survive five quiet iterations starting from the full cube. With the load update of Appendix A.3, five quiet predecessor steps and then eleven full steps leave exactly 128,948 distinct starting states. After five quiet steps and ten full predecessor steps the cube contains exactly 30,181,884 surviving states. From any winning initial load vector, the coordinator can keep the next request date in the winning set. Every winning state lies in the cube and survives all quiet and full predecessor tests."
+        lines_v1_1:
+          - 609
+          - 641
+    informal_statement: "With five-round spacing and both departmental restrictions, a finite capacity for recovery R at least 8 exists exactly when R is at least 10.5. The least capacity is attained throughout that range. It equals 24.5 at R = 10.5. The quiet and full iterates decrease and are downward closed. Each contains every family satisfying the game closure conditions and containing zero. After five quiet steps, the twelfth full iterate is empty. Starting from zero, for each of the fifteen first holders exactly 252 ordered four-day continuations stay within six and end in the fifth quiet iterate. This includes all three forced holders. Starting with the full cube of loads through four, the fifth and sixth quiet iterates agree on every natural load vector. Exactly 1,918,868,854 distinct load vectors survive five quiet iterations starting from the full cube. With the load update of Appendix A.3, five quiet predecessor steps and then eleven full steps leave exactly 128,948 distinct starting states. After five quiet steps and ten full predecessor steps the cube contains exactly 30,181,884 surviving states. From any winning initial load vector, the coordinator can keep the next request date in the winning set. Every winning state lies in the cube and survives all quiet and full predecessor tests. For real recovery, bound the break counts and the allowance frequency on the edge between readers 8 and 9. The lower estimate includes the initial phase of the five-round schedule. The coordinate changes preserve the break condition. The table satisfies the prefix and endpoint bounds and gives the stated five-round trajectory at readers 8 and 9."
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_recovery"
       - "ProtectiveWithdrawal.Cards.C_terminal"
@@ -145,6 +255,8 @@ claims:
       - "ProtectiveWithdrawal.Cards.C_stage_eleven"
       - "ProtectiveWithdrawal.Cards.C_stage_ten"
       - "ProtectiveWithdrawal.Cards.C_winning_states"
+      - "ProtectiveWithdrawal.Cards.C_real_frequency"
+      - "ProtectiveWithdrawal.Cards.C_recovery_example"
     status: "proved"
     files:
       - "ProtectiveWithdrawal/Cards/Closed/C_recovery.lean"
@@ -155,6 +267,8 @@ claims:
       - "ProtectiveWithdrawal/Cards/Closed/C_stage_eleven.lean"
       - "ProtectiveWithdrawal/Cards/Closed/C_stage_ten.lean"
       - "ProtectiveWithdrawal/Cards/Closed/C_winning_states.lean"
+      - "ProtectiveWithdrawal/Cards/Closed/C_real_frequency.lean"
+      - "ProtectiveWithdrawal/Cards/Closed/C_recovery_example.lean"
     statements:
       -
         declaration: "ProtectiveWithdrawal.Cards.C_recovery"
@@ -162,96 +276,186 @@ claims:
         lines:
           - 270
           - 310
+        lines_v1_1:
+          - 290
+          - 330
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_recovery.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_recovery_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_recovery.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_recovery"
+        challenge_line: 440
+        solution_line: 137
       -
         declaration: "ProtectiveWithdrawal.Cards.C_terminal"
         paper_label: "Appendix A.3"
         lines:
           - 589
           - 621
+        lines_v1_1:
+          - 609
+          - 641
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_terminal.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_terminal_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_terminal.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_terminal"
+        challenge_line: 445
+        solution_line: 142
       -
         declaration: "ProtectiveWithdrawal.Cards.C_all_replies"
         paper_label: "Appendix A.3, continuations"
         lines:
           - 589
           - 621
+        lines_v1_1:
+          - 609
+          - 641
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_all_replies.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_all_replies_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_all_replies.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_all_replies"
+        challenge_line: 462
+        solution_line: 159
       -
         declaration: "ProtectiveWithdrawal.Cards.C_quiet_fixed"
         paper_label: "Appendix A.3"
         lines:
           - 589
           - 621
+        lines_v1_1:
+          - 609
+          - 641
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_quiet_fixed.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_quiet_fixed_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_quiet_fixed.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_quiet_fixed"
+        challenge_line: 470
+        solution_line: 167
       -
         declaration: "ProtectiveWithdrawal.Cards.C_quiet_count"
         paper_label: "Appendix A.3, size of the quiet fixed point"
         lines:
           - 608
           - 619
+        lines_v1_1:
+          - 628
+          - 639
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_quiet_count.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_quiet_count_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_quiet_count.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_quiet_count"
+        challenge_line: 476
+        solution_line: 173
       -
         declaration: "ProtectiveWithdrawal.Cards.C_stage_eleven"
         paper_label: "Appendix A.3, eleventh full iteration"
         lines:
           - 589
           - 621
+        lines_v1_1:
+          - 609
+          - 641
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_stage_eleven.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_stage_eleven_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_stage_eleven.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_stage_eleven"
+        challenge_line: 482
+        solution_line: 179
       -
         declaration: "ProtectiveWithdrawal.Cards.C_stage_ten"
         paper_label: "Appendix A.3, cardinality at stage ten"
         lines:
           - 589
           - 621
+        lines_v1_1:
+          - 609
+          - 641
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_stage_ten.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_stage_ten_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_stage_ten.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_stage_ten"
+        challenge_line: 491
+        solution_line: 188
       -
         declaration: "ProtectiveWithdrawal.Cards.C_winning_states"
         paper_label: "Appendix A.3, winning states"
         lines:
           - 589
           - 608
+        lines_v1_1:
+          - 609
+          - 628
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_winning_states.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_winning_states_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_winning_states.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_winning_states"
+        challenge_line: 500
+        solution_line: 197
+      -
+        declaration: "ProtectiveWithdrawal.Cards.C_real_frequency"
+        paper_label: "Section 3.3, real recovery and the forced edge"
+        lines:
+          - 279
+          - 283
+        lines_v1_1:
+          - 299
+          - 303
+        statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_real_frequency.lean"
+        proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_real_frequency_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_real_frequency.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_real_frequency"
+        challenge_line: 516
+        solution_line: 213
+      -
+        declaration: "ProtectiveWithdrawal.Cards.C_recovery_example"
+        paper_label: "Section 3.3, the envelope and worked trajectory"
+        lines:
+          - 285
+          - 308
+        lines_v1_1:
+          - 305
+          - 328
+        statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_recovery_example.lean"
+        proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_recovery_example_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_recovery_example.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_recovery_example"
+        challenge_line: 527
+        solution_line: 224
     supporting_lemmas:
-      - "ProtectiveWithdrawal.Cards.C_threshold"
-      - "ProtectiveWithdrawal.Cards.C_lower_bridge"
-      - "ProtectiveWithdrawal.Cards.C_upper_invariant"
-      - "ProtectiveWithdrawal.Cards.C_upper_lift"
-      - "ProtectiveWithdrawal.Cards.C_pack_proof"
       - "ProtectiveWithdrawal.Cards.C_arena"
-      - "ProtectiveWithdrawal.Cards.C_replies"
       - "ProtectiveWithdrawal.Cards.C_barrier"
+      - "ProtectiveWithdrawal.Cards.C_box_count"
+      - "ProtectiveWithdrawal.Cards.C_checked_corners"
+      - "ProtectiveWithdrawal.Cards.C_count_from_corners"
+      - "ProtectiveWithdrawal.Cards.C_depth_barrier"
+      - "ProtectiveWithdrawal.Cards.C_level_order"
+      - "ProtectiveWithdrawal.Cards.C_lower_bridge"
+      - "ProtectiveWithdrawal.Cards.C_negative_rows"
+      - "ProtectiveWithdrawal.Cards.C_negative_sound"
+      - "ProtectiveWithdrawal.Cards.C_outside_count"
+      - "ProtectiveWithdrawal.Cards.C_pack_proof"
+      - "ProtectiveWithdrawal.Cards.C_packed_stages"
+      - "ProtectiveWithdrawal.Cards.C_positive_levels"
+      - "ProtectiveWithdrawal.Cards.C_quiet_boxes"
+      - "ProtectiveWithdrawal.Cards.C_quiet_data"
+      - "ProtectiveWithdrawal.Cards.C_rank_depth"
       - "ProtectiveWithdrawal.Cards.C_ranks_first"
       - "ProtectiveWithdrawal.Cards.C_ranks_last"
-      - "ProtectiveWithdrawal.Cards.C_rank_depth"
-      - "ProtectiveWithdrawal.Cards.C_depth_barrier"
-      - "ProtectiveWithdrawal.Cards.C_quiet_boxes"
-      - "ProtectiveWithdrawal.Cards.C_box_count"
-      - "ProtectiveWithdrawal.Cards.C_quiet_data"
-      - "ProtectiveWithdrawal.Cards.C_packed_stages"
-      - "ProtectiveWithdrawal.Cards.C_count_from_corners"
-      - "ProtectiveWithdrawal.Cards.C_level_order"
-      - "ProtectiveWithdrawal.Cards.C_positive_levels"
-      - "ProtectiveWithdrawal.Cards.C_negative_sound"
-      - "ProtectiveWithdrawal.Cards.C_negative_rows"
+      - "ProtectiveWithdrawal.Cards.C_replies"
       - "ProtectiveWithdrawal.Cards.C_small_boxes"
-      - "ProtectiveWithdrawal.Cards.C_checked_corners"
-      - "ProtectiveWithdrawal.Cards.C_wide_count"
-      - "ProtectiveWithdrawal.Cards.C_wide_masks"
+      - "ProtectiveWithdrawal.Cards.C_threshold"
+      - "ProtectiveWithdrawal.Cards.C_upper_invariant"
+      - "ProtectiveWithdrawal.Cards.C_upper_lift"
       - "ProtectiveWithdrawal.Cards.C_wide_a"
       - "ProtectiveWithdrawal.Cards.C_wide_b"
+      - "ProtectiveWithdrawal.Cards.C_wide_boxes"
       - "ProtectiveWithdrawal.Cards.C_wide_c"
+      - "ProtectiveWithdrawal.Cards.C_wide_count"
       - "ProtectiveWithdrawal.Cards.C_wide_d"
       - "ProtectiveWithdrawal.Cards.C_wide_e"
-      - "ProtectiveWithdrawal.Cards.C_wide_boxes"
+      - "ProtectiveWithdrawal.Cards.C_wide_masks"
+    lines_v1_1:
+      - 290
+      - 330
   -
     id: "claim-05"
     source_location: "A.1"
@@ -273,12 +477,33 @@ claims:
         lines:
           - 549
           - 557
+        lines_v1_1:
+          - 569
+          - 577
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_departments.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_departments_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_departments.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_departments"
+        challenge_line: 558
+        solution_line: 255
     supporting_lemmas:
+      - "ProtectiveWithdrawal.Cards.C_cycle_count"
+      - "ProtectiveWithdrawal.Cards.C_eligibility"
+      - "ProtectiveWithdrawal.Cards.C_greedy_count"
+      - "ProtectiveWithdrawal.Cards.C_interval"
       - "ProtectiveWithdrawal.Cards.C_odd_pool"
-      - "ProtectiveWithdrawal.Cards.C_three_residues"
       - "ProtectiveWithdrawal.Cards.C_outside_count"
+      - "ProtectiveWithdrawal.Cards.C_periodic_count"
+      - "ProtectiveWithdrawal.Cards.C_policy_count"
+      - "ProtectiveWithdrawal.Cards.C_quiet_tail"
+      - "ProtectiveWithdrawal.Cards.C_quiet_window"
+      - "ProtectiveWithdrawal.Cards.C_rotation"
+      - "ProtectiveWithdrawal.Cards.C_spread_load"
+      - "ProtectiveWithdrawal.Cards.C_three_residues"
+      - "ProtectiveWithdrawal.Cards.C_window_lift"
+    lines_v1_1:
+      - 569
+      - 577
   -
     id: "claim-06"
     source_location: "A.2"
@@ -292,51 +517,123 @@ claims:
         lines:
           - 173
           - 210
-    informal_statement: "At least r+1 additional names are necessary. At that size the odd-gap test is both necessary and sufficient. The number of successful choices is positive and given by the coefficient formula. Keeping capacity 4k+1 requires at least 2r exceptions. With exactly 2r, the pools correspond to pairs of departments 0 ≤ j ≤ h < a. There are a(a+1)/2 such pools. Each occurrence of a department contributes r names. All four departmental regimes, the spacing and single-request guarantees, and the 30 and 3 minimum repairs are obtained for the fifteen readers."
+        lines_v1_1:
+          - 193
+          - 230
+    informal_statement: "At least r+1 additional names are necessary. At that size the odd-gap test is both necessary and sufficient. The number of successful choices is positive and given by the coefficient formula. Keeping capacity 4k+1 requires at least 2r exceptions. With exactly 2r, the pools correspond to pairs of departments 0 ≤ j ≤ h < a. There are a(a+1)/2 such pools. Each occurrence of a department contributes r names. All four departmental regimes, the spacing and single-request guarantees, and the 30 and 3 minimum repairs are obtained for the fifteen readers. For a periodic pool with residues u, v and the outside residue, in increasing order, each window of one period contains three names. In every such window the three cyclic gaps are odd exactly when u is even and v is odd. For any choice of (r+1)/2 outside names, adding the next two clockwise names after each is a minimum repair for finite capacity."
     lean_targets:
+      - "ProtectiveWithdrawal.Cards.C_fifteen"
       - "ProtectiveWithdrawal.Cards.C_affordable"
       - "ProtectiveWithdrawal.Cards.C_minimal_pool"
-      - "ProtectiveWithdrawal.Cards.C_fifteen"
+      - "ProtectiveWithdrawal.Cards.C_three_residues"
+      - "ProtectiveWithdrawal.Cards.C_any_pairs"
     status: "proved"
     files:
+      - "ProtectiveWithdrawal/Cards/Closed/C_fifteen.lean"
       - "ProtectiveWithdrawal/Cards/Closed/C_affordable.lean"
       - "ProtectiveWithdrawal/Cards/Closed/C_minimal_pool.lean"
-      - "ProtectiveWithdrawal/Cards/Closed/C_fifteen.lean"
+      - "ProtectiveWithdrawal/Cards/Closed/C_three_residues.lean"
+      - "ProtectiveWithdrawal/Cards/Closed/C_any_pairs.lean"
     statements:
+      -
+        declaration: "ProtectiveWithdrawal.Cards.C_fifteen"
+        paper_label: "Appendix A.2, the count of minimum repairs for fifteen readers"
+        lines:
+          - 575
+          - 585
+        lines_v1_1:
+          - 595
+          - 605
+        statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_fifteen.lean"
+        proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_fifteen_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_fifteen.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_fifteen"
+        challenge_line: 378
+        solution_line: 75
       -
         declaration: "ProtectiveWithdrawal.Cards.C_affordable"
         paper_label: "A.2"
         lines:
           - 563
           - 581
+        lines_v1_1:
+          - 583
+          - 601
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_affordable.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_affordable_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_affordable.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_affordable"
+        challenge_line: 569
+        solution_line: 266
       -
         declaration: "ProtectiveWithdrawal.Cards.C_minimal_pool"
         paper_label: "A.2"
         lines:
           - 583
           - 585
+        lines_v1_1:
+          - 603
+          - 605
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_minimal_pool.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_minimal_pool_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_minimal_pool.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_minimal_pool"
+        challenge_line: 581
+        solution_line: 278
       -
-        declaration: "ProtectiveWithdrawal.Cards.C_fifteen"
-        paper_label: "Section 3.1 and A.2"
+        declaration: "ProtectiveWithdrawal.Cards.C_three_residues"
+        paper_label: "Appendix A.2, the three available residues in every window"
         lines:
-          - 173
-          - 211
-        statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_fifteen.lean"
-        proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_fifteen_v1.lean"
+          - 583
+          - 585
+        lines_v1_1:
+          - 603
+          - 605
+        statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_three_residues.lean"
+        proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_three_residues_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_three_residues.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_three_residues"
+        challenge_line: 592
+        solution_line: 289
+      -
+        declaration: "ProtectiveWithdrawal.Cards.C_any_pairs"
+        paper_label: "Appendix A.2, a minimal repair after any choice of outside names"
+        lines:
+          - 563
+          - 565
+        lines_v1_1:
+          - 583
+          - 585
+        statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_any_pairs.lean"
+        proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_any_pairs_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_any_pairs.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_any_pairs"
+        challenge_line: 601
+        solution_line: 298
     supporting_lemmas:
+      - "ProtectiveWithdrawal.Cards.C_block_weight"
+      - "ProtectiveWithdrawal.Cards.C_cycle_count"
+      - "ProtectiveWithdrawal.Cards.C_departments"
+      - "ProtectiveWithdrawal.Cards.C_eligibility"
+      - "ProtectiveWithdrawal.Cards.C_greedy_count"
+      - "ProtectiveWithdrawal.Cards.C_interval"
       - "ProtectiveWithdrawal.Cards.C_odd_pool"
-      - "ProtectiveWithdrawal.Cards.C_pool_blocks"
-      - "ProtectiveWithdrawal.Cards.C_three_residues"
       - "ProtectiveWithdrawal.Cards.C_outside_count"
+      - "ProtectiveWithdrawal.Cards.C_pair_cost"
+      - "ProtectiveWithdrawal.Cards.C_periodic_count"
+      - "ProtectiveWithdrawal.Cards.C_policy_count"
+      - "ProtectiveWithdrawal.Cards.C_pool_blocks"
+      - "ProtectiveWithdrawal.Cards.C_quiet_tail"
+      - "ProtectiveWithdrawal.Cards.C_quiet_window"
+      - "ProtectiveWithdrawal.Cards.C_rotation"
       - "ProtectiveWithdrawal.Cards.C_single_gaps"
       - "ProtectiveWithdrawal.Cards.C_split_gaps"
-      - "ProtectiveWithdrawal.Cards.C_block_weight"
+      - "ProtectiveWithdrawal.Cards.C_spread_load"
       - "ProtectiveWithdrawal.Cards.C_window_class"
-      - "ProtectiveWithdrawal.Cards.C_pair_cost"
+      - "ProtectiveWithdrawal.Cards.C_window_lift"
+    lines_v1_1:
+      - 581
+      - 605
   -
     id: "claim-07"
     source_location: "Theorem 4.1"
@@ -350,11 +647,17 @@ claims:
         lines:
           - 326
           - 340
+        lines_v1_1:
+          - 346
+          - 360
       -
         label: "Section 4.2"
         lines:
           - 344
           - 348
+        lines_v1_1:
+          - 364
+          - 368
     informal_statement: "All signatures allow agreement exactly when total value covers 2r. For the stated equal values and a = r every signature is necessary, a uniform lottery strictly benefits all departments, and zero registration is the only equilibrium without commitment, including independent mixing. If both values exceed six and actions are binary, at least one volunteer is necessary and sufficient for success. The pure equilibria have exactly one volunteer. For individual choices the two numerical value pairs have the stated equilibria. A common public lottery gives both departments an expected gain of one half and leaves a strict incentive to withdraw after selection."
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_commitment"
@@ -372,29 +675,77 @@ claims:
         lines:
           - 344
           - 360
+        lines_v1_1:
+          - 364
+          - 380
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_commitment.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_commitment_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_commitment.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_commitment"
+        challenge_line: 614
+        solution_line: 311
       -
         declaration: "ProtectiveWithdrawal.Cards.C_volunteer"
         paper_label: "4.1"
         lines:
           - 326
           - 334
+        lines_v1_1:
+          - 346
+          - 354
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_volunteer.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_volunteer_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_volunteer.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_volunteer"
+        challenge_line: 629
+        solution_line: 326
       -
         declaration: "ProtectiveWithdrawal.Cards.C_negotiation"
         paper_label: "4.1"
         lines:
           - 326
           - 340
+        lines_v1_1:
+          - 346
+          - 360
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_negotiation.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_negotiation_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_negotiation.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_negotiation"
+        challenge_line: 637
+        solution_line: 334
     supporting_lemmas:
-      - "ProtectiveWithdrawal.Cards.C_reg_cost"
+      - "ProtectiveWithdrawal.Cards.C_affordable"
+      - "ProtectiveWithdrawal.Cards.C_block_weight"
+      - "ProtectiveWithdrawal.Cards.C_cycle_count"
+      - "ProtectiveWithdrawal.Cards.C_departments"
+      - "ProtectiveWithdrawal.Cards.C_eligibility"
+      - "ProtectiveWithdrawal.Cards.C_fifteen"
+      - "ProtectiveWithdrawal.Cards.C_greedy_count"
+      - "ProtectiveWithdrawal.Cards.C_interval"
       - "ProtectiveWithdrawal.Cards.C_lottery"
+      - "ProtectiveWithdrawal.Cards.C_minimal_pool"
       - "ProtectiveWithdrawal.Cards.C_mixed_zero"
+      - "ProtectiveWithdrawal.Cards.C_odd_pool"
+      - "ProtectiveWithdrawal.Cards.C_outside_count"
+      - "ProtectiveWithdrawal.Cards.C_pair_cost"
+      - "ProtectiveWithdrawal.Cards.C_periodic_count"
+      - "ProtectiveWithdrawal.Cards.C_policy_count"
+      - "ProtectiveWithdrawal.Cards.C_pool_blocks"
+      - "ProtectiveWithdrawal.Cards.C_quiet_tail"
+      - "ProtectiveWithdrawal.Cards.C_quiet_window"
+      - "ProtectiveWithdrawal.Cards.C_reg_cost"
+      - "ProtectiveWithdrawal.Cards.C_rotation"
+      - "ProtectiveWithdrawal.Cards.C_single_gaps"
+      - "ProtectiveWithdrawal.Cards.C_split_gaps"
+      - "ProtectiveWithdrawal.Cards.C_spread_load"
+      - "ProtectiveWithdrawal.Cards.C_three_residues"
       - "ProtectiveWithdrawal.Cards.C_unanimity"
+      - "ProtectiveWithdrawal.Cards.C_window_class"
+      - "ProtectiveWithdrawal.Cards.C_window_lift"
+    lines_v1_1:
+      - 372
+      - 380
   -
     id: "claim-08"
     source_location: "Theorem C.1"
@@ -408,23 +759,31 @@ claims:
         lines:
           - 368
           - 400
+        lines_v1_1:
+          - 388
+          - 420
       -
         label: "Appendices C.1–C.5"
         lines:
           - 751
           - 864
-    informal_statement: "The least deadlines are attained for whole departments and for individual offers with and without required minimality. The theorem gives the exact whole-department formula, equality with unrestricted individual offers at two departments, the uniformities of the logarithmic estimates and the limiting ratio. The fifteen-reader example gives the same sharp deadline test for both offer rules and least wait 3 at discount 9/10. Minimal lists have minimum size 2r and, for a at least 4r−2, maximum size 4r−2. When a ≥ K = 4r − 2 and b = ⌊a/K⌋, every admissible individual or single-offer deadline satisfies λ₀ H ≥ (K/v) Σ_{s=2}^b 1/s ≥ (K/v)(log b − 1), with or without minimality. For two departments, a floor of 3/4 on expected discounts forces the same payoff at full reporting and after one's own complete withdrawal. For whole offers a fair coin with both suppliers and the latest date with one supplier suffice whenever δ^H ≤ 3/4."
+        lines_v1_1:
+          - 771
+          - 884
+    informal_statement: "Least deadlines are attained for whole departments and under both minimality conventions for individual offers. The theorem gives the exact whole-department formula, equality with unrestricted individual offers at two departments, the uniformities of the logarithmic estimates and the limiting ratio. The fifteen-reader example gives the same sharp deadline test for both offer rules and least wait 3 at discount 9/10. Minimal lists have minimum size 2r and, for a at least 4r−2, maximum size 4r−2. When a ≥ K = 4r − 2 and b = ⌊a/K⌋, every admissible individual or single-offer deadline satisfies λ₀ H ≥ (K/v) Σ_{s=2}^b 1/s ≥ (K/v)(log b − 1), with or without minimality. For two departments, a floor of 3/4 on expected discounts forces the same payoff at full reporting and after one's own complete withdrawal. For whole offers a fair coin with both suppliers and the latest date with one supplier suffice whenever δ^H ≤ 3/4. The number of nonincreasing positive charge profiles gives a finite rounded deadline and a truthful mechanism for either list rule, with either convention about the empty profile."
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_delay"
       - "ProtectiveWithdrawal.Cards.C_offer_examples"
       - "ProtectiveWithdrawal.Cards.C_harmonic"
       - "ProtectiveWithdrawal.Cards.C_indifference"
+      - "ProtectiveWithdrawal.Cards.C_finite_tree"
     status: "proved"
     files:
       - "ProtectiveWithdrawal/Cards/Closed/C_delay.lean"
       - "ProtectiveWithdrawal/Cards/Closed/C_offer_examples.lean"
       - "ProtectiveWithdrawal/Cards/Closed/C_harmonic.lean"
       - "ProtectiveWithdrawal/Cards/Closed/C_indifference.lean"
+      - "ProtectiveWithdrawal/Cards/Closed/C_finite_tree.lean"
     statements:
       -
         declaration: "ProtectiveWithdrawal.Cards.C_delay"
@@ -432,51 +791,115 @@ claims:
         lines:
           - 728
           - 747
+        lines_v1_1:
+          - 748
+          - 767
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_delay.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_delay_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_delay.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_delay"
+        challenge_line: 662
+        solution_line: 359
       -
         declaration: "ProtectiveWithdrawal.Cards.C_offer_examples"
         paper_label: "Section 5.1"
         lines:
           - 384
           - 398
+        lines_v1_1:
+          - 404
+          - 418
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_offer_examples.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_offer_examples_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_offer_examples.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_offer_examples"
+        challenge_line: 681
+        solution_line: 378
       -
         declaration: "ProtectiveWithdrawal.Cards.C_harmonic"
         paper_label: "Appendix C.4"
         lines:
           - 817
           - 833
+        lines_v1_1:
+          - 837
+          - 853
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_harmonic.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_harmonic_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_harmonic.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_harmonic"
+        challenge_line: 692
+        solution_line: 389
       -
         declaration: "ProtectiveWithdrawal.Cards.C_indifference"
         paper_label: "Appendix C.2 and Section 5.1"
         lines:
           - 765
           - 777
+        lines_v1_1:
+          - 785
+          - 797
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_indifference.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_indifference_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_indifference.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_indifference"
+        challenge_line: 701
+        solution_line: 398
+      -
+        declaration: "ProtectiveWithdrawal.Cards.C_finite_tree"
+        paper_label: "Appendix C.5, counting and rounding the finite construction"
+        lines:
+          - 839
+          - 864
+        lines_v1_1:
+          - 859
+          - 884
+        statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_finite_tree.lean"
+        proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_finite_tree_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_finite_tree.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_finite_tree"
+        challenge_line: 724
+        solution_line: 421
     supporting_lemmas:
-      - "ProtectiveWithdrawal.Cards.C_parity_window"
-      - "ProtectiveWithdrawal.Cards.C_offer_tools"
-      - "ProtectiveWithdrawal.Cards.C_cut_window"
-      - "ProtectiveWithdrawal.Cards.C_disc_mass"
+      - "ProtectiveWithdrawal.Cards.C_band_log"
+      - "ProtectiveWithdrawal.Cards.C_bands"
+      - "ProtectiveWithdrawal.Cards.C_charge_tree"
       - "ProtectiveWithdrawal.Cards.C_coherence"
+      - "ProtectiveWithdrawal.Cards.C_cut_window"
+      - "ProtectiveWithdrawal.Cards.C_cycle_count"
+      - "ProtectiveWithdrawal.Cards.C_disc_mass"
       - "ProtectiveWithdrawal.Cards.C_discount_policy"
+      - "ProtectiveWithdrawal.Cards.C_eligibility"
+      - "ProtectiveWithdrawal.Cards.C_greedy_count"
+      - "ProtectiveWithdrawal.Cards.C_interval"
+      - "ProtectiveWithdrawal.Cards.C_minimal_pool"
+      - "ProtectiveWithdrawal.Cards.C_odd_pool"
+      - "ProtectiveWithdrawal.Cards.C_offer_tools"
+      - "ProtectiveWithdrawal.Cards.C_outside_count"
+      - "ProtectiveWithdrawal.Cards.C_pair_cost"
+      - "ProtectiveWithdrawal.Cards.C_parity_window"
+      - "ProtectiveWithdrawal.Cards.C_periodic_count"
       - "ProtectiveWithdrawal.Cards.C_plan_count"
-      - "ProtectiveWithdrawal.Cards.C_whole_policy"
-      - "ProtectiveWithdrawal.Cards.C_whole_log"
-      - "ProtectiveWithdrawal.Cards.C_two_offers"
-      - "ProtectiveWithdrawal.Cards.C_width"
+      - "ProtectiveWithdrawal.Cards.C_policy_count"
+      - "ProtectiveWithdrawal.Cards.C_pool_blocks"
       - "ProtectiveWithdrawal.Cards.C_power_mean"
       - "ProtectiveWithdrawal.Cards.C_power_potential"
-      - "ProtectiveWithdrawal.Cards.C_bands"
+      - "ProtectiveWithdrawal.Cards.C_quiet_tail"
+      - "ProtectiveWithdrawal.Cards.C_quiet_window"
+      - "ProtectiveWithdrawal.Cards.C_rotation"
       - "ProtectiveWithdrawal.Cards.C_shrink"
-      - "ProtectiveWithdrawal.Cards.C_charge_tree"
+      - "ProtectiveWithdrawal.Cards.C_spread_load"
+      - "ProtectiveWithdrawal.Cards.C_three_residues"
       - "ProtectiveWithdrawal.Cards.C_tree_policy"
-      - "ProtectiveWithdrawal.Cards.C_band_log"
+      - "ProtectiveWithdrawal.Cards.C_two_offers"
+      - "ProtectiveWithdrawal.Cards.C_whole_log"
+      - "ProtectiveWithdrawal.Cards.C_whole_policy"
+      - "ProtectiveWithdrawal.Cards.C_width"
+      - "ProtectiveWithdrawal.Cards.C_window_class"
+      - "ProtectiveWithdrawal.Cards.C_window_lift"
+    lines_v1_1:
+      - 748
+      - 767
   -
     id: "claim-09"
     source_location: "Theorem D.1"
@@ -490,24 +913,35 @@ claims:
         lines:
           - 404
           - 412
+        lines_v1_1:
+          - 424
+          - 432
       -
         label: "Appendix D, proof"
         lines:
           - 896
           - 936
+        lines_v1_1:
+          - 916
+          - 956
       -
         label: "Appendix D.1"
         lines:
           - 942
           - 954
-    informal_statement: "Least deadlines are attained. Their order under individual offers is uniform over tolerances in the unit interval. The sharper lower bound holds at power tolerances, with an endpoint estimate in the single-offer model. For the number M of minimal successful lists, 2 ≤ M ≤ Σ_{j=1}^K binom(2ra,j). For 0 < η ≤ 1, every H with δ^H ≤ η/M works for individual offers. The least H satisfying this sufficient condition is the ceiling of log(M/η)/log(1/δ)."
+        lines_v1_1:
+          - 962
+          - 974
+    informal_statement: "Least deadlines are attained. Their order under individual offers is uniform over tolerances in the unit interval. The sharper lower bound holds at power tolerances, with an endpoint estimate in the single-offer model. For the number M of minimal successful lists, 2 ≤ M ≤ Σ_{j=1}^K binom(2ra,j). For 0 < η ≤ 1, every H with δ^H ≤ η/M works for individual offers. The least H satisfying this sufficient condition is the ceiling of log(M/η)/log(1/δ). The band estimate, the uniform lower bound down to zero tolerance and the sharper lower bound at any fixed positive power hold with at most one offer per department."
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_erasure"
       - "ProtectiveWithdrawal.Cards.C_exact_names"
+      - "ProtectiveWithdrawal.Cards.C_single_lower"
     status: "proved"
     files:
       - "ProtectiveWithdrawal/Cards/Closed/C_erasure.lean"
       - "ProtectiveWithdrawal/Cards/Closed/C_exact_names.lean"
+      - "ProtectiveWithdrawal/Cards/Closed/C_single_lower.lean"
     statements:
       -
         declaration: "ProtectiveWithdrawal.Cards.C_erasure"
@@ -515,31 +949,86 @@ claims:
         lines:
           - 880
           - 954
+        lines_v1_1:
+          - 900
+          - 974
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_erasure.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_erasure_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_erasure.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_erasure"
+        challenge_line: 740
+        solution_line: 437
       -
         declaration: "ProtectiveWithdrawal.Cards.C_exact_names"
         paper_label: "Appendix D, positive tolerance"
         lines:
           - 934
           - 936
+        lines_v1_1:
+          - 954
+          - 956
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_exact_names.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_exact_names_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_exact_names.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_exact_names"
+        challenge_line: 758
+        solution_line: 455
+      -
+        declaration: "ProtectiveWithdrawal.Cards.C_single_lower"
+        paper_label: "Appendix D.1, lower bounds with at most one offer per department"
+        lines:
+          - 944
+          - 944
+        lines_v1_1:
+          - 964
+          - 964
+        statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_single_lower.lean"
+        proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_single_lower_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_single_lower.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_single_lower"
+        challenge_line: 767
+        solution_line: 464
     supporting_lemmas:
-      - "ProtectiveWithdrawal.Cards.C_coherence"
-      - "ProtectiveWithdrawal.Cards.C_plan_count"
+      - "ProtectiveWithdrawal.Cards.C_band_log"
       - "ProtectiveWithdrawal.Cards.C_bands"
-      - "ProtectiveWithdrawal.Cards.C_shrink"
-      - "ProtectiveWithdrawal.Cards.C_width"
-      - "ProtectiveWithdrawal.Cards.C_exact_score"
-      - "ProtectiveWithdrawal.Cards.C_uniform_trace"
-      - "ProtectiveWithdrawal.Cards.C_exact_trace"
-      - "ProtectiveWithdrawal.Cards.C_list_count"
+      - "ProtectiveWithdrawal.Cards.C_coherence"
+      - "ProtectiveWithdrawal.Cards.C_cut_window"
+      - "ProtectiveWithdrawal.Cards.C_cycle_count"
+      - "ProtectiveWithdrawal.Cards.C_disc_mass"
       - "ProtectiveWithdrawal.Cards.C_drop"
-      - "ProtectiveWithdrawal.Cards.C_positive_trace"
+      - "ProtectiveWithdrawal.Cards.C_eligibility"
+      - "ProtectiveWithdrawal.Cards.C_exact_score"
+      - "ProtectiveWithdrawal.Cards.C_exact_trace"
+      - "ProtectiveWithdrawal.Cards.C_greedy_count"
       - "ProtectiveWithdrawal.Cards.C_group_trace"
+      - "ProtectiveWithdrawal.Cards.C_interval"
+      - "ProtectiveWithdrawal.Cards.C_list_count"
+      - "ProtectiveWithdrawal.Cards.C_minimal_pool"
+      - "ProtectiveWithdrawal.Cards.C_odd_pool"
+      - "ProtectiveWithdrawal.Cards.C_offer_tools"
+      - "ProtectiveWithdrawal.Cards.C_outside_count"
+      - "ProtectiveWithdrawal.Cards.C_pair_cost"
+      - "ProtectiveWithdrawal.Cards.C_parity_window"
+      - "ProtectiveWithdrawal.Cards.C_periodic_count"
+      - "ProtectiveWithdrawal.Cards.C_plan_count"
+      - "ProtectiveWithdrawal.Cards.C_policy_count"
+      - "ProtectiveWithdrawal.Cards.C_pool_blocks"
+      - "ProtectiveWithdrawal.Cards.C_positive_trace"
+      - "ProtectiveWithdrawal.Cards.C_quiet_tail"
+      - "ProtectiveWithdrawal.Cards.C_quiet_window"
+      - "ProtectiveWithdrawal.Cards.C_rotation"
+      - "ProtectiveWithdrawal.Cards.C_shrink"
       - "ProtectiveWithdrawal.Cards.C_single_trace"
+      - "ProtectiveWithdrawal.Cards.C_spread_load"
+      - "ProtectiveWithdrawal.Cards.C_three_residues"
       - "ProtectiveWithdrawal.Cards.C_trace_log"
+      - "ProtectiveWithdrawal.Cards.C_uniform_trace"
+      - "ProtectiveWithdrawal.Cards.C_width"
+      - "ProtectiveWithdrawal.Cards.C_window_class"
+      - "ProtectiveWithdrawal.Cards.C_window_lift"
+    lines_v1_1:
+      - 900
+      - 914
   -
     id: "claim-10"
     source_location: "§6.1"
@@ -548,7 +1037,7 @@ claims:
       - 455
     kind: "Result"
     related_passages: []
-    informal_statement: "At full intake k+1 without refusals, with unrestricted eligibility, g=3 and capacity 4k+1, handovers plus idle slots equal pending checks on every prefix. The number pending is at most D rounds of intake. A causal policy meets deadline four by assigning one claim per worker and checking the preceding shift’s claim on return. Expected generation sizes are q times successive powers of the conditional offspring mean. Total expected work is finite and equals qh/(1−μ). The two examples have the same initial cost and totals of 80 and 120 hours. For measurable nonnegative review times with one assigned parent per follow-up, common per-review means, either conditional on occurrence or pooled within each generation, imply the expected generation sizes and finite expected workload."
+    informal_statement: "At full intake k+1 without refusals, with unrestricted eligibility, g=3 and capacity 4k+1, handovers plus idle slots equal pending checks on every prefix. The number pending is at most D rounds of intake. A causal policy meets deadline four by assigning one claim per worker and checking the preceding shift’s claim on return. For a common offspring mean 0 ≤ μ < 1 and finite mean hours h, expected generation sizes are q times successive powers of μ. Total expected work is finite and equals qh/(1−μ). The two examples have the same initial cost and totals of 80 and 120 hours. For measurable nonnegative review times with one assigned parent per follow-up, a common finite mean duration and offspring mean 0 ≤ μ < 1 give the stated generation sizes in expectation and finite expected total work. The mean assumptions may be conditional on occurrence or pooled within each generation."
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_second_question"
       - "ProtectiveWithdrawal.Cards.C_work"
@@ -565,28 +1054,63 @@ claims:
         lines:
           - 442
           - 455
+        lines_v1_1:
+          - 462
+          - 475
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_second_question.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_second_question_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_second_question.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_second_question"
+        challenge_line: 781
+        solution_line: 478
       -
         declaration: "ProtectiveWithdrawal.Cards.C_work"
         paper_label: "Section 6 opening calculation"
         lines:
           - 436
           - 438
+        lines_v1_1:
+          - 456
+          - 458
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_work.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_work_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_work.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_work"
+        challenge_line: 805
+        solution_line: 502
       -
         declaration: "ProtectiveWithdrawal.Cards.C_work_process"
         paper_label: "Section 6 opening calculation"
         lines:
           - 436
           - 438
+        lines_v1_1:
+          - 456
+          - 458
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_work_process.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_work_process_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_work_process.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_work_process"
+        challenge_line: 826
+        solution_line: 523
     supporting_lemmas:
-      - "ProtectiveWithdrawal.Cards.C_realize"
-      - "ProtectiveWithdrawal.Cards.C_shift_freq"
+      - "ProtectiveWithdrawal.Cards.C_cycle_count"
       - "ProtectiveWithdrawal.Cards.C_day_sum"
+      - "ProtectiveWithdrawal.Cards.C_eligibility"
+      - "ProtectiveWithdrawal.Cards.C_frequency"
+      - "ProtectiveWithdrawal.Cards.C_greedy_count"
+      - "ProtectiveWithdrawal.Cards.C_interval"
+      - "ProtectiveWithdrawal.Cards.C_periodic_count"
+      - "ProtectiveWithdrawal.Cards.C_policy_count"
+      - "ProtectiveWithdrawal.Cards.C_quiet_tail"
+      - "ProtectiveWithdrawal.Cards.C_quiet_window"
+      - "ProtectiveWithdrawal.Cards.C_rotation"
+      - "ProtectiveWithdrawal.Cards.C_shift_freq"
+      - "ProtectiveWithdrawal.Cards.C_spread_load"
+      - "ProtectiveWithdrawal.Cards.C_window_lift"
+    lines_v1_1:
+      - 448
+      - 475
   -
     id: "claim-11"
     source_location: "Theorem 6.1"
@@ -600,17 +1124,26 @@ claims:
         lines:
           - 458
           - 466
+        lines_v1_1:
+          - 478
+          - 486
       -
         label: "Section 6.2, proof and examples"
         lines:
           - 480
           - 509
+        lines_v1_1:
+          - 500
+          - 529
       -
         label: "Appendices B.1–B.4"
         lines:
           - 625
           - 718
-    informal_statement: "For a given capacity and arrival rate, a single causal policy meets a finite common deadline exactly when the roster capacity is feasible and the rate is at most k+1−1/(2L). This also gives the formulation in terms of the minimum capacity. With three readers and refusals allowed daily, for every feasible roster capacity and each rate from zero through 3/2 there is a causal policy meeting deadline 21. For five readers with unrestricted eligibility, g=3, L=5, capacity 9 and rate 29/10, one policy achieves a common deadline of 24 and a return deadline of 19. The least positive common deadline lies between 2 and 24. Every feasible roster can be preserved at rate k+1 and deadline one when a handover costs a single slot. A block parameter depending only on k, L and B suffices whenever k or L is at least two. Every feasible roster can be kept, with common deadline (4m+n+1)T and return deadline 2T−1 under the same policy. With at least three workers or refusal spacing at least two, every feasible capacity supports all rates up to the threshold. The same policy gives a common deadline of (4m+n+1)T and a return deadline of 2T−1 for a suitable T=2Lm. At rates from zero through one and with three readers, every feasible roster admits a causal two-slot plan completing all checks on the next day with another worker, including when a refusal is possible every day. For an initially empty queue, service before arrivals adds at most one to a uniform interval excess bound. Daily balance and block alternation give the bound 4m+n. For T=10, m=1 and n=5, the bound improves to seven if the reader never returns a check earlier in the same block as a double reading by that reader. The block policy achieves both deadlines while each ordinary queue has at most 4m+n pending checks. In the five-reader example at rate 29/10, a single policy achieves deadlines 24 and 19 with at most seven pending ordinary checks per reader. The cumulative inequalities hold exactly when arrivals and completions with the same number match in both directions, uniquely and within the deadline. The same causal policy works in either description."
+        lines_v1_1:
+          - 645
+          - 738
+    informal_statement: "For a given capacity and arrival rate, a single causal policy meets a finite common deadline exactly when the roster capacity is feasible and the rate is at most k+1−1/(2L). This also gives the formulation in terms of the minimum capacity. With three readers and refusals allowed daily, for every feasible roster capacity and each rate from zero through 3/2 there is a causal policy meeting deadline 21. For five readers with unrestricted eligibility, g=3, L=5, capacity 9 and rate 29/10, one policy achieves a common deadline of 24 and a return deadline of 19. The least positive common deadline lies between 2 and 24. Every feasible roster can be preserved at rate k+1 and deadline one when a handover costs a single slot. A block parameter depending only on k, L and B suffices whenever k or L is at least two. At each rate from zero through k+1−1/(2L), every feasible causal roster can be kept. One scheduling policy for that rate and roster meets the common deadline (4m+n+1)T and the return deadline 2T−1. With at least three workers or refusal spacing at least two, every feasible capacity supports all rates up to the threshold. For each such rate there is a policy giving both a common deadline of (4m+n+1)T and a return deadline of 2T−1 for a suitable T=2Lm. At rates from zero through one and with three readers, every feasible roster admits a causal two-slot plan completing all checks on the next day with another worker, including when a refusal is possible every day. For an initially empty queue, service before arrivals adds at most one to a uniform interval excess bound. Daily balance and block alternation give the bound 4m+n. For T=10, m=1 and n=5, the bound improves to seven if the reader never returns a check earlier in the same block as a double reading by that reader. For each rate in the block construction one policy achieves both deadlines while each ordinary queue has at most 4m+n pending checks. In the five-reader example at rate 29/10, a single policy achieves deadlines 24 and 19 with at most seven pending ordinary checks per reader. The cumulative inequalities hold exactly when arrivals and completions with the same number match in both directions, uniquely and within the deadline. The same causal policy works in either description. Given a positive deadline, a causal policy that covers all arrival intervals in both queues yields an exact schedule for that deadline. The holder and first readings are preserved and the check counts can only decrease. At three workers, the ordinary, low and double dates admit three, two and three first readings. A checks B’s return on the low date and B checks A’s on the double date. The last two dates admit five first readings and both handovers within the slot limits."
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_followup"
       - "ProtectiveWithdrawal.Cards.C_three"
@@ -622,6 +1155,8 @@ claims:
       - "ProtectiveWithdrawal.Cards.C_queue_sizes"
       - "ProtectiveWithdrawal.Cards.C_five_backlog"
       - "ProtectiveWithdrawal.Cards.C_fifo"
+      - "ProtectiveWithdrawal.Cards.C_realize"
+      - "ProtectiveWithdrawal.Cards.C_handover_example"
     status: "proved"
     files:
       - "ProtectiveWithdrawal/Cards/Closed/C_followup.lean"
@@ -634,6 +1169,8 @@ claims:
       - "ProtectiveWithdrawal/Cards/Closed/C_queue_sizes.lean"
       - "ProtectiveWithdrawal/Cards/Closed/C_five_backlog.lean"
       - "ProtectiveWithdrawal/Cards/Closed/C_fifo.lean"
+      - "ProtectiveWithdrawal/Cards/Closed/C_realize.lean"
+      - "ProtectiveWithdrawal/Cards/Closed/C_handover_example.lean"
     statements:
       -
         declaration: "ProtectiveWithdrawal.Cards.C_followup"
@@ -641,94 +1178,210 @@ claims:
         lines:
           - 470
           - 497
+        lines_v1_1:
+          - 490
+          - 517
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_followup.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_followup_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_followup.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_followup"
+        challenge_line: 849
+        solution_line: 547
       -
         declaration: "ProtectiveWithdrawal.Cards.C_three"
         paper_label: "Appendix B.3"
         lines:
           - 686
           - 706
+        lines_v1_1:
+          - 706
+          - 726
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_three.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_three_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_three.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_three"
+        challenge_line: 858
+        solution_line: 556
       -
         declaration: "ProtectiveWithdrawal.Cards.C_five"
         paper_label: "Section 6.2 and Appendix B.4"
         lines:
           - 499
           - 507
+        lines_v1_1:
+          - 519
+          - 527
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_five.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_five_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_five.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_five"
+        challenge_line: 863
+        solution_line: 561
       -
         declaration: "ProtectiveWithdrawal.Cards.C_one_slot"
         paper_label: "Section 6.2, after Open Question 6.2"
         lines:
           - 509
           - 509
+        lines_v1_1:
+          - 529
+          - 529
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_one_slot.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_one_slot_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_one_slot.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_one_slot"
+        challenge_line: 874
+        solution_line: 572
       -
         declaration: "ProtectiveWithdrawal.Cards.C_uniform_blocks"
         paper_label: "Appendices B.1 and B.2"
         lines:
           - 627
           - 682
+        lines_v1_1:
+          - 647
+          - 702
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_uniform_blocks.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_uniform_blocks_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_uniform_blocks.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_uniform_blocks"
+        challenge_line: 883
+        solution_line: 581
       -
         declaration: "ProtectiveWithdrawal.Cards.C_general_deadline"
         paper_label: "Appendix B.1 and B.2"
         lines:
           - 631
-          - 684
+          - 682
+        lines_v1_1:
+          - 651
+          - 702
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_general_deadline.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_general_deadline_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_general_deadline.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_general_deadline"
+        challenge_line: 899
+        solution_line: 597
       -
         declaration: "ProtectiveWithdrawal.Cards.C_three_low"
         paper_label: "Appendix B.3"
         lines:
           - 688
           - 694
+        lines_v1_1:
+          - 708
+          - 714
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_three_low.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_three_low_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_three_low.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_three_low"
+        challenge_line: 909
+        solution_line: 607
       -
         declaration: "ProtectiveWithdrawal.Cards.C_queue_sizes"
         paper_label: "Appendices B.2 and B.4"
         lines:
           - 674
           - 682
+        lines_v1_1:
+          - 694
+          - 702
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_queue_sizes.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_queue_sizes_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_queue_sizes.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_queue_sizes"
+        challenge_line: 919
+        solution_line: 617
       -
         declaration: "ProtectiveWithdrawal.Cards.C_five_backlog"
         paper_label: "Appendices B.2 and B.4, queue bounds along legal plays"
         lines:
           - 627
           - 718
+        lines_v1_1:
+          - 647
+          - 738
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_five_backlog.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_five_backlog_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_five_backlog.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_five_backlog"
+        challenge_line: 930
+        solution_line: 629
       -
         declaration: "ProtectiveWithdrawal.Cards.C_fifo"
         paper_label: "Sections 6.1 and 6.2, individual deadlines"
         lines:
           - 440
           - 478
+        lines_v1_1:
+          - 460
+          - 498
         statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_fifo.lean"
         proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_fifo_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_fifo.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_fifo"
+        challenge_line: 955
+        solution_line: 654
+      -
+        declaration: "ProtectiveWithdrawal.Cards.C_realize"
+        paper_label: "Appendix B.2, formal lemma for realizing service opportunities"
+        lines:
+          - 674
+          - 682
+        lines_v1_1:
+          - 694
+          - 702
+        statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_realize.lean"
+        proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_realize_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_realize.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_realize"
+        challenge_line: 966
+        solution_line: 665
+      -
+        declaration: "ProtectiveWithdrawal.Cards.C_handover_example"
+        paper_label: "Appendix B.1, Figure 3"
+        lines:
+          - 650
+          - 654
+        lines_v1_1:
+          - 670
+          - 674
+        statement_file: "ProtectiveWithdrawal/Cards/Theorems/T_handover_example.lean"
+        proof_file: "ProtectiveWithdrawal/Cards/Solutions/S_handover_example_v1.lean"
+        closed_file: "ProtectiveWithdrawal/Cards/Closed/C_handover_example.lean"
+        comparator: "ProtectiveWithdrawal.Cards.paper_handover_example"
+        challenge_line: 974
+        solution_line: 673
     supporting_lemmas:
-      - "ProtectiveWithdrawal.Cards.C_realize"
-      - "ProtectiveWithdrawal.Cards.C_shift_freq"
-      - "ProtectiveWithdrawal.Cards.C_day_sum"
-      - "ProtectiveWithdrawal.Cards.C_pairing"
-      - "ProtectiveWithdrawal.Cards.C_rate_need"
-      - "ProtectiveWithdrawal.Cards.C_tokens"
-      - "ProtectiveWithdrawal.Cards.C_day_layout"
-      - "ProtectiveWithdrawal.Cards.C_low_dates"
-      - "ProtectiveWithdrawal.Cards.C_block_staff"
-      - "ProtectiveWithdrawal.Cards.C_block_queue"
-      - "ProtectiveWithdrawal.Cards.C_spacing"
       - "ProtectiveWithdrawal.Cards.C_block_policy"
-      - "ProtectiveWithdrawal.Cards.C_oldest"
+      - "ProtectiveWithdrawal.Cards.C_block_queue"
+      - "ProtectiveWithdrawal.Cards.C_block_staff"
+      - "ProtectiveWithdrawal.Cards.C_cycle_count"
+      - "ProtectiveWithdrawal.Cards.C_day_layout"
+      - "ProtectiveWithdrawal.Cards.C_day_sum"
+      - "ProtectiveWithdrawal.Cards.C_eligibility"
       - "ProtectiveWithdrawal.Cards.C_exact_blocks"
+      - "ProtectiveWithdrawal.Cards.C_frequency"
+      - "ProtectiveWithdrawal.Cards.C_greedy_count"
+      - "ProtectiveWithdrawal.Cards.C_interval"
+      - "ProtectiveWithdrawal.Cards.C_low_dates"
+      - "ProtectiveWithdrawal.Cards.C_oldest"
+      - "ProtectiveWithdrawal.Cards.C_pairing"
+      - "ProtectiveWithdrawal.Cards.C_periodic_count"
+      - "ProtectiveWithdrawal.Cards.C_policy_count"
+      - "ProtectiveWithdrawal.Cards.C_quiet_tail"
+      - "ProtectiveWithdrawal.Cards.C_quiet_window"
+      - "ProtectiveWithdrawal.Cards.C_rate_need"
+      - "ProtectiveWithdrawal.Cards.C_rotation"
+      - "ProtectiveWithdrawal.Cards.C_shift_freq"
+      - "ProtectiveWithdrawal.Cards.C_spacing"
+      - "ProtectiveWithdrawal.Cards.C_spread_load"
       - "ProtectiveWithdrawal.Cards.C_three_common"
       - "ProtectiveWithdrawal.Cards.C_three_personal"
+      - "ProtectiveWithdrawal.Cards.C_tokens"
+      - "ProtectiveWithdrawal.Cards.C_window_lift"
+    lines_v1_1:
+      - 490
+      - 498
+companion_source: "../protective-withdrawal-v1.1.md"
+companion_sha256: "56ba150c2fac7ee6dcfef459cb0fb6863eb57f46c94d6e39026271dc04e8517c"

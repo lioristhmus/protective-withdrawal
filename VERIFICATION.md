@@ -4,11 +4,11 @@
 
 ## Paper and Lean
 
-The [Lean guide](lean/README.md) explains the build. The [proof index](lean/blueprint.md#paper-and-proof-index) describes the mathematical constructions. The [Comparator run with three kernels](lean/PALOMAR.md#local-verification) checked Theorem 3.1 against a separate Lean specification. To assess how each formal statement represents the paper, compare its definitions and assumptions with the passages below.
+Use the [single verification command](lean/README.md#reproduce-the-comparison) to rebuild the Lean library from source and run the official Comparator. For a mathematical review, follow the [proof guide](lean/blueprint.md#paper-and-proof-index) from a passage to the quantifiers in the [independent specification](lean/Challenge.lean), then inspect the [solution](lean/Solution.lean) and its proof dependencies. The [local record](lean/RESULTS.md) distinguishes these checks from the historical v1.1 run.
 
-The [original index](lean/claims.yaml) identifies the [v1.0 Markdown](protective-withdrawal-v1.0.md) by its SHA-256 digest. The tables give inclusive line numbers in that file and the [v1.1 Markdown](protective-withdrawal-v1.1.md). The five numbered theorem statements are identical in both editions. The prose in §§3.1, 4.1 and 6.2 and in the proof of Theorem D.1 has been clarified. The account of the public exchange and the answers to Questions 5.1 and 6.2 lie outside the proved claims.
+The [claim index](lean/claims.yaml) identifies both the [v1.0 Markdown](protective-withdrawal-v1.0.md) and the [v1.1 Markdown](protective-withdrawal-v1.1.md) by SHA-256. The ranges below are inclusive. The five numbered theorem statements are identical in both editions. The prose in §§3.1, 4.1 and 6.2 and in the proof of Theorem D.1 has been clarified. The account of the public exchange and the answers to Questions 5.1 and 6.2 lie outside the proved claims.
 
-The [declaration table](paper-lean-v1.1.tsv) gives the line range for each formal result, which can differ from the range for its group. Its last three columns point to the Lean proposition (`T_`), the proof construction (`S_`) and the final theorem (`C_`). The 39 rows refer to 38 distinct final declarations because §3.1 and Appendix A.2 both use `C_fifteen`.
+The [declaration table](paper-lean-v1.1.tsv) gives the relevant passage for each formal result, the Lean proposition (`T_`), its construction (`S_`), its closed proof (`C_`), the comparison name and the line numbers in both comparison modules. The 49 rows lead to 48 distinct targets because §3.1 and Appendix A.2 both use `C_fifteen`. All 146 closed proofs, including the supporting lemmas, appear in the [dependency table](lean/blueprint.md#proof-dependencies).
 
 ### Main passages
 
@@ -32,10 +32,10 @@ For the upper bound in Theorem 3.1 with a restricted set of requesters, see the 
 
 | Passage in v1.1 | What to check in Lean |
 | --- | --- |
-| §3.1, lines 214 and 224–230 | [The example](lean/ProtectiveWithdrawal/Cards/Theorems/T_fifteen.lean) distinguishes the allowance holder from the reader covering a check. The [finite-capacity](lean/ProtectiveWithdrawal/Cards/Theorems/T_affordable.lean) and [minimum-capacity](lean/ProtectiveWithdrawal/Cards/Theorems/T_minimal_pool.lean) bounds on exceptions use ❿Finset.univ❿ for the set of potential requesters. |
+| §3.1, lines 214 and 224–230 | [The example](lean/ProtectiveWithdrawal/Cards/Theorems/T_fifteen.lean) distinguishes the allowance holder from the reader covering a check. [The forced edge](lean/ProtectiveWithdrawal/Cards/Theorems/T_both_rules.lean) explains the repeated-request obstruction. The [finite-capacity](lean/ProtectiveWithdrawal/Cards/Theorems/T_affordable.lean) and [minimum-capacity](lean/ProtectiveWithdrawal/Cards/Theorems/T_minimal_pool.lean) bounds on exceptions use `Finset.univ` for the set of potential requesters. |
 | §4.1, lines 358–360 | [The negotiation](lean/ProtectiveWithdrawal/Cards/Theorems/T_negotiation.lean) gives the strict payoff comparison for every nonempty action when the other department stays within its budget. Averaging over those actions gives the stated best response. |
-| §6.2, line 482 | [The scheduling condition](lean/ProtectiveWithdrawal/Cards/Definitions/D_schedule_v1.lean) uses ❿PWLegal g Finset.univ❿ and [the reflected load rule](lean/ProtectiveWithdrawal/Cards/Definitions/D_eligibility_v1.lean). In [Theorem 6.1](lean/ProtectiveWithdrawal/Cards/Theorems/T_followup.lean) the single deadline is chosen before the play. |
-| Appendix D, line 938 | [The group reduction](lean/ProtectiveWithdrawal/Cards/Solutions/S_shrink_v1.lean) uses the same one-step inequality as Appendix C.4. For successive mean discounts ❿x❿ and ❿y❿ it uses ❿y * v ≤ x * v - x / s❿ in ❿stepPower❿ and takes powers to obtain a telescoping bound. |
+| §6.2, line 482 | [The scheduling condition](lean/ProtectiveWithdrawal/Cards/Definitions/D_schedule_v1.lean) uses `PWLegal g Finset.univ` and [the reflected load rule](lean/ProtectiveWithdrawal/Cards/Definitions/D_eligibility_v1.lean). In [Theorem 6.1](lean/ProtectiveWithdrawal/Cards/Theorems/T_followup.lean) the single deadline is chosen before the play. |
+| Appendix D, line 938 | [The group reduction](lean/ProtectiveWithdrawal/Cards/Solutions/S_shrink_v1.lean) uses the same one-step inequality as Appendix C.4. For successive mean discounts `x` and `y` it uses `y * v ≤ x * v - x / s` in `stepPower` and takes powers to obtain a telescoping bound. |
 
 ### Related passages
 

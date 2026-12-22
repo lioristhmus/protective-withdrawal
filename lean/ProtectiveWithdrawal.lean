@@ -29,3 +29,10 @@ public import ProtectiveWithdrawal.Cards.Closed.C_one_slot
 public import ProtectiveWithdrawal.Cards.Closed.C_three_low
 public import ProtectiveWithdrawal.Cards.Closed.C_five_backlog
 public import ProtectiveWithdrawal.Cards.Closed.C_fifo
+public import ProtectiveWithdrawal.Cards.Closed.C_gap_window
+public import ProtectiveWithdrawal.Cards.Closed.C_real_frequency
+public import ProtectiveWithdrawal.Cards.Closed.C_recovery_example
+public import ProtectiveWithdrawal.Cards.Closed.C_any_pairs
+public import ProtectiveWithdrawal.Cards.Closed.C_finite_tree
+public import ProtectiveWithdrawal.Cards.Closed.C_single_lower
+public import ProtectiveWithdrawal.Cards.Closed.C_handover_example

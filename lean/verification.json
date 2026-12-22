@@ -1,0 +1,1929 @@
+{
+  "axiom_reports": 194,
+  "closed_proofs": 146,
+  "comparisons": [
+    {
+      "all_targets_in_one_run": true,
+      "challenge": {
+        "bytes": 89235597,
+        "sha256": "41696100aec786834ff0be0183c20495aa7e704a3c1952cc4b0a45991e6ba86c"
+      },
+      "closed": [
+        "ProtectiveWithdrawal.Cards.C_affordable",
+        "ProtectiveWithdrawal.Cards.C_all_replies",
+        "ProtectiveWithdrawal.Cards.C_any_pairs",
+        "ProtectiveWithdrawal.Cards.C_arena",
+        "ProtectiveWithdrawal.Cards.C_band_log",
+        "ProtectiveWithdrawal.Cards.C_bands",
+        "ProtectiveWithdrawal.Cards.C_barrier",
+        "ProtectiveWithdrawal.Cards.C_best_response",
+        "ProtectiveWithdrawal.Cards.C_block_policy",
+        "ProtectiveWithdrawal.Cards.C_block_queue",
+        "ProtectiveWithdrawal.Cards.C_block_staff",
+        "ProtectiveWithdrawal.Cards.C_block_weight",
+        "ProtectiveWithdrawal.Cards.C_both_rules",
+        "ProtectiveWithdrawal.Cards.C_box_count",
+        "ProtectiveWithdrawal.Cards.C_charge_tree",
+        "ProtectiveWithdrawal.Cards.C_checked_corners",
+        "ProtectiveWithdrawal.Cards.C_coherence",
+        "ProtectiveWithdrawal.Cards.C_commitment",
+        "ProtectiveWithdrawal.Cards.C_count_from_corners",
+        "ProtectiveWithdrawal.Cards.C_cut_window",
+        "ProtectiveWithdrawal.Cards.C_cycle_count",
+        "ProtectiveWithdrawal.Cards.C_day_layout",
+        "ProtectiveWithdrawal.Cards.C_day_sum",
+        "ProtectiveWithdrawal.Cards.C_delay",
+        "ProtectiveWithdrawal.Cards.C_departments",
+        "ProtectiveWithdrawal.Cards.C_depth_barrier",
+        "ProtectiveWithdrawal.Cards.C_disc_mass",
+        "ProtectiveWithdrawal.Cards.C_discount_policy",
+        "ProtectiveWithdrawal.Cards.C_drop",
+        "ProtectiveWithdrawal.Cards.C_eligibility",
+        "ProtectiveWithdrawal.Cards.C_erasure",
+        "ProtectiveWithdrawal.Cards.C_even",
+        "ProtectiveWithdrawal.Cards.C_exact_blocks",
+        "ProtectiveWithdrawal.Cards.C_exact_names",
+        "ProtectiveWithdrawal.Cards.C_exact_score",
+        "ProtectiveWithdrawal.Cards.C_exact_trace",
+        "ProtectiveWithdrawal.Cards.C_exchange",
+        "ProtectiveWithdrawal.Cards.C_fifo",
+        "ProtectiveWithdrawal.Cards.C_fifteen",
+        "ProtectiveWithdrawal.Cards.C_finite_tree",
+        "ProtectiveWithdrawal.Cards.C_five",
+        "ProtectiveWithdrawal.Cards.C_five_backlog",
+        "ProtectiveWithdrawal.Cards.C_followup",
+        "ProtectiveWithdrawal.Cards.C_frequency",
+        "ProtectiveWithdrawal.Cards.C_gap_window",
+        "ProtectiveWithdrawal.Cards.C_general_deadline",
+        "ProtectiveWithdrawal.Cards.C_greedy_count",
+        "ProtectiveWithdrawal.Cards.C_group_trace",
+        "ProtectiveWithdrawal.Cards.C_handover_example",
+        "ProtectiveWithdrawal.Cards.C_harmonic",
+        "ProtectiveWithdrawal.Cards.C_indifference",
+        "ProtectiveWithdrawal.Cards.C_interval",
+        "ProtectiveWithdrawal.Cards.C_level_order",
+        "ProtectiveWithdrawal.Cards.C_list_count",
+        "ProtectiveWithdrawal.Cards.C_lottery",
+        "ProtectiveWithdrawal.Cards.C_low_dates",
+        "ProtectiveWithdrawal.Cards.C_lower_bridge",
+        "ProtectiveWithdrawal.Cards.C_minimal_pool",
+        "ProtectiveWithdrawal.Cards.C_mixed_zero",
+        "ProtectiveWithdrawal.Cards.C_negative_rows",
+        "ProtectiveWithdrawal.Cards.C_negative_sound",
+        "ProtectiveWithdrawal.Cards.C_negotiation",
+        "ProtectiveWithdrawal.Cards.C_odd_pool",
+        "ProtectiveWithdrawal.Cards.C_offer_examples",
+        "ProtectiveWithdrawal.Cards.C_offer_tools",
+        "ProtectiveWithdrawal.Cards.C_oldest",
+        "ProtectiveWithdrawal.Cards.C_one_slot",
+        "ProtectiveWithdrawal.Cards.C_outside_count",
+        "ProtectiveWithdrawal.Cards.C_pack_proof",
+        "ProtectiveWithdrawal.Cards.C_packed_stages",
+        "ProtectiveWithdrawal.Cards.C_pair_cost",
+        "ProtectiveWithdrawal.Cards.C_pairing",
+        "ProtectiveWithdrawal.Cards.C_parity_window",
+        "ProtectiveWithdrawal.Cards.C_periodic_count",
+        "ProtectiveWithdrawal.Cards.C_plan_count",
+        "ProtectiveWithdrawal.Cards.C_policy_count",
+        "ProtectiveWithdrawal.Cards.C_pool_blocks",
+        "ProtectiveWithdrawal.Cards.C_positive_levels",
+        "ProtectiveWithdrawal.Cards.C_positive_trace",
+        "ProtectiveWithdrawal.Cards.C_power_mean",
+        "ProtectiveWithdrawal.Cards.C_power_potential",
+        "ProtectiveWithdrawal.Cards.C_public_model",
+        "ProtectiveWithdrawal.Cards.C_queue_sizes",
+        "ProtectiveWithdrawal.Cards.C_quiet_boxes",
+        "ProtectiveWithdrawal.Cards.C_quiet_count",
+        "ProtectiveWithdrawal.Cards.C_quiet_data",
+        "ProtectiveWithdrawal.Cards.C_quiet_fixed",
+        "ProtectiveWithdrawal.Cards.C_quiet_tail",
+        "ProtectiveWithdrawal.Cards.C_quiet_window",
+        "ProtectiveWithdrawal.Cards.C_rank_depth",
+        "ProtectiveWithdrawal.Cards.C_ranks_first",
+        "ProtectiveWithdrawal.Cards.C_ranks_last",
+        "ProtectiveWithdrawal.Cards.C_rate_need",
+        "ProtectiveWithdrawal.Cards.C_real_frequency",
+        "ProtectiveWithdrawal.Cards.C_realize",
+        "ProtectiveWithdrawal.Cards.C_recovery",
+        "ProtectiveWithdrawal.Cards.C_recovery_example",
+        "ProtectiveWithdrawal.Cards.C_reg_cost",
+        "ProtectiveWithdrawal.Cards.C_replies",
+        "ProtectiveWithdrawal.Cards.C_roster",
+        "ProtectiveWithdrawal.Cards.C_rotation",
+        "ProtectiveWithdrawal.Cards.C_second_question",
+        "ProtectiveWithdrawal.Cards.C_shift_freq",
+        "ProtectiveWithdrawal.Cards.C_shrink",
+        "ProtectiveWithdrawal.Cards.C_single_gaps",
+        "ProtectiveWithdrawal.Cards.C_single_lower",
+        "ProtectiveWithdrawal.Cards.C_single_trace",
+        "ProtectiveWithdrawal.Cards.C_small_boxes",
+        "ProtectiveWithdrawal.Cards.C_spacing",
+        "ProtectiveWithdrawal.Cards.C_split_gaps",
+        "ProtectiveWithdrawal.Cards.C_spread_load",
+        "ProtectiveWithdrawal.Cards.C_stage_eleven",
+        "ProtectiveWithdrawal.Cards.C_stage_ten",
+        "ProtectiveWithdrawal.Cards.C_terminal",
+        "ProtectiveWithdrawal.Cards.C_three",
+        "ProtectiveWithdrawal.Cards.C_three_common",
+        "ProtectiveWithdrawal.Cards.C_three_low",
+        "ProtectiveWithdrawal.Cards.C_three_personal",
+        "ProtectiveWithdrawal.Cards.C_three_residues",
+        "ProtectiveWithdrawal.Cards.C_threshold",
+        "ProtectiveWithdrawal.Cards.C_tokens",
+        "ProtectiveWithdrawal.Cards.C_trace_log",
+        "ProtectiveWithdrawal.Cards.C_tree_policy",
+        "ProtectiveWithdrawal.Cards.C_two_offers",
+        "ProtectiveWithdrawal.Cards.C_unanimity",
+        "ProtectiveWithdrawal.Cards.C_uniform_blocks",
+        "ProtectiveWithdrawal.Cards.C_uniform_trace",
+        "ProtectiveWithdrawal.Cards.C_upper_invariant",
+        "ProtectiveWithdrawal.Cards.C_upper_lift",
+        "ProtectiveWithdrawal.Cards.C_volunteer",
+        "ProtectiveWithdrawal.Cards.C_whole_log",
+        "ProtectiveWithdrawal.Cards.C_whole_policy",
+        "ProtectiveWithdrawal.Cards.C_wide_a",
+        "ProtectiveWithdrawal.Cards.C_wide_b",
+        "ProtectiveWithdrawal.Cards.C_wide_boxes",
+        "ProtectiveWithdrawal.Cards.C_wide_c",
+        "ProtectiveWithdrawal.Cards.C_wide_count",
+        "ProtectiveWithdrawal.Cards.C_wide_d",
+        "ProtectiveWithdrawal.Cards.C_wide_e",
+        "ProtectiveWithdrawal.Cards.C_wide_masks",
+        "ProtectiveWithdrawal.Cards.C_width",
+        "ProtectiveWithdrawal.Cards.C_window_class",
+        "ProtectiveWithdrawal.Cards.C_window_lift",
+        "ProtectiveWithdrawal.Cards.C_winning_states",
+        "ProtectiveWithdrawal.Cards.C_work",
+        "ProtectiveWithdrawal.Cards.C_work_process"
+      ],
+      "comparison_seconds": 10787.711,
+      "constructions": [
+        "ProtectiveWithdrawal.Cards.S_affordable_v1",
+        "ProtectiveWithdrawal.Cards.S_all_replies_v1",
+        "ProtectiveWithdrawal.Cards.S_any_pairs_v1",
+        "ProtectiveWithdrawal.Cards.S_arena_v1",
+        "ProtectiveWithdrawal.Cards.S_band_log_v1",
+        "ProtectiveWithdrawal.Cards.S_bands_v1",
+        "ProtectiveWithdrawal.Cards.S_barrier_v1",
+        "ProtectiveWithdrawal.Cards.S_best_response_v1",
+        "ProtectiveWithdrawal.Cards.S_block_policy_v1",
+        "ProtectiveWithdrawal.Cards.S_block_queue_v1",
+        "ProtectiveWithdrawal.Cards.S_block_staff_v1",
+        "ProtectiveWithdrawal.Cards.S_block_weight_v1",
+        "ProtectiveWithdrawal.Cards.S_both_rules_v1",
+        "ProtectiveWithdrawal.Cards.S_box_count_v1",
+        "ProtectiveWithdrawal.Cards.S_charge_tree_v1",
+        "ProtectiveWithdrawal.Cards.S_checked_corners_v1",
+        "ProtectiveWithdrawal.Cards.S_coherence_v1",
+        "ProtectiveWithdrawal.Cards.S_commitment_v1",
+        "ProtectiveWithdrawal.Cards.S_count_from_corners_v1",
+        "ProtectiveWithdrawal.Cards.S_cut_window_v1",
+        "ProtectiveWithdrawal.Cards.S_cycle_count_v1",
+        "ProtectiveWithdrawal.Cards.S_day_layout_v1",
+        "ProtectiveWithdrawal.Cards.S_day_sum_v1",
+        "ProtectiveWithdrawal.Cards.S_delay_v1",
+        "ProtectiveWithdrawal.Cards.S_departments_v1",
+        "ProtectiveWithdrawal.Cards.S_depth_barrier_v1",
+        "ProtectiveWithdrawal.Cards.S_disc_mass_v1",
+        "ProtectiveWithdrawal.Cards.S_discount_policy_v1",
+        "ProtectiveWithdrawal.Cards.S_drop_v1",
+        "ProtectiveWithdrawal.Cards.S_eligibility_v1",
+        "ProtectiveWithdrawal.Cards.S_erasure_v1",
+        "ProtectiveWithdrawal.Cards.S_even_v1",
+        "ProtectiveWithdrawal.Cards.S_exact_blocks_v1",
+        "ProtectiveWithdrawal.Cards.S_exact_names_v1",
+        "ProtectiveWithdrawal.Cards.S_exact_score_v1",
+        "ProtectiveWithdrawal.Cards.S_exact_trace_v1",
+        "ProtectiveWithdrawal.Cards.S_exchange_v1",
+        "ProtectiveWithdrawal.Cards.S_fifo_v1",
+        "ProtectiveWithdrawal.Cards.S_fifteen_v1",
+        "ProtectiveWithdrawal.Cards.S_finite_tree_v1",
+        "ProtectiveWithdrawal.Cards.S_five_backlog_v1",
+        "ProtectiveWithdrawal.Cards.S_five_v1",
+        "ProtectiveWithdrawal.Cards.S_followup_v1",
+        "ProtectiveWithdrawal.Cards.S_frequency_v1",
+        "ProtectiveWithdrawal.Cards.S_gap_window_v1",
+        "ProtectiveWithdrawal.Cards.S_general_deadline_v1",
+        "ProtectiveWithdrawal.Cards.S_greedy_count_v1",
+        "ProtectiveWithdrawal.Cards.S_group_trace_v1",
+        "ProtectiveWithdrawal.Cards.S_handover_example_v1",
+        "ProtectiveWithdrawal.Cards.S_harmonic_v1",
+        "ProtectiveWithdrawal.Cards.S_indifference_v1",
+        "ProtectiveWithdrawal.Cards.S_interval_v1",
+        "ProtectiveWithdrawal.Cards.S_level_order_v1",
+        "ProtectiveWithdrawal.Cards.S_list_count_v1",
+        "ProtectiveWithdrawal.Cards.S_lottery_v1",
+        "ProtectiveWithdrawal.Cards.S_low_dates_v1",
+        "ProtectiveWithdrawal.Cards.S_lower_bridge_v1",
+        "ProtectiveWithdrawal.Cards.S_minimal_pool_v1",
+        "ProtectiveWithdrawal.Cards.S_mixed_zero_v1",
+        "ProtectiveWithdrawal.Cards.S_negative_rows_v1",
+        "ProtectiveWithdrawal.Cards.S_negative_sound_v1",
+        "ProtectiveWithdrawal.Cards.S_negotiation_v1",
+        "ProtectiveWithdrawal.Cards.S_odd_pool_v1",
+        "ProtectiveWithdrawal.Cards.S_offer_examples_v1",
+        "ProtectiveWithdrawal.Cards.S_offer_tools_v1",
+        "ProtectiveWithdrawal.Cards.S_oldest_v1",
+        "ProtectiveWithdrawal.Cards.S_one_slot_v1",
+        "ProtectiveWithdrawal.Cards.S_outside_count_v1",
+        "ProtectiveWithdrawal.Cards.S_pack_proof_v1",
+        "ProtectiveWithdrawal.Cards.S_packed_stages_v1",
+        "ProtectiveWithdrawal.Cards.S_pair_cost_v1",
+        "ProtectiveWithdrawal.Cards.S_pairing_v1",
+        "ProtectiveWithdrawal.Cards.S_parity_window_v1",
+        "ProtectiveWithdrawal.Cards.S_periodic_count_v1",
+        "ProtectiveWithdrawal.Cards.S_plan_count_v1",
+        "ProtectiveWithdrawal.Cards.S_policy_count_v1",
+        "ProtectiveWithdrawal.Cards.S_pool_blocks_v1",
+        "ProtectiveWithdrawal.Cards.S_positive_levels_v1",
+        "ProtectiveWithdrawal.Cards.S_positive_trace_v1",
+        "ProtectiveWithdrawal.Cards.S_power_mean_v1",
+        "ProtectiveWithdrawal.Cards.S_power_potential_v1",
+        "ProtectiveWithdrawal.Cards.S_public_model_v1",
+        "ProtectiveWithdrawal.Cards.S_queue_sizes_v1",
+        "ProtectiveWithdrawal.Cards.S_quiet_boxes_v1",
+        "ProtectiveWithdrawal.Cards.S_quiet_count_v1",
+        "ProtectiveWithdrawal.Cards.S_quiet_data_v1",
+        "ProtectiveWithdrawal.Cards.S_quiet_fixed_v1",
+        "ProtectiveWithdrawal.Cards.S_quiet_tail_v1",
+        "ProtectiveWithdrawal.Cards.S_quiet_window_v1",
+        "ProtectiveWithdrawal.Cards.S_rank_depth_v1",
+        "ProtectiveWithdrawal.Cards.S_ranks_first_v1",
+        "ProtectiveWithdrawal.Cards.S_ranks_last_v1",
+        "ProtectiveWithdrawal.Cards.S_rate_need_v1",
+        "ProtectiveWithdrawal.Cards.S_real_frequency_v1",
+        "ProtectiveWithdrawal.Cards.S_realize_v1",
+        "ProtectiveWithdrawal.Cards.S_recovery_example_v1",
+        "ProtectiveWithdrawal.Cards.S_recovery_v1",
+        "ProtectiveWithdrawal.Cards.S_reg_cost_v1",
+        "ProtectiveWithdrawal.Cards.S_replies_v1",
+        "ProtectiveWithdrawal.Cards.S_roster_v1",
+        "ProtectiveWithdrawal.Cards.S_rotation_v1",
+        "ProtectiveWithdrawal.Cards.S_second_question_v1",
+        "ProtectiveWithdrawal.Cards.S_shift_freq_v1",
+        "ProtectiveWithdrawal.Cards.S_shrink_v1",
+        "ProtectiveWithdrawal.Cards.S_single_gaps_v1",
+        "ProtectiveWithdrawal.Cards.S_single_lower_v1",
+        "ProtectiveWithdrawal.Cards.S_single_trace_v1",
+        "ProtectiveWithdrawal.Cards.S_small_boxes_v1",
+        "ProtectiveWithdrawal.Cards.S_spacing_v1",
+        "ProtectiveWithdrawal.Cards.S_split_gaps_v1",
+        "ProtectiveWithdrawal.Cards.S_spread_load_v1",
+        "ProtectiveWithdrawal.Cards.S_stage_eleven_v1",
+        "ProtectiveWithdrawal.Cards.S_stage_ten_v1",
+        "ProtectiveWithdrawal.Cards.S_terminal_v1",
+        "ProtectiveWithdrawal.Cards.S_three_common_v1",
+        "ProtectiveWithdrawal.Cards.S_three_low_v1",
+        "ProtectiveWithdrawal.Cards.S_three_personal_v1",
+        "ProtectiveWithdrawal.Cards.S_three_residues_v1",
+        "ProtectiveWithdrawal.Cards.S_three_v1",
+        "ProtectiveWithdrawal.Cards.S_threshold_v1",
+        "ProtectiveWithdrawal.Cards.S_tokens_v1",
+        "ProtectiveWithdrawal.Cards.S_trace_log_v1",
+        "ProtectiveWithdrawal.Cards.S_tree_policy_v1",
+        "ProtectiveWithdrawal.Cards.S_two_offers_v1",
+        "ProtectiveWithdrawal.Cards.S_unanimity_v1",
+        "ProtectiveWithdrawal.Cards.S_uniform_blocks_v1",
+        "ProtectiveWithdrawal.Cards.S_uniform_trace_v1",
+        "ProtectiveWithdrawal.Cards.S_upper_invariant_v1",
+        "ProtectiveWithdrawal.Cards.S_upper_lift_v1",
+        "ProtectiveWithdrawal.Cards.S_volunteer_v1",
+        "ProtectiveWithdrawal.Cards.S_whole_log_v1",
+        "ProtectiveWithdrawal.Cards.S_whole_policy_v1",
+        "ProtectiveWithdrawal.Cards.S_wide_a_v1",
+        "ProtectiveWithdrawal.Cards.S_wide_b_v1",
+        "ProtectiveWithdrawal.Cards.S_wide_boxes_v1",
+        "ProtectiveWithdrawal.Cards.S_wide_c_v1",
+        "ProtectiveWithdrawal.Cards.S_wide_count_v1",
+        "ProtectiveWithdrawal.Cards.S_wide_d_v1",
+        "ProtectiveWithdrawal.Cards.S_wide_e_v1",
+        "ProtectiveWithdrawal.Cards.S_wide_masks_v1",
+        "ProtectiveWithdrawal.Cards.S_width_v1",
+        "ProtectiveWithdrawal.Cards.S_window_class_v1",
+        "ProtectiveWithdrawal.Cards.S_window_lift_v1",
+        "ProtectiveWithdrawal.Cards.S_winning_states_v1",
+        "ProtectiveWithdrawal.Cards.S_work_process_v1",
+        "ProtectiveWithdrawal.Cards.S_work_v1"
+      ],
+      "exit": 0,
+      "kernel_record": {
+        "accepted_lines": [
+          "Running con-ron kernel on solution",
+          "con-ron: accepted 30325 declarations (--verified)",
+          "con-ron kernel accepts the solution",
+          "Running nanoda kernel on solution",
+          "nanoda kernel accepts the solution",
+          "Running Lean default kernel on solution",
+          "Lean default kernel accepts the solution",
+          "Your solution is okay!"
+        ],
+        "con_ron_declarations": 30325,
+        "elapsed_from_guest_start_s": {
+          "con_ron_accept": 3234.276,
+          "con_ron_start": 1005.417,
+          "lean_accept": 10787.42,
+          "lean_start": 6320.209,
+          "nanoda_accept": 6320.185,
+          "nanoda_start": 3234.405,
+          "success": 10787.428
+        }
+      },
+      "kernels": [
+        "con-ron",
+        "nanoda",
+        "Lean default"
+      ],
+      "local_job": {
+        "command_limit_seconds": 14000,
+        "cpus": 1,
+        "elapsed_seconds": 11034.526,
+        "job_limit_seconds": 14400,
+        "memory_limit_bytes": 5368709120,
+        "network": false,
+        "oom_kills": 0,
+        "peak_cgroup_bytes": 5368709120,
+        "swap_limit_bytes": 0,
+        "work_tmpfs_bytes": 872415232
+      },
+      "propositions": [
+        "ProtectiveWithdrawal.Cards.T_affordable",
+        "ProtectiveWithdrawal.Cards.T_all_replies",
+        "ProtectiveWithdrawal.Cards.T_any_pairs",
+        "ProtectiveWithdrawal.Cards.T_arena",
+        "ProtectiveWithdrawal.Cards.T_band_log",
+        "ProtectiveWithdrawal.Cards.T_bands",
+        "ProtectiveWithdrawal.Cards.T_barrier",
+        "ProtectiveWithdrawal.Cards.T_best_response",
+        "ProtectiveWithdrawal.Cards.T_block_policy",
+        "ProtectiveWithdrawal.Cards.T_block_queue",
+        "ProtectiveWithdrawal.Cards.T_block_staff",
+        "ProtectiveWithdrawal.Cards.T_block_weight",
+        "ProtectiveWithdrawal.Cards.T_both_rules",
+        "ProtectiveWithdrawal.Cards.T_box_count",
+        "ProtectiveWithdrawal.Cards.T_charge_tree",
+        "ProtectiveWithdrawal.Cards.T_checked_corners",
+        "ProtectiveWithdrawal.Cards.T_coherence",
+        "ProtectiveWithdrawal.Cards.T_commitment",
+        "ProtectiveWithdrawal.Cards.T_count_from_corners",
+        "ProtectiveWithdrawal.Cards.T_cut_window",
+        "ProtectiveWithdrawal.Cards.T_cycle_count",
+        "ProtectiveWithdrawal.Cards.T_day_layout",
+        "ProtectiveWithdrawal.Cards.T_day_sum",
+        "ProtectiveWithdrawal.Cards.T_delay",
+        "ProtectiveWithdrawal.Cards.T_departments",
+        "ProtectiveWithdrawal.Cards.T_depth_barrier",
+        "ProtectiveWithdrawal.Cards.T_disc_mass",
+        "ProtectiveWithdrawal.Cards.T_discount_policy",
+        "ProtectiveWithdrawal.Cards.T_drop",
+        "ProtectiveWithdrawal.Cards.T_eligibility",
+        "ProtectiveWithdrawal.Cards.T_erasure",
+        "ProtectiveWithdrawal.Cards.T_even",
+        "ProtectiveWithdrawal.Cards.T_exact_blocks",
+        "ProtectiveWithdrawal.Cards.T_exact_names",
+        "ProtectiveWithdrawal.Cards.T_exact_score",
+        "ProtectiveWithdrawal.Cards.T_exact_trace",
+        "ProtectiveWithdrawal.Cards.T_exchange",
+        "ProtectiveWithdrawal.Cards.T_fifo",
+        "ProtectiveWithdrawal.Cards.T_fifteen",
+        "ProtectiveWithdrawal.Cards.T_finite_tree",
+        "ProtectiveWithdrawal.Cards.T_five",
+        "ProtectiveWithdrawal.Cards.T_five_backlog",
+        "ProtectiveWithdrawal.Cards.T_followup",
+        "ProtectiveWithdrawal.Cards.T_frequency",
+        "ProtectiveWithdrawal.Cards.T_gap_window",
+        "ProtectiveWithdrawal.Cards.T_general_deadline",
+        "ProtectiveWithdrawal.Cards.T_greedy_count",
+        "ProtectiveWithdrawal.Cards.T_group_trace",
+        "ProtectiveWithdrawal.Cards.T_handover_example",
+        "ProtectiveWithdrawal.Cards.T_harmonic",
+        "ProtectiveWithdrawal.Cards.T_indifference",
+        "ProtectiveWithdrawal.Cards.T_interval",
+        "ProtectiveWithdrawal.Cards.T_level_order",
+        "ProtectiveWithdrawal.Cards.T_list_count",
+        "ProtectiveWithdrawal.Cards.T_lottery",
+        "ProtectiveWithdrawal.Cards.T_low_dates",
+        "ProtectiveWithdrawal.Cards.T_lower_bridge",
+        "ProtectiveWithdrawal.Cards.T_minimal_pool",
+        "ProtectiveWithdrawal.Cards.T_mixed_zero",
+        "ProtectiveWithdrawal.Cards.T_negative_rows",
+        "ProtectiveWithdrawal.Cards.T_negative_sound",
+        "ProtectiveWithdrawal.Cards.T_negotiation",
+        "ProtectiveWithdrawal.Cards.T_odd_pool",
+        "ProtectiveWithdrawal.Cards.T_offer_examples",
+        "ProtectiveWithdrawal.Cards.T_offer_tools",
+        "ProtectiveWithdrawal.Cards.T_oldest",
+        "ProtectiveWithdrawal.Cards.T_one_slot",
+        "ProtectiveWithdrawal.Cards.T_outside_count",
+        "ProtectiveWithdrawal.Cards.T_pack_proof",
+        "ProtectiveWithdrawal.Cards.T_packed_stages",
+        "ProtectiveWithdrawal.Cards.T_pair_cost",
+        "ProtectiveWithdrawal.Cards.T_pairing",
+        "ProtectiveWithdrawal.Cards.T_parity_window",
+        "ProtectiveWithdrawal.Cards.T_periodic_count",
+        "ProtectiveWithdrawal.Cards.T_plan_count",
+        "ProtectiveWithdrawal.Cards.T_policy_count",
+        "ProtectiveWithdrawal.Cards.T_pool_blocks",
+        "ProtectiveWithdrawal.Cards.T_positive_levels",
+        "ProtectiveWithdrawal.Cards.T_positive_trace",
+        "ProtectiveWithdrawal.Cards.T_power_mean",
+        "ProtectiveWithdrawal.Cards.T_power_potential",
+        "ProtectiveWithdrawal.Cards.T_public_model",
+        "ProtectiveWithdrawal.Cards.T_queue_sizes",
+        "ProtectiveWithdrawal.Cards.T_quiet_boxes",
+        "ProtectiveWithdrawal.Cards.T_quiet_count",
+        "ProtectiveWithdrawal.Cards.T_quiet_data",
+        "ProtectiveWithdrawal.Cards.T_quiet_fixed",
+        "ProtectiveWithdrawal.Cards.T_quiet_tail",
+        "ProtectiveWithdrawal.Cards.T_quiet_window",
+        "ProtectiveWithdrawal.Cards.T_rank_depth",
+        "ProtectiveWithdrawal.Cards.T_ranks_first",
+        "ProtectiveWithdrawal.Cards.T_ranks_last",
+        "ProtectiveWithdrawal.Cards.T_rate_need",
+        "ProtectiveWithdrawal.Cards.T_real_frequency",
+        "ProtectiveWithdrawal.Cards.T_realize",
+        "ProtectiveWithdrawal.Cards.T_recovery",
+        "ProtectiveWithdrawal.Cards.T_recovery_example",
+        "ProtectiveWithdrawal.Cards.T_reg_cost",
+        "ProtectiveWithdrawal.Cards.T_replies",
+        "ProtectiveWithdrawal.Cards.T_roster",
+        "ProtectiveWithdrawal.Cards.T_rotation",
+        "ProtectiveWithdrawal.Cards.T_second_question",
+        "ProtectiveWithdrawal.Cards.T_shift_freq",
+        "ProtectiveWithdrawal.Cards.T_shrink",
+        "ProtectiveWithdrawal.Cards.T_single_gaps",
+        "ProtectiveWithdrawal.Cards.T_single_lower",
+        "ProtectiveWithdrawal.Cards.T_single_trace",
+        "ProtectiveWithdrawal.Cards.T_small_boxes",
+        "ProtectiveWithdrawal.Cards.T_spacing",
+        "ProtectiveWithdrawal.Cards.T_split_gaps",
+        "ProtectiveWithdrawal.Cards.T_spread_load",
+        "ProtectiveWithdrawal.Cards.T_stage_eleven",
+        "ProtectiveWithdrawal.Cards.T_stage_ten",
+        "ProtectiveWithdrawal.Cards.T_terminal",
+        "ProtectiveWithdrawal.Cards.T_three",
+        "ProtectiveWithdrawal.Cards.T_three_common",
+        "ProtectiveWithdrawal.Cards.T_three_low",
+        "ProtectiveWithdrawal.Cards.T_three_personal",
+        "ProtectiveWithdrawal.Cards.T_three_residues",
+        "ProtectiveWithdrawal.Cards.T_threshold",
+        "ProtectiveWithdrawal.Cards.T_tokens",
+        "ProtectiveWithdrawal.Cards.T_trace_log",
+        "ProtectiveWithdrawal.Cards.T_tree_policy",
+        "ProtectiveWithdrawal.Cards.T_two_offers",
+        "ProtectiveWithdrawal.Cards.T_unanimity",
+        "ProtectiveWithdrawal.Cards.T_uniform_blocks",
+        "ProtectiveWithdrawal.Cards.T_uniform_trace",
+        "ProtectiveWithdrawal.Cards.T_upper_invariant",
+        "ProtectiveWithdrawal.Cards.T_upper_lift",
+        "ProtectiveWithdrawal.Cards.T_volunteer",
+        "ProtectiveWithdrawal.Cards.T_whole_log",
+        "ProtectiveWithdrawal.Cards.T_whole_policy",
+        "ProtectiveWithdrawal.Cards.T_wide_a",
+        "ProtectiveWithdrawal.Cards.T_wide_b",
+        "ProtectiveWithdrawal.Cards.T_wide_boxes",
+        "ProtectiveWithdrawal.Cards.T_wide_c",
+        "ProtectiveWithdrawal.Cards.T_wide_count",
+        "ProtectiveWithdrawal.Cards.T_wide_d",
+        "ProtectiveWithdrawal.Cards.T_wide_e",
+        "ProtectiveWithdrawal.Cards.T_wide_masks",
+        "ProtectiveWithdrawal.Cards.T_width",
+        "ProtectiveWithdrawal.Cards.T_window_class",
+        "ProtectiveWithdrawal.Cards.T_window_lift",
+        "ProtectiveWithdrawal.Cards.T_winning_states",
+        "ProtectiveWithdrawal.Cards.T_work",
+        "ProtectiveWithdrawal.Cards.T_work_process"
+      ],
+      "shared_model_definitions": [
+        "ProtectiveWithdrawal.Cards.PWAbsent",
+        "ProtectiveWithdrawal.Cards.PWActive",
+        "ProtectiveWithdrawal.Cards.PWAgreement",
+        "ProtectiveWithdrawal.Cards.PWAllowable",
+        "ProtectiveWithdrawal.Cards.PWAt",
+        "ProtectiveWithdrawal.Cards.PWAuth",
+        "ProtectiveWithdrawal.Cards.PWBoundedLoads",
+        "ProtectiveWithdrawal.Cards.PWCausal",
+        "ProtectiveWithdrawal.Cards.PWCharge",
+        "ProtectiveWithdrawal.Cards.PWCover",
+        "ProtectiveWithdrawal.Cards.PWDay",
+        "ProtectiveWithdrawal.Cards.PWDay.back",
+        "ProtectiveWithdrawal.Cards.PWDay.first",
+        "ProtectiveWithdrawal.Cards.PWDay.give",
+        "ProtectiveWithdrawal.Cards.PWDay.holder",
+        "ProtectiveWithdrawal.Cards.PWDay.own",
+        "ProtectiveWithdrawal.Cards.PWDayOK",
+        "ProtectiveWithdrawal.Cards.PWDelay",
+        "ProtectiveWithdrawal.Cards.PWDelayOK",
+        "ProtectiveWithdrawal.Cards.PWDemand",
+        "ProtectiveWithdrawal.Cards.PWDept",
+        "ProtectiveWithdrawal.Cards.PWDiscounted",
+        "ProtectiveWithdrawal.Cards.PWDist",
+        "ProtectiveWithdrawal.Cards.PWErases",
+        "ProtectiveWithdrawal.Cards.PWExact",
+        "ProtectiveWithdrawal.Cards.PWFeasible",
+        "ProtectiveWithdrawal.Cards.PWHasAgreement",
+        "ProtectiveWithdrawal.Cards.PWHides",
+        "ProtectiveWithdrawal.Cards.PWLaw",
+        "ProtectiveWithdrawal.Cards.PWLawOK",
+        "ProtectiveWithdrawal.Cards.PWLegal",
+        "ProtectiveWithdrawal.Cards.PWLists",
+        "ProtectiveWithdrawal.Cards.PWMechanism",
+        "ProtectiveWithdrawal.Cards.PWMechanismOK",
+        "ProtectiveWithdrawal.Cards.PWMinimalList",
+        "ProtectiveWithdrawal.Cards.PWMinimum",
+        "ProtectiveWithdrawal.Cards.PWNames",
+        "ProtectiveWithdrawal.Cards.PWOddGaps",
+        "ProtectiveWithdrawal.Cards.PWOfferMode",
+        "ProtectiveWithdrawal.Cards.PWOfferMode.individual",
+        "ProtectiveWithdrawal.Cards.PWOfferMode.single",
+        "ProtectiveWithdrawal.Cards.PWOfferMode.whole",
+        "ProtectiveWithdrawal.Cards.PWOfferSuccess",
+        "ProtectiveWithdrawal.Cards.PWOffered",
+        "ProtectiveWithdrawal.Cards.PWOutside",
+        "ProtectiveWithdrawal.Cards.PWPair",
+        "ProtectiveWithdrawal.Cards.PWPath",
+        "ProtectiveWithdrawal.Cards.PWPolicy",
+        "ProtectiveWithdrawal.Cards.PWPoolCount",
+        "ProtectiveWithdrawal.Cards.PWPoolWindow",
+        "ProtectiveWithdrawal.Cards.PWQueues",
+        "ProtectiveWithdrawal.Cards.PWReader",
+        "ProtectiveWithdrawal.Cards.PWRecFeasible",
+        "ProtectiveWithdrawal.Cards.PWRecGame",
+        "ProtectiveWithdrawal.Cards.PWRecSafe",
+        "ProtectiveWithdrawal.Cards.PWRecState",
+        "ProtectiveWithdrawal.Cards.PWRecStep",
+        "ProtectiveWithdrawal.Cards.PWRefusals",
+        "ProtectiveWithdrawal.Cards.PWRegBestResponse",
+        "ProtectiveWithdrawal.Cards.PWRegExpected",
+        "ProtectiveWithdrawal.Cards.PWRegFixedPayoff",
+        "ProtectiveWithdrawal.Cards.PWRegLegal",
+        "ProtectiveWithdrawal.Cards.PWRegMixedNash",
+        "ProtectiveWithdrawal.Cards.PWRegPayoff",
+        "ProtectiveWithdrawal.Cards.PWRegPool",
+        "ProtectiveWithdrawal.Cards.PWRegPureNash",
+        "ProtectiveWithdrawal.Cards.PWRegSuccess",
+        "ProtectiveWithdrawal.Cards.PWRegistration",
+        "ProtectiveWithdrawal.Cards.PWReport",
+        "ProtectiveWithdrawal.Cards.PWReturned",
+        "ProtectiveWithdrawal.Cards.PWSchedule",
+        "ProtectiveWithdrawal.Cards.PWSize",
+        "ProtectiveWithdrawal.Cards.PWStream",
+        "ProtectiveWithdrawal.Cards.PWSum",
+        "ProtectiveWithdrawal.Cards.PWTaskCausal",
+        "ProtectiveWithdrawal.Cards.PWTaskPolicy",
+        "ProtectiveWithdrawal.Cards.PWTrace",
+        "ProtectiveWithdrawal.Cards.PWTraceCutoff",
+        "ProtectiveWithdrawal.Cards.PWTraceOK",
+        "ProtectiveWithdrawal.Cards.PWTruthful",
+        "ProtectiveWithdrawal.Cards.PWUtility",
+        "ProtectiveWithdrawal.Cards.PWWidth",
+        "ProtectiveWithdrawal.Cards.PWWinSet",
+        "ProtectiveWithdrawal.Cards.PWWindow"
+      ],
+      "solution": {
+        "bytes": 392436249,
+        "sha256": "f03619001b924b5fecfda19c3fcb484d9c7951ecc488c02fd874d3e3ccdc459d"
+      },
+      "targets": [
+        "ProtectiveWithdrawal.Cards.paper_affordable",
+        "ProtectiveWithdrawal.Cards.paper_all_replies",
+        "ProtectiveWithdrawal.Cards.paper_any_pairs",
+        "ProtectiveWithdrawal.Cards.paper_both_rules",
+        "ProtectiveWithdrawal.Cards.paper_commitment",
+        "ProtectiveWithdrawal.Cards.paper_delay",
+        "ProtectiveWithdrawal.Cards.paper_departments",
+        "ProtectiveWithdrawal.Cards.paper_erasure",
+        "ProtectiveWithdrawal.Cards.paper_even",
+        "ProtectiveWithdrawal.Cards.paper_exact_names",
+        "ProtectiveWithdrawal.Cards.paper_exchange",
+        "ProtectiveWithdrawal.Cards.paper_fifo",
+        "ProtectiveWithdrawal.Cards.paper_fifteen",
+        "ProtectiveWithdrawal.Cards.paper_finite_tree",
+        "ProtectiveWithdrawal.Cards.paper_five",
+        "ProtectiveWithdrawal.Cards.paper_five_backlog",
+        "ProtectiveWithdrawal.Cards.paper_followup",
+        "ProtectiveWithdrawal.Cards.paper_gap_window",
+        "ProtectiveWithdrawal.Cards.paper_general_deadline",
+        "ProtectiveWithdrawal.Cards.paper_handover_example",
+        "ProtectiveWithdrawal.Cards.paper_harmonic",
+        "ProtectiveWithdrawal.Cards.paper_indifference",
+        "ProtectiveWithdrawal.Cards.paper_minimal_pool",
+        "ProtectiveWithdrawal.Cards.paper_negotiation",
+        "ProtectiveWithdrawal.Cards.paper_offer_examples",
+        "ProtectiveWithdrawal.Cards.paper_one_slot",
+        "ProtectiveWithdrawal.Cards.paper_public_model",
+        "ProtectiveWithdrawal.Cards.paper_queue_sizes",
+        "ProtectiveWithdrawal.Cards.paper_quiet_count",
+        "ProtectiveWithdrawal.Cards.paper_quiet_fixed",
+        "ProtectiveWithdrawal.Cards.paper_real_frequency",
+        "ProtectiveWithdrawal.Cards.paper_realize",
+        "ProtectiveWithdrawal.Cards.paper_recovery",
+        "ProtectiveWithdrawal.Cards.paper_recovery_example",
+        "ProtectiveWithdrawal.Cards.paper_second_question",
+        "ProtectiveWithdrawal.Cards.paper_single_lower",
+        "ProtectiveWithdrawal.Cards.paper_stage_eleven",
+        "ProtectiveWithdrawal.Cards.paper_stage_ten",
+        "ProtectiveWithdrawal.Cards.paper_terminal",
+        "ProtectiveWithdrawal.Cards.paper_three",
+        "ProtectiveWithdrawal.Cards.paper_three_low",
+        "ProtectiveWithdrawal.Cards.paper_three_residues",
+        "ProtectiveWithdrawal.Cards.paper_uniform_blocks",
+        "ProtectiveWithdrawal.Cards.paper_volunteer",
+        "ProtectiveWithdrawal.Cards.paper_winning_states",
+        "ProtectiveWithdrawal.Cards.paper_work",
+        "ProtectiveWithdrawal.Cards.paper_work_process",
+        "ProtectiveWithdrawal.Cards.recurring_relief"
+      ]
+    }
+  ],
+  "configuration_sha256": "730fe54a7e8aecaa21895631d7522e379afb88fc788a81f4bdfccbf93c41d814",
+  "empty_project_rerun": {
+    "all_targets_in_one_run": true,
+    "axiom_reports": 194,
+    "challenge": {
+      "bytes": 89235597,
+      "sha256": "41696100aec786834ff0be0183c20495aa7e704a3c1952cc4b0a45991e6ba86c"
+    },
+    "closed": [
+      "ProtectiveWithdrawal.Cards.C_affordable",
+      "ProtectiveWithdrawal.Cards.C_all_replies",
+      "ProtectiveWithdrawal.Cards.C_any_pairs",
+      "ProtectiveWithdrawal.Cards.C_arena",
+      "ProtectiveWithdrawal.Cards.C_band_log",
+      "ProtectiveWithdrawal.Cards.C_bands",
+      "ProtectiveWithdrawal.Cards.C_barrier",
+      "ProtectiveWithdrawal.Cards.C_best_response",
+      "ProtectiveWithdrawal.Cards.C_block_policy",
+      "ProtectiveWithdrawal.Cards.C_block_queue",
+      "ProtectiveWithdrawal.Cards.C_block_staff",
+      "ProtectiveWithdrawal.Cards.C_block_weight",
+      "ProtectiveWithdrawal.Cards.C_both_rules",
+      "ProtectiveWithdrawal.Cards.C_box_count",
+      "ProtectiveWithdrawal.Cards.C_charge_tree",
+      "ProtectiveWithdrawal.Cards.C_checked_corners",
+      "ProtectiveWithdrawal.Cards.C_coherence",
+      "ProtectiveWithdrawal.Cards.C_commitment",
+      "ProtectiveWithdrawal.Cards.C_count_from_corners",
+      "ProtectiveWithdrawal.Cards.C_cut_window",
+      "ProtectiveWithdrawal.Cards.C_cycle_count",
+      "ProtectiveWithdrawal.Cards.C_day_layout",
+      "ProtectiveWithdrawal.Cards.C_day_sum",
+      "ProtectiveWithdrawal.Cards.C_delay",
+      "ProtectiveWithdrawal.Cards.C_departments",
+      "ProtectiveWithdrawal.Cards.C_depth_barrier",
+      "ProtectiveWithdrawal.Cards.C_disc_mass",
+      "ProtectiveWithdrawal.Cards.C_discount_policy",
+      "ProtectiveWithdrawal.Cards.C_drop",
+      "ProtectiveWithdrawal.Cards.C_eligibility",
+      "ProtectiveWithdrawal.Cards.C_erasure",
+      "ProtectiveWithdrawal.Cards.C_even",
+      "ProtectiveWithdrawal.Cards.C_exact_blocks",
+      "ProtectiveWithdrawal.Cards.C_exact_names",
+      "ProtectiveWithdrawal.Cards.C_exact_score",
+      "ProtectiveWithdrawal.Cards.C_exact_trace",
+      "ProtectiveWithdrawal.Cards.C_exchange",
+      "ProtectiveWithdrawal.Cards.C_fifo",
+      "ProtectiveWithdrawal.Cards.C_fifteen",
+      "ProtectiveWithdrawal.Cards.C_finite_tree",
+      "ProtectiveWithdrawal.Cards.C_five",
+      "ProtectiveWithdrawal.Cards.C_five_backlog",
+      "ProtectiveWithdrawal.Cards.C_followup",
+      "ProtectiveWithdrawal.Cards.C_frequency",
+      "ProtectiveWithdrawal.Cards.C_gap_window",
+      "ProtectiveWithdrawal.Cards.C_general_deadline",
+      "ProtectiveWithdrawal.Cards.C_greedy_count",
+      "ProtectiveWithdrawal.Cards.C_group_trace",
+      "ProtectiveWithdrawal.Cards.C_handover_example",
+      "ProtectiveWithdrawal.Cards.C_harmonic",
+      "ProtectiveWithdrawal.Cards.C_indifference",
+      "ProtectiveWithdrawal.Cards.C_interval",
+      "ProtectiveWithdrawal.Cards.C_level_order",
+      "ProtectiveWithdrawal.Cards.C_list_count",
+      "ProtectiveWithdrawal.Cards.C_lottery",
+      "ProtectiveWithdrawal.Cards.C_low_dates",
+      "ProtectiveWithdrawal.Cards.C_lower_bridge",
+      "ProtectiveWithdrawal.Cards.C_minimal_pool",
+      "ProtectiveWithdrawal.Cards.C_mixed_zero",
+      "ProtectiveWithdrawal.Cards.C_negative_rows",
+      "ProtectiveWithdrawal.Cards.C_negative_sound",
+      "ProtectiveWithdrawal.Cards.C_negotiation",
+      "ProtectiveWithdrawal.Cards.C_odd_pool",
+      "ProtectiveWithdrawal.Cards.C_offer_examples",
+      "ProtectiveWithdrawal.Cards.C_offer_tools",
+      "ProtectiveWithdrawal.Cards.C_oldest",
+      "ProtectiveWithdrawal.Cards.C_one_slot",
+      "ProtectiveWithdrawal.Cards.C_outside_count",
+      "ProtectiveWithdrawal.Cards.C_pack_proof",
+      "ProtectiveWithdrawal.Cards.C_packed_stages",
+      "ProtectiveWithdrawal.Cards.C_pair_cost",
+      "ProtectiveWithdrawal.Cards.C_pairing",
+      "ProtectiveWithdrawal.Cards.C_parity_window",
+      "ProtectiveWithdrawal.Cards.C_periodic_count",
+      "ProtectiveWithdrawal.Cards.C_plan_count",
+      "ProtectiveWithdrawal.Cards.C_policy_count",
+      "ProtectiveWithdrawal.Cards.C_pool_blocks",
+      "ProtectiveWithdrawal.Cards.C_positive_levels",
+      "ProtectiveWithdrawal.Cards.C_positive_trace",
+      "ProtectiveWithdrawal.Cards.C_power_mean",
+      "ProtectiveWithdrawal.Cards.C_power_potential",
+      "ProtectiveWithdrawal.Cards.C_public_model",
+      "ProtectiveWithdrawal.Cards.C_queue_sizes",
+      "ProtectiveWithdrawal.Cards.C_quiet_boxes",
+      "ProtectiveWithdrawal.Cards.C_quiet_count",
+      "ProtectiveWithdrawal.Cards.C_quiet_data",
+      "ProtectiveWithdrawal.Cards.C_quiet_fixed",
+      "ProtectiveWithdrawal.Cards.C_quiet_tail",
+      "ProtectiveWithdrawal.Cards.C_quiet_window",
+      "ProtectiveWithdrawal.Cards.C_rank_depth",
+      "ProtectiveWithdrawal.Cards.C_ranks_first",
+      "ProtectiveWithdrawal.Cards.C_ranks_last",
+      "ProtectiveWithdrawal.Cards.C_rate_need",
+      "ProtectiveWithdrawal.Cards.C_real_frequency",
+      "ProtectiveWithdrawal.Cards.C_realize",
+      "ProtectiveWithdrawal.Cards.C_recovery",
+      "ProtectiveWithdrawal.Cards.C_recovery_example",
+      "ProtectiveWithdrawal.Cards.C_reg_cost",
+      "ProtectiveWithdrawal.Cards.C_replies",
+      "ProtectiveWithdrawal.Cards.C_roster",
+      "ProtectiveWithdrawal.Cards.C_rotation",
+      "ProtectiveWithdrawal.Cards.C_second_question",
+      "ProtectiveWithdrawal.Cards.C_shift_freq",
+      "ProtectiveWithdrawal.Cards.C_shrink",
+      "ProtectiveWithdrawal.Cards.C_single_gaps",
+      "ProtectiveWithdrawal.Cards.C_single_lower",
+      "ProtectiveWithdrawal.Cards.C_single_trace",
+      "ProtectiveWithdrawal.Cards.C_small_boxes",
+      "ProtectiveWithdrawal.Cards.C_spacing",
+      "ProtectiveWithdrawal.Cards.C_split_gaps",
+      "ProtectiveWithdrawal.Cards.C_spread_load",
+      "ProtectiveWithdrawal.Cards.C_stage_eleven",
+      "ProtectiveWithdrawal.Cards.C_stage_ten",
+      "ProtectiveWithdrawal.Cards.C_terminal",
+      "ProtectiveWithdrawal.Cards.C_three",
+      "ProtectiveWithdrawal.Cards.C_three_common",
+      "ProtectiveWithdrawal.Cards.C_three_low",
+      "ProtectiveWithdrawal.Cards.C_three_personal",
+      "ProtectiveWithdrawal.Cards.C_three_residues",
+      "ProtectiveWithdrawal.Cards.C_threshold",
+      "ProtectiveWithdrawal.Cards.C_tokens",
+      "ProtectiveWithdrawal.Cards.C_trace_log",
+      "ProtectiveWithdrawal.Cards.C_tree_policy",
+      "ProtectiveWithdrawal.Cards.C_two_offers",
+      "ProtectiveWithdrawal.Cards.C_unanimity",
+      "ProtectiveWithdrawal.Cards.C_uniform_blocks",
+      "ProtectiveWithdrawal.Cards.C_uniform_trace",
+      "ProtectiveWithdrawal.Cards.C_upper_invariant",
+      "ProtectiveWithdrawal.Cards.C_upper_lift",
+      "ProtectiveWithdrawal.Cards.C_volunteer",
+      "ProtectiveWithdrawal.Cards.C_whole_log",
+      "ProtectiveWithdrawal.Cards.C_whole_policy",
+      "ProtectiveWithdrawal.Cards.C_wide_a",
+      "ProtectiveWithdrawal.Cards.C_wide_b",
+      "ProtectiveWithdrawal.Cards.C_wide_boxes",
+      "ProtectiveWithdrawal.Cards.C_wide_c",
+      "ProtectiveWithdrawal.Cards.C_wide_count",
+      "ProtectiveWithdrawal.Cards.C_wide_d",
+      "ProtectiveWithdrawal.Cards.C_wide_e",
+      "ProtectiveWithdrawal.Cards.C_wide_masks",
+      "ProtectiveWithdrawal.Cards.C_width",
+      "ProtectiveWithdrawal.Cards.C_window_class",
+      "ProtectiveWithdrawal.Cards.C_window_lift",
+      "ProtectiveWithdrawal.Cards.C_winning_states",
+      "ProtectiveWithdrawal.Cards.C_work",
+      "ProtectiveWithdrawal.Cards.C_work_process"
+    ],
+    "definitions": 84,
+    "exit": 0,
+    "expected_axioms": {
+      "ProtectiveWithdrawal.Cards.C_affordable": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_all_replies": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_any_pairs": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_arena": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_band_log": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_bands": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_barrier": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_best_response": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_block_policy": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_block_queue": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_block_staff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_block_weight": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_both_rules": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_box_count": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_charge_tree": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_checked_corners": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_coherence": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_commitment": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_count_from_corners": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_cut_window": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_cycle_count": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_day_layout": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_day_sum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_delay": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_departments": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_depth_barrier": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_disc_mass": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_discount_policy": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_drop": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_eligibility": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_erasure": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_even": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_exact_blocks": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_exact_names": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_exact_score": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_exact_trace": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_exchange": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_fifo": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_fifteen": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_finite_tree": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_five": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_five_backlog": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_followup": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_frequency": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_gap_window": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_general_deadline": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_greedy_count": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_group_trace": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_handover_example": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_harmonic": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_indifference": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_interval": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_level_order": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_list_count": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_lottery": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_low_dates": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_lower_bridge": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_minimal_pool": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_mixed_zero": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_negative_rows": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_negative_sound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_negotiation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_odd_pool": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_offer_examples": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_offer_tools": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_oldest": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_one_slot": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_outside_count": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_pack_proof": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_packed_stages": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_pair_cost": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_pairing": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_parity_window": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_periodic_count": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_plan_count": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_policy_count": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_pool_blocks": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_positive_levels": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_positive_trace": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_power_mean": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_power_potential": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_public_model": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_queue_sizes": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_quiet_boxes": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_quiet_count": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_quiet_data": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_quiet_fixed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_quiet_tail": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_quiet_window": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_rank_depth": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_ranks_first": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_ranks_last": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_rate_need": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_real_frequency": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_realize": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_recovery": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_recovery_example": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_reg_cost": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_replies": [
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_roster": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_rotation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_second_question": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_shift_freq": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_shrink": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_single_gaps": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_single_lower": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_single_trace": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_small_boxes": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_spacing": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_split_gaps": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_spread_load": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_stage_eleven": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_stage_ten": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_terminal": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_three": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_three_common": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_three_low": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_three_personal": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_three_residues": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_threshold": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_tokens": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_trace_log": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_tree_policy": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_two_offers": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_unanimity": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_uniform_blocks": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_uniform_trace": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_upper_invariant": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_upper_lift": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_volunteer": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_whole_log": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_whole_policy": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_wide_a": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_wide_b": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_wide_boxes": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_wide_c": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_wide_count": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_wide_d": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_wide_e": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_wide_masks": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_width": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_window_class": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_window_lift": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_winning_states": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_work": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.C_work_process": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_affordable": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_all_replies": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_any_pairs": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_both_rules": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_commitment": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_delay": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_departments": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_erasure": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_even": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_exact_names": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_exchange": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_fifo": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_fifteen": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_finite_tree": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_five": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_five_backlog": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_followup": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_gap_window": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_general_deadline": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_handover_example": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_harmonic": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_indifference": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_minimal_pool": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_negotiation": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_offer_examples": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_one_slot": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_public_model": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_queue_sizes": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_quiet_count": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_quiet_fixed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_real_frequency": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_realize": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_recovery": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_recovery_example": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_second_question": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_single_lower": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_stage_eleven": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_stage_ten": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_terminal": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_three": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_three_low": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_three_residues": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_uniform_blocks": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_volunteer": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_winning_states": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_work": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.paper_work_process": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ProtectiveWithdrawal.Cards.recurring_relief": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "guest_peak": 1979449344,
+    "kernel_record": {
+      "accepted_lines": [
+        "Running con-ron kernel on solution",
+        "con-ron: accepted 30325 declarations (--verified)",
+        "con-ron kernel accepts the solution",
+        "Running nanoda kernel on solution",
+        "nanoda kernel accepts the solution",
+        "Running Lean default kernel on solution",
+        "Lean default kernel accepts the solution",
+        "Your solution is okay!"
+      ],
+      "con_ron_declarations": 30325,
+      "elapsed_from_guest_start_s": {
+        "con_ron_accept": 3231.977,
+        "con_ron_start": 987.487,
+        "lean_accept": 10860.601,
+        "lean_start": 6459.856,
+        "nanoda_accept": 6459.836,
+        "nanoda_start": 3232.133,
+        "success": 10860.604
+      }
+    },
+    "kernels": [
+      "con-ron",
+      "nanoda",
+      "Lean default"
+    ],
+    "local_job": {
+      "command_limit_seconds": 14000,
+      "cpus": 1,
+      "elapsed_seconds": 12975.863,
+      "job_limit_seconds": 14400,
+      "memory_limit_bytes": 5368709120,
+      "network": false,
+      "oom_kills": 0,
+      "peak_cgroup_bytes": 5368709120,
+      "swap_limit_bytes": 0,
+      "work_tmpfs_bytes": 1031798784
+    },
+    "modules": 470,
+    "overrides": true,
+    "phase_seconds": {
+      "audit": 11.755,
+      "build-Challenge": 9.6,
+      "build-ProtectiveWithdrawal": 1870.674,
+      "build-Solution": 8.383,
+      "fresh-all": 3.287,
+      "lake-comparator": 10861.465,
+      "path": 1.152,
+      "standalone": 4.625,
+      "version": 0.046
+    },
+    "project_artifacts_at_start": 0,
+    "receipt_sha256": "c4b20e83a8b3af3077572023ca7312affbc23defe805541562189c3d0cba73e4",
+    "route": "verify-all.py --packages with the comparator command routed into an isolated Linux guest",
+    "same_export_hashes": true,
+    "seconds": 12975.863,
+    "solution": {
+      "bytes": 392436249,
+      "sha256": "f03619001b924b5fecfda19c3fcb484d9c7951ecc488c02fd874d3e3ccdc459d"
+    },
+    "status": "verified",
+    "targets": [
+      "ProtectiveWithdrawal.Cards.paper_affordable",
+      "ProtectiveWithdrawal.Cards.paper_all_replies",
+      "ProtectiveWithdrawal.Cards.paper_any_pairs",
+      "ProtectiveWithdrawal.Cards.paper_both_rules",
+      "ProtectiveWithdrawal.Cards.paper_commitment",
+      "ProtectiveWithdrawal.Cards.paper_delay",
+      "ProtectiveWithdrawal.Cards.paper_departments",
+      "ProtectiveWithdrawal.Cards.paper_erasure",
+      "ProtectiveWithdrawal.Cards.paper_even",
+      "ProtectiveWithdrawal.Cards.paper_exact_names",
+      "ProtectiveWithdrawal.Cards.paper_exchange",
+      "ProtectiveWithdrawal.Cards.paper_fifo",
+      "ProtectiveWithdrawal.Cards.paper_fifteen",
+      "ProtectiveWithdrawal.Cards.paper_finite_tree",
+      "ProtectiveWithdrawal.Cards.paper_five",
+      "ProtectiveWithdrawal.Cards.paper_five_backlog",
+      "ProtectiveWithdrawal.Cards.paper_followup",
+      "ProtectiveWithdrawal.Cards.paper_gap_window",
+      "ProtectiveWithdrawal.Cards.paper_general_deadline",
+      "ProtectiveWithdrawal.Cards.paper_handover_example",
+      "ProtectiveWithdrawal.Cards.paper_harmonic",
+      "ProtectiveWithdrawal.Cards.paper_indifference",
+      "ProtectiveWithdrawal.Cards.paper_minimal_pool",
+      "ProtectiveWithdrawal.Cards.paper_negotiation",
+      "ProtectiveWithdrawal.Cards.paper_offer_examples",
+      "ProtectiveWithdrawal.Cards.paper_one_slot",
+      "ProtectiveWithdrawal.Cards.paper_public_model",
+      "ProtectiveWithdrawal.Cards.paper_queue_sizes",
+      "ProtectiveWithdrawal.Cards.paper_quiet_count",
+      "ProtectiveWithdrawal.Cards.paper_quiet_fixed",
+      "ProtectiveWithdrawal.Cards.paper_real_frequency",
+      "ProtectiveWithdrawal.Cards.paper_realize",
+      "ProtectiveWithdrawal.Cards.paper_recovery",
+      "ProtectiveWithdrawal.Cards.paper_recovery_example",
+      "ProtectiveWithdrawal.Cards.paper_second_question",
+      "ProtectiveWithdrawal.Cards.paper_single_lower",
+      "ProtectiveWithdrawal.Cards.paper_stage_eleven",
+      "ProtectiveWithdrawal.Cards.paper_stage_ten",
+      "ProtectiveWithdrawal.Cards.paper_terminal",
+      "ProtectiveWithdrawal.Cards.paper_three",
+      "ProtectiveWithdrawal.Cards.paper_three_low",
+      "ProtectiveWithdrawal.Cards.paper_three_residues",
+      "ProtectiveWithdrawal.Cards.paper_uniform_blocks",
+      "ProtectiveWithdrawal.Cards.paper_volunteer",
+      "ProtectiveWithdrawal.Cards.paper_winning_states",
+      "ProtectiveWithdrawal.Cards.paper_work",
+      "ProtectiveWithdrawal.Cards.paper_work_process",
+      "ProtectiveWithdrawal.Cards.recurring_relief"
+    ]
+  },
+  "expressions": {
+    "Challenge": {
+      "digest": "430d40e9fb1a552bc0a0f7d087177278f21778d0d884a36f610b319ffe716045",
+      "imports": 4497,
+      "list_digest": "634a6870662457a32233bb47b0ed911c5f9b0e281828cafb20e644b8bf9f8068",
+      "local": 0
+    },
+    "Solution": {
+      "digest": "430d40e9fb1a552bc0a0f7d087177278f21778d0d884a36f610b319ffe716045",
+      "imports": 4991,
+      "list_digest": "a6891531e2d99d106f0294fcabbf2c839a8170e62fd987ba9cf85473b162adc4",
+      "local": 468
+    }
+  },
+  "groups": 11,
+  "modules": 470,
+  "negative_control": "changed statement rejected",
+  "packages": {
+    "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+    "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+    "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+    "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+    "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+    "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+    "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04"
+  },
+  "paper_sha256": "56ba150c2fac7ee6dcfef459cb0fb6863eb57f46c94d6e39026271dc04e8517c",
+  "platform": "Linux ARM64",
+  "prepared_dependencies_check": {
+    "challenge": {
+      "bytes": 89235597,
+      "sha256": "41696100aec786834ff0be0183c20495aa7e704a3c1952cc4b0a45991e6ba86c"
+    },
+    "definitions": 84,
+    "kernels_run": false,
+    "mathlib_imports": 70,
+    "overrides": false,
+    "packages": 9,
+    "scope": "standalone specification export",
+    "seconds": 30.51,
+    "targets": 48
+  },
+  "project_artifacts_at_start": 0,
+  "proof_index_sha256": "0bf9b712345bb22482e2df55f0eedaa54cc93a9f07b02c69137a500c60488aaa",
+  "revision": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+  "route": "staged offline clean build, standalone module, official export-input comparison with Bubblewrap",
+  "scope": "Mathematical companion to v1.1, Sections 2–6 and Appendices A–D",
+  "solution_sha256": "aae00a238a62e5be248000089d6d88492ce7af066744fd445f60ebbf33b805f4",
+  "specification_sha256": "e1819559798ff1e88238b0e715eef7b7388c8f76a4350da0bfff204268aefb89",
+  "statements": 48,
+  "status": "verified",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "tools": {
+    "bwrap": "ff5add553bea12a45c18ebe6c67d3ed637052b869a1ca2fc5d74a6a2e8c5cce6",
+    "con-ron": "dffb74c9f1ef654d69948beacd7865746a2144d560fe37fcfb84d4d374ad52c8",
+    "git": "54af380ba6ca1b36305358e99427a31ae4b0af5dc5cb6d0198c6f2f16e97651d",
+    "lake": "3c36a30874edda465d5c0ca9da80d738cb9162bae54bd8d6395b8217fd89503e",
+    "lean": "72d674b469a5732f69b4d6408c215040c227cc25b4c6b7c7826c16fe19e088b3",
+    "leanchecker": "525f3825e509584271babe5dfc397197ff703153de9d227e26e5b8d0b8a8904c",
+    "leanexport": "51fbcd9a90f152d4a166984fe03416a007ba0e69ecd45352dbd1cc269225e5d2",
+    "leantar": "5a7aaf4a60170490640a4463d31f12515f8de00aa9b66a124b1716768fbd62bc",
+    "nanoda_bin": "c240b74c152a6b5f5a3abc51045d325effff746b6db40d2fe46b84a10bd63610"
+  },
+  "verifier_sha256": "42d51bd10ef706ce49dc158977ae298ad6e6dc0d64c2b548210a87d333a4e798"
+}

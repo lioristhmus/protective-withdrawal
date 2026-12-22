@@ -2,19 +2,25 @@
 
 *Individual agency, institutional authority and the dispute over Levent Alpöge’s Lean releases*
 
-**Lior Isthmus** · Version 1.1 · 21 December 2026
+**Lior Isthmus** · Paper version 1.1 · 21 December 2026
 
 [Read the paper (PDF, 36 pages)](protective-withdrawal-v1.1.pdf) · [Markdown](protective-withdrawal-v1.1.md) · [LaTeX](protective-withdrawal-v1.1.tex) · [References](references-v1.1.json) · [Lean proofs](lean/README.md) · [Verification](VERIFICATION.md)
 
 Could the mathematician who explained a proof have left the work to someone else? The paper asks when a group can promise any reader a break, even if requests recur and the group has to decide who works before it knows the next request.
 
+## Verify all eleven groups
+
+The extended [Lean companion](lean/README.md) gives [one command](lean/README.md#reproduce-the-comparison) for a clean project build and three-kernel checking. [Start with the paper](lean/blueprint.md#paper-and-proof-index) to trace any of the 48 formal conclusions to its assumptions, proof and comparison target. The proof graph includes all 146 closed results. [Local verification record](lean/RESULTS.md) · [Statement of scope](lean/formalization.yaml) · [Claim table](paper-lean-v1.1.tsv)
+
+The paper, figures and finite-check programs are unchanged. The [archived v1.1 companion](https://doi.org/10.5281/zenodo.25473359) described on page 34 compared Theorem 3.1 with a separate specification. The enlarged comparison was prepared after that release. It has no registry endorsement.
+
 ## What changed in v1.1
 
 The note dated 21 December in §1.1 (p. 3) records Daniel Litt’s response to the petition and Levent Alpöge’s explanation and apology. It describes Luke Sernau’s shorter version of the proofs with Claude and Andrew Sutherland’s [derivations from that version](https://math.mit.edu/~drew/abc-lean/bridges/index.html). Several passages clarify the model and proofs. The five theorem statements, the results and §7 are unchanged.
 
-The [Lean 4.35.0 companion](lean/README.md) covers Theorems 3.1, 4.1, 6.1, C.1 and D.1 and six groups of supporting results. Start with the [proof guide](lean/blueprint.md) or look up a [passage in both versions](VERIFICATION.md#paper-and-lean). The [declaration table](paper-lean-v1.1.tsv) leads from each claim to the formal statement and its proof. Lean verifies the finite results of Appendix A.3 independently of the Python program. For Theorem 3.1, the [local Comparator check](lean/PALOMAR.md#local-verification) matched the formal statement to a separate Lean specification. Three kernels accepted the proof of that theorem.
+The archived Lean proofs cover Theorems 3.1, 4.1, 6.1, C.1 and D.1 and six groups of supporting results. In particular, Lean proves the finite results of Appendix A.3 independently of the Python program.
 
-The [Lean index](lean/claims.yaml) cites the original [v1.0 Markdown](protective-withdrawal-v1.0.md). The [v1.0 PDF](protective-withdrawal-v1.0.pdf), [LaTeX](protective-withdrawal-v1.0.tex) and [bibliography](references.json) remain available alongside it.
+The [index](lean/claims.yaml) and [verification guide](VERIFICATION.md#paper-and-lean) give line numbers in the v1.1 and [v1.0 manuscripts](protective-withdrawal-v1.0.md). The [v1.0 PDF](protective-withdrawal-v1.0.pdf), [LaTeX](protective-withdrawal-v1.0.tex) and [bibliography](references.json) remain available.
 
 ## Fifteen readers
 

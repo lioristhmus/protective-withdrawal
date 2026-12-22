@@ -1,0 +1,2422 @@
+{
+  "format": 1,
+  "paper": "When Protection Requires Withdrawal",
+  "version": "v1.1",
+  "paper_sha256": "56ba150c2fac7ee6dcfef459cb0fb6863eb57f46c94d6e39026271dc04e8517c",
+  "sources": {
+    "Challenge.lean": "e1819559798ff1e88238b0e715eef7b7388c8f76a4350da0bfff204268aefb89",
+    "ProtectiveWithdrawal/Cards/Closed/C_affordable.lean": "0e39e12a3a83fe2253bfd3d36469d9760fcaa26ff779f9cd38ee9decf27cb5bd",
+    "ProtectiveWithdrawal/Cards/Closed/C_all_replies.lean": "b08b7ea178819e7c25b006683ddbab91e821f43d3b4037c48ba58533d7cefab4",
+    "ProtectiveWithdrawal/Cards/Closed/C_any_pairs.lean": "6df5e010b64b5849efbe500760b4c26a46901436681750c8660378a407664d63",
+    "ProtectiveWithdrawal/Cards/Closed/C_arena.lean": "73cd263c744193c338be6303f5bae7435d3b7c7a351ba241d36ef00b74421333",
+    "ProtectiveWithdrawal/Cards/Closed/C_band_log.lean": "2564494c8933d689a18b62d25bcbd38c1ebfdb78068de22e1b4c46db049b3feb",
+    "ProtectiveWithdrawal/Cards/Closed/C_bands.lean": "95247fe85d35d6058b96741310530b491ffa7d9205ab7c87a042e3897808f0a7",
+    "ProtectiveWithdrawal/Cards/Closed/C_barrier.lean": "f7e1402c6cc3e2b29e457538c79ec601add17c283bf7047f3e2a2a6f03f3a9c7",
+    "ProtectiveWithdrawal/Cards/Closed/C_best_response.lean": "e21b2c8a79a79e5dc39ab21df1330bca788ea6096b40388b02795c8cc3adc0c5",
+    "ProtectiveWithdrawal/Cards/Closed/C_block_policy.lean": "a320973e355945b1f2000de0acedb818cf48e4b71d6792f604c722ecf79aac8b",
+    "ProtectiveWithdrawal/Cards/Closed/C_block_queue.lean": "915f2636523c11ad765563224c9cc3dbab7996f813d863238c136cfe52772dc3",
+    "ProtectiveWithdrawal/Cards/Closed/C_block_staff.lean": "a61d8983478f803aee690c628eda7f05867b2170249ebd92d5e17e9f2229ce78",
+    "ProtectiveWithdrawal/Cards/Closed/C_block_weight.lean": "91dfac4ce949552e33e2b37c35d350985f069de156a436583ba3793340f20739",
+    "ProtectiveWithdrawal/Cards/Closed/C_both_rules.lean": "c1613a149da12e7c0125a343624be9cc1b8d48f534f6d32cfdcc1c6b425ce372",
+    "ProtectiveWithdrawal/Cards/Closed/C_box_count.lean": "b93f20936863f3bdc544ee78055e82a13d18ee0245de5186c80f1a013f4a825a",
+    "ProtectiveWithdrawal/Cards/Closed/C_charge_tree.lean": "b8ef7ca6554fd80b6382866479c155ff5c28487bece4564ed0b271043ccf366f",
+    "ProtectiveWithdrawal/Cards/Closed/C_checked_corners.lean": "3572f7894d7287f0b2b65c31e61e05b520ec8a1c1ebf4fbc8ed128323901cac1",
+    "ProtectiveWithdrawal/Cards/Closed/C_coherence.lean": "de9676a93873a7a30351ee206b70c7a037108c6c90db8a58eb0566b16ffeda22",
+    "ProtectiveWithdrawal/Cards/Closed/C_commitment.lean": "4b78d4c949f5b99bab7fae55a068bc42d05c2e5238733d75cb3abbc53635963d",
+    "ProtectiveWithdrawal/Cards/Closed/C_count_from_corners.lean": "dfd50194ce74799c1e91db9c6fe19f554d3f666c114f6d6c9ee70491c2c9859e",
+    "ProtectiveWithdrawal/Cards/Closed/C_cut_window.lean": "cda00a72e26bba5060457e5d6c723399b21fb7fcef701c012e08cd4d1c876564",
+    "ProtectiveWithdrawal/Cards/Closed/C_cycle_count.lean": "c52ec86f9ea9ce7f94b12ada38405e034ace9e5e5b5196242490d0ada0c6c448",
+    "ProtectiveWithdrawal/Cards/Closed/C_day_layout.lean": "fe6db25fb34804665c4212fb3c4448e60bdc1e15bbc3933f0b2d351489b27c5d",
+    "ProtectiveWithdrawal/Cards/Closed/C_day_sum.lean": "f9af825d6a0e9a2fcb23e51e450b309d6a0b85a94fd693efd47aca638cf9c2d1",
+    "ProtectiveWithdrawal/Cards/Closed/C_delay.lean": "8056cf454b8b54c8779b99b935e9ec31f6dc1497d91c2492d1ef3ec0dae35e52",
+    "ProtectiveWithdrawal/Cards/Closed/C_departments.lean": "1a9d1866b6d809be6970d85d72ae7a19878776d6ab440c8dbfb6920a4e048913",
+    "ProtectiveWithdrawal/Cards/Closed/C_depth_barrier.lean": "d2caf04e0ce8e0f84b02eb2ce94bf170f6895f6272b8d931e7cda35ab11790d9",
+    "ProtectiveWithdrawal/Cards/Closed/C_disc_mass.lean": "9473ec13bbea4a9582ada5c1a957c301ced35a749ec03a5067eff1b5801ccec2",
+    "ProtectiveWithdrawal/Cards/Closed/C_discount_policy.lean": "ca2995509a945333f9ded1958cb908c99eeffbad1573454a2aa6dd8dcd77940c",
+    "ProtectiveWithdrawal/Cards/Closed/C_drop.lean": "e1ecd3170cce851bf53d51efd6230b62c67a64a57b0b098501e8dfa2f3225bc4",
+    "ProtectiveWithdrawal/Cards/Closed/C_eligibility.lean": "b57382be18ca85005703745f7a4a6555d5f90a63feb5b72e75a0003a8499b731",
+    "ProtectiveWithdrawal/Cards/Closed/C_erasure.lean": "91e052c886851af9fae795fc7810b9932dbdb14f765a534a5de2b948736c8c1c",
+    "ProtectiveWithdrawal/Cards/Closed/C_even.lean": "317c5ccc827109ce6febdf4bbed154f75faa28b093cfb8593096a6becdc69e22",
+    "ProtectiveWithdrawal/Cards/Closed/C_exact_blocks.lean": "08222c13985ed05fd58621194eeefc9bdc01ec31f5fc1b542ef0fc69f8569abc",
+    "ProtectiveWithdrawal/Cards/Closed/C_exact_names.lean": "12dbee55c916c207d1fbfa183ef9d7cac505c5a6489f66cd026eb1704433d4a7",
+    "ProtectiveWithdrawal/Cards/Closed/C_exact_score.lean": "d9c9dba8a11e54d27aab58f06a53aa25a96e08983d1eee1cedb8bbee566cd111",
+    "ProtectiveWithdrawal/Cards/Closed/C_exact_trace.lean": "2ad1af9b72d5543de8f09e94dfb5312e15b80d69f4337d60bdaa68e322209261",
+    "ProtectiveWithdrawal/Cards/Closed/C_exchange.lean": "967f7a95660851768a91c3face26fc4ca37984ca5c6fd75a43133d4527dc37ec",
+    "ProtectiveWithdrawal/Cards/Closed/C_fifo.lean": "e66b4c1e05253cfa11ced8f8a0ba49563ae875079ee4d0acc94b87aa65d2c585",
+    "ProtectiveWithdrawal/Cards/Closed/C_fifteen.lean": "a79c34bb1f6c0e074300cb960831f30fd0e48af50dfc96a44da50f511df468ae",
+    "ProtectiveWithdrawal/Cards/Closed/C_finite_tree.lean": "2d8306e2b3b3c30dc7b5e1f2d4276f4b522bed877f15275f4dd50c5211fe7a0b",
+    "ProtectiveWithdrawal/Cards/Closed/C_five.lean": "b887c81b190dbeb60966de9009f5839a0f381a1f92d5344b67ed6a5ec61faadf",
+    "ProtectiveWithdrawal/Cards/Closed/C_five_backlog.lean": "c8d81e10d283b20d71c578dbe3012b83805803ea27159db950935539843cab6f",
+    "ProtectiveWithdrawal/Cards/Closed/C_followup.lean": "a5302860abe0f03fd832e83f15792b279af23d1b13294948442c4a51ee612398",
+    "ProtectiveWithdrawal/Cards/Closed/C_frequency.lean": "8fb4bb285f6bc5f420b76a45215a5a758ef388269f4c2d019ec06e55b5dd31f3",
+    "ProtectiveWithdrawal/Cards/Closed/C_gap_window.lean": "7eb4c0e600a96bcce71b2c5bbe1f32371660d18d8635ac87a1252c895ee085ba",
+    "ProtectiveWithdrawal/Cards/Closed/C_general_deadline.lean": "c8a716188f1d9a943712785c2042e94d6494d5f047970435e79849db72078694",
+    "ProtectiveWithdrawal/Cards/Closed/C_greedy_count.lean": "0daa28a53c5eb2d04b8ae54650806048f80b6c0a5624acf7e28cd90db81b62ae",
+    "ProtectiveWithdrawal/Cards/Closed/C_group_trace.lean": "65f5f543c6e0fd40ad4e62f259ee1ac712190eb9bb37452cee3eed21d37b79fc",
+    "ProtectiveWithdrawal/Cards/Closed/C_handover_example.lean": "b449d52a7b5c735c06b23e223705190e8086ee10bed863fc4a2ec50bc206dd40",
+    "ProtectiveWithdrawal/Cards/Closed/C_harmonic.lean": "adcc2e5fb8ab2fd69d7bb08a498dbcf73a91dc76428bab095f936472c68ef262",
+    "ProtectiveWithdrawal/Cards/Closed/C_indifference.lean": "62c55388c2efb3157977c1fb1d0f49c6544a53ef80b260398be98d579f29cc89",
+    "ProtectiveWithdrawal/Cards/Closed/C_interval.lean": "2664972faa824ee390ff1acc563bac423b798aaa2bf97b9cf7ddacc1e91353de",
+    "ProtectiveWithdrawal/Cards/Closed/C_level_order.lean": "3e9c893c9ff6cb99d850cacc696df8d53d431f19116e79e8fd7f7a645dc95697",
+    "ProtectiveWithdrawal/Cards/Closed/C_list_count.lean": "cbecf581edf1630284e61229e7cef67524bdc84a517a77fe408b6362f6f9819c",
+    "ProtectiveWithdrawal/Cards/Closed/C_lottery.lean": "cd89f7d41d6e9c7cc60dc19db504bed8b6469cd0caec54ebae719a485fb30b19",
+    "ProtectiveWithdrawal/Cards/Closed/C_low_dates.lean": "9cbc73a970c620960f3b50199d3a47496abf2b82f9bf05df6e91df2d7a4ed60f",
+    "ProtectiveWithdrawal/Cards/Closed/C_lower_bridge.lean": "3f895ad37fc82beb981339ead7014d4659d06250d177e88e5c74cd7bfbd5efd9",
+    "ProtectiveWithdrawal/Cards/Closed/C_minimal_pool.lean": "591b23ba327d3c1bdbb0b64cfba5d3503f47137175c28107a1f219dab2047c30",
+    "ProtectiveWithdrawal/Cards/Closed/C_mixed_zero.lean": "0293e746920adbcb63b6947b36b68c8fb6138a362805de2c0ea4f32499425aca",
+    "ProtectiveWithdrawal/Cards/Closed/C_negative_rows.lean": "25b9f1fd52a5f4fdbbc14dce1577804250ec5ef5cc5241a31f66074b13178635",
+    "ProtectiveWithdrawal/Cards/Closed/C_negative_sound.lean": "ec5493070ecfa9ddb763eaa37292ba1bb130b849bdc2c7825fcc286184a68000",
+    "ProtectiveWithdrawal/Cards/Closed/C_negotiation.lean": "866c1c8cbc991ff856e220ed29ecdaa2a8a8c19aa0ab143e85461851c29406c7",
+    "ProtectiveWithdrawal/Cards/Closed/C_odd_pool.lean": "46b63f3e8ade83672cda9ff9f2d7268cd6c4fa56b17ec6042c3ad373c0fdc5a0",
+    "ProtectiveWithdrawal/Cards/Closed/C_offer_examples.lean": "01bcf7be8ae3812a7b8ed3d01a47a646a393b8513034c15d54469fd17168ba40",
+    "ProtectiveWithdrawal/Cards/Closed/C_offer_tools.lean": "46cbdc33c566701ff8459a58c4cd9cc13f7bd7066b3e9d1878a111b54e807791",
+    "ProtectiveWithdrawal/Cards/Closed/C_oldest.lean": "21d76a40703c525cc4f7e8e8bae59267296b59a6a66a572df4f2219fee33aa39",
+    "ProtectiveWithdrawal/Cards/Closed/C_one_slot.lean": "f5000b113b323469ccd441967645a5ae5b31eecb4b47e54a10b17cdad0ecf6c0",
+    "ProtectiveWithdrawal/Cards/Closed/C_outside_count.lean": "8f49bd3bb486f8fb8529a1eb07edbd831dbdb573815f0f48775d0b22550d391c",
+    "ProtectiveWithdrawal/Cards/Closed/C_pack_proof.lean": "74df456a762841b6aa86793d673fab6fe72e7e8b4fdb05fe15e759d8cc957fd9",
+    "ProtectiveWithdrawal/Cards/Closed/C_packed_stages.lean": "17cf3a09df97d704d0f4adc8a1a45dc0a83bddc9c570146fdb071d5f3650934f",
+    "ProtectiveWithdrawal/Cards/Closed/C_pair_cost.lean": "0d39d19d6ecc394d6e4176721a50653a78e293838eb226ca2250635dd6d2d21a",
+    "ProtectiveWithdrawal/Cards/Closed/C_pairing.lean": "5bb5125f9520b469a9617b7b3f9ce3604354a0d2397e9433bf98558c11479734",
+    "ProtectiveWithdrawal/Cards/Closed/C_parity_window.lean": "c9d41db67f2581c256582342c20ac04d2f2b12593e216b57fa10864934ebc969",
+    "ProtectiveWithdrawal/Cards/Closed/C_periodic_count.lean": "afc40885a0af02056e055a860df44068e8930f97201bfe91f428917a55eede97",
+    "ProtectiveWithdrawal/Cards/Closed/C_plan_count.lean": "42a2df03996d463bf56c7690fc647a547247e4a4889f0508858947bfcb8069c4",
+    "ProtectiveWithdrawal/Cards/Closed/C_policy_count.lean": "03fea2a18a66c2d193ffd6edd2392a957d828ce4c487bf69393a0b9f09638fed",
+    "ProtectiveWithdrawal/Cards/Closed/C_pool_blocks.lean": "a8eacc8027761fe295e3de8a69c6b6fa60e0a31b9bbb166277ad71ed686ac764",
+    "ProtectiveWithdrawal/Cards/Closed/C_positive_levels.lean": "fbdeb8031e5ce94f8eb9e85608b9268f441ea50c5ac28f48cdadf13bfdf1d990",
+    "ProtectiveWithdrawal/Cards/Closed/C_positive_trace.lean": "c5ad6dffb143ec5f902a15a8be1820ee3bf47094f21b779e83fb26c100e5e7b3",
+    "ProtectiveWithdrawal/Cards/Closed/C_power_mean.lean": "017f8596bae9eaf0befb00cc3f1c9f47a080b726bfc78ce01bf9fdc61b64ed1a",
+    "ProtectiveWithdrawal/Cards/Closed/C_power_potential.lean": "093e66a0d93e997d719a7d96e5c7912f0cb7042e75c3e6802ae8f52f9944f632",
+    "ProtectiveWithdrawal/Cards/Closed/C_public_model.lean": "9911f4b034ed9870a25a1f281f2b6a661842a8fe363ddabba63fdaf8798a551c",
+    "ProtectiveWithdrawal/Cards/Closed/C_queue_sizes.lean": "bcc5b253cb1b21865148a94cab71eec34e56a4e72681872cfc2cbe54d9c50f41",
+    "ProtectiveWithdrawal/Cards/Closed/C_quiet_boxes.lean": "74b559f6365e24f5eb1c604a8ee22610b2aad9ff943afce0ae38b9f892d915e1",
+    "ProtectiveWithdrawal/Cards/Closed/C_quiet_count.lean": "1dfd84209f18c3802fc2ceed5c029adc22caa949198a88573901bf43d4748c69",
+    "ProtectiveWithdrawal/Cards/Closed/C_quiet_data.lean": "d735c9b03670241856d4f73f6375fffb20b082687c4248c045ff5f984a0a2114",
+    "ProtectiveWithdrawal/Cards/Closed/C_quiet_fixed.lean": "b7a3c58b54be87526eef6e60215b76f70f3a9908955a3813029579de6fe3a581",
+    "ProtectiveWithdrawal/Cards/Closed/C_quiet_tail.lean": "20768d18a0200751194bab66a3c24d3a8701f089980deaed42c28377277c44ae",
+    "ProtectiveWithdrawal/Cards/Closed/C_quiet_window.lean": "fd1e829a2022092eaa6ddeb2824fcf4a34a7899e4ccf68c2abdfba3464d75cbb",
+    "ProtectiveWithdrawal/Cards/Closed/C_rank_depth.lean": "7b7fef06f805e3cac104a4e9c46524838df2a28360589ab980cb43d0a0d2b3e8",
+    "ProtectiveWithdrawal/Cards/Closed/C_ranks_first.lean": "bf9ad7a56c9042c39d6f14c66b6f1306f93b66e4cebf1b0633f066fd9e60b284",
+    "ProtectiveWithdrawal/Cards/Closed/C_ranks_last.lean": "e6ddbbd52735fb18ea9b9cc5290540e34148b6a0cbaf14ff8be2cf2637f86d2a",
+    "ProtectiveWithdrawal/Cards/Closed/C_rate_need.lean": "0d45ebc01a062c6f7622a5fe7526375a483f0e596305cdef5148355efef8a9a2",
+    "ProtectiveWithdrawal/Cards/Closed/C_real_frequency.lean": "0ffb59a34322014996df2f2b77dae32fd8546b1125f99e6b51756abb3e94d216",
+    "ProtectiveWithdrawal/Cards/Closed/C_realize.lean": "846a7c34cafb2aa171f4fc0494982f587faf8a1f4889f3b06c7dcfb763bf8c91",
+    "ProtectiveWithdrawal/Cards/Closed/C_recovery.lean": "ad25cdabcace57b95f459b0bd68df5560019e2c37662149447134886c030ed4f",
+    "ProtectiveWithdrawal/Cards/Closed/C_recovery_example.lean": "d22dfab3cb178304008a0386d3816e3988d939bf75bfd9e643ef3312af1f39d9",
+    "ProtectiveWithdrawal/Cards/Closed/C_reg_cost.lean": "882de3b0985ee446eb904bca2ac313a15205eb6e6d3ef08066ae36cf73c590d0",
+    "ProtectiveWithdrawal/Cards/Closed/C_replies.lean": "7acb45472f505042e369c903e876728e5b883e02697c60904ab6b51cf924e306",
+    "ProtectiveWithdrawal/Cards/Closed/C_roster.lean": "f773efea7a16397164fd12ced0fe9ac46d24cf5b23fa06861864b61fab39ed2a",
+    "ProtectiveWithdrawal/Cards/Closed/C_rotation.lean": "68c7ab1414e871b7239ddc086e9bccca522aebbff96e3fe4267a16d0d3106c29",
+    "ProtectiveWithdrawal/Cards/Closed/C_second_question.lean": "6829a42ba3486dc3d16e68cc989ec8e3d4884da308eb032acaa4e615d37ff9f4",
+    "ProtectiveWithdrawal/Cards/Closed/C_shift_freq.lean": "ab158fbad82f00bd760c97c86caed0670ff31ab542d7e103b8e2dc92d5e2f2aa",
+    "ProtectiveWithdrawal/Cards/Closed/C_shrink.lean": "975088215ccb76e6b2c77c495a3643a8f590a1c9523455bcd2db230c4850361c",
+    "ProtectiveWithdrawal/Cards/Closed/C_single_gaps.lean": "c4df5f38323fca252ff8b0b57cfb5b1b5b6befae6d82b0d2fb80bc7fb615b487",
+    "ProtectiveWithdrawal/Cards/Closed/C_single_lower.lean": "53ddaa52802f6be60d0b0f4e0b45da0bf85ec4f632d770dd095354a12d61ae37",
+    "ProtectiveWithdrawal/Cards/Closed/C_single_trace.lean": "5302624b007e23d474db8967dd7b4bddada59e2514fdac2b324208f4802876a5",
+    "ProtectiveWithdrawal/Cards/Closed/C_small_boxes.lean": "0ba5280aad6d7803530001157df20849811271fcdf33b1e139d163e010ff529c",
+    "ProtectiveWithdrawal/Cards/Closed/C_spacing.lean": "473070a11c1538cd4192e7a2813a611e936ab577a6ae748ccef36b054b5fae57",
+    "ProtectiveWithdrawal/Cards/Closed/C_split_gaps.lean": "e08607270e146dd2bb92cef3059fefd4f77d78f81405b38ef8a8b7dcf28bc280",
+    "ProtectiveWithdrawal/Cards/Closed/C_spread_load.lean": "744b3bb0f8994d02429808664d418401c271632501eb2383be4e4ebc0b0bdebb",
+    "ProtectiveWithdrawal/Cards/Closed/C_stage_eleven.lean": "adc85f78608353a808f8e42edb228d8be5b6ec6297c43ce4109dc98dc8789b7f",
+    "ProtectiveWithdrawal/Cards/Closed/C_stage_ten.lean": "d8350e9a9584ad4e3c17ac1415da5a181221f30f60b17db27fa905ecb6445b20",
+    "ProtectiveWithdrawal/Cards/Closed/C_terminal.lean": "73878152a0770f95291e7a4ae00a9238e63450db6b3fff30daf9ba62b3c6c756",
+    "ProtectiveWithdrawal/Cards/Closed/C_three.lean": "3bbbf96e50356327db286acbdb1013b5f4d356f2331244549a7b40925f07a43b",
+    "ProtectiveWithdrawal/Cards/Closed/C_three_common.lean": "6d199ed4fa5963bd30f10a95574deca870df3485b180a4f171cc181e927c2d0d",
+    "ProtectiveWithdrawal/Cards/Closed/C_three_low.lean": "a1cf607b8097d66857680a1cd9d26e01dda822332e91b215050cb2c898457bb7",
+    "ProtectiveWithdrawal/Cards/Closed/C_three_personal.lean": "868f537332259a94dbceab38e0ccc05d8a997aa787ad35b4b934ca724bb4bc4f",
+    "ProtectiveWithdrawal/Cards/Closed/C_three_residues.lean": "6415655351c9e725faea77f1c38844bd36f3c0919cebf63a22b29bddbfab852d",
+    "ProtectiveWithdrawal/Cards/Closed/C_threshold.lean": "e42257c037cbf6049fbcb2a145739e29630d96a69b59f481c664f6e04e0478a2",
+    "ProtectiveWithdrawal/Cards/Closed/C_tokens.lean": "0bfeb88ec93d6a71e0a4a7d6e465e122e6b2d641652d1e741163e182200e6dd9",
+    "ProtectiveWithdrawal/Cards/Closed/C_trace_log.lean": "fd19c29a79f80f27b69d87b2a1c93b11c31b749043981888333aa93a18ce07d0",
+    "ProtectiveWithdrawal/Cards/Closed/C_tree_policy.lean": "b48b5fc6018313658d62379302074925732914353f02b7cf546349c677df1b33",
+    "ProtectiveWithdrawal/Cards/Closed/C_two_offers.lean": "bb1b189125bd5f2cb76265e0b3fa9bea7b05b8eafa9ff819a057d77d583fe9c8",
+    "ProtectiveWithdrawal/Cards/Closed/C_unanimity.lean": "51fea388e46ef196cdb52b7ea3ca294ccbd84145197937a9e1fdce4996e0ae74",
+    "ProtectiveWithdrawal/Cards/Closed/C_uniform_blocks.lean": "0cb03736df8af4b4b66ad23cd5ba36b3331fa3f7cca7d253a1e49e33e1a221c7",
+    "ProtectiveWithdrawal/Cards/Closed/C_uniform_trace.lean": "09a457e6d26ca6b317e63ea799b2e152fc48dfb51cb098346c7b341fc1fe732f",
+    "ProtectiveWithdrawal/Cards/Closed/C_upper_invariant.lean": "34a58cde6fa59592c5292306a1882910e3c4cd0b69cfdd2ec7f3ffdb7f375df6",
+    "ProtectiveWithdrawal/Cards/Closed/C_upper_lift.lean": "b0ce9c3be928d9bdc7f67208a195c78e037970899b7c47096687c85a01cdc56f",
+    "ProtectiveWithdrawal/Cards/Closed/C_volunteer.lean": "780942ef61867fd3801c7a1c74c1bd01a7e3b8e96cb8e96b341e7fde6bb2f400",
+    "ProtectiveWithdrawal/Cards/Closed/C_whole_log.lean": "10edc4570bcfb513a03e540de1860fc276c651719be20d2f118cb1053028f041",
+    "ProtectiveWithdrawal/Cards/Closed/C_whole_policy.lean": "726e4d0407e80371c2e8d8e814c5b2b6cb28ae819f1edea932b5fc2a10b2e837",
+    "ProtectiveWithdrawal/Cards/Closed/C_wide_a.lean": "97c40dad1dd979f861150550eb4cc771d8cb7d096044df07d54f4cc328175667",
+    "ProtectiveWithdrawal/Cards/Closed/C_wide_b.lean": "5513174587a90ed32fb55f00ab47b92e427f07d0f8ca35b04fa2a1ac50a05147",
+    "ProtectiveWithdrawal/Cards/Closed/C_wide_boxes.lean": "a09c6d88e451f42baeb416f504ba545ede16fdec5685836b048be49ba3f0b883",
+    "ProtectiveWithdrawal/Cards/Closed/C_wide_c.lean": "b2912a7b851ae054eb55bc44296642cc6fd70781959dacd15e9384e611194fd3",
+    "ProtectiveWithdrawal/Cards/Closed/C_wide_count.lean": "56fba1f378b854a011970764dc519d325966efe3feb794701533a97aee27c150",
+    "ProtectiveWithdrawal/Cards/Closed/C_wide_d.lean": "0afb50b9f78443ca8f31b4a6d1a67d7422bb754418c99e73c452bddcda77d4bc",
+    "ProtectiveWithdrawal/Cards/Closed/C_wide_e.lean": "4b0c0db1f9cf7b13cf1acabce1106af8404917117a268d6d5b64ccc0c0556d3f",
+    "ProtectiveWithdrawal/Cards/Closed/C_wide_masks.lean": "a9e672f906dcf74ada902e2a5c34468475797a15d50329d761ca8b6e417667a5",
+    "ProtectiveWithdrawal/Cards/Closed/C_width.lean": "041913d9ec2ac8e173a0cbbe13b3942663d08b61c8aaf95b05f5f951ef9cb49b",
+    "ProtectiveWithdrawal/Cards/Closed/C_window_class.lean": "1f12fb8440e2f69fd0888537f8e0fb6b1a022cc35bf5faf036e64174f8e08394",
+    "ProtectiveWithdrawal/Cards/Closed/C_window_lift.lean": "1812a7470de3e230a0d9e6e34602e10bb991dc5141732beb4f81d8ee3b08bc02",
+    "ProtectiveWithdrawal/Cards/Closed/C_winning_states.lean": "1adccb8dcc322c386ef9f4dd6971577971428369e09675697b9247cbc4126d79",
+    "ProtectiveWithdrawal/Cards/Closed/C_work.lean": "93b50f222d0dd6df4b7361a7dd24de4010b1fbc927a91f7b503336066d10d2d6",
+    "ProtectiveWithdrawal/Cards/Closed/C_work_process.lean": "71141f3df98d7d46562b764076c24e87a1d2c2d9a240b783792ba3466ffbc435",
+    "ProtectiveWithdrawal/Cards/Definitions/D_arena_v1.lean": "77ab7dab751ac0f41d3e3a15fdec052652425791bc78e92b4c400a0aa4ee2d5f",
+    "ProtectiveWithdrawal/Cards/Definitions/D_barrier_v1.lean": "0f64125e69226c752f6422a44a949c9b8b354dd8e66385c8ffd47370bee2b42b",
+    "ProtectiveWithdrawal/Cards/Definitions/D_book_v1.lean": "a89742bdab45653fb1b96399c24dbb7f30a81973eb12766ae00eedc1805af506",
+    "ProtectiveWithdrawal/Cards/Definitions/D_box_count_v1.lean": "9ba3881aa424e225d666de30b4c12388eb049d23322038423549a77a5497bb4b",
+    "ProtectiveWithdrawal/Cards/Definitions/D_eligibility_v1.lean": "63de4d061c24c1470b957fb79debf90bf8f48cf9234614685247f7102a0ea81f",
+    "ProtectiveWithdrawal/Cards/Definitions/D_erasure_v1.lean": "2b5fa213287c9269d0377829bd21ab5608dd85a2c97f47331ceb8822da2542a5",
+    "ProtectiveWithdrawal/Cards/Definitions/D_frontier_v1.lean": "5b62610325ee1fe1b3129359962d705960fe3d5b42aa948e1c11c1393687ad1e",
+    "ProtectiveWithdrawal/Cards/Definitions/D_mechanism_v1.lean": "16fa1d93a111231ead2d23b5f2ef53da641d5daf6e1331bffd50057ede678896",
+    "ProtectiveWithdrawal/Cards/Definitions/D_negative_book_v1.lean": "8feeffad6493d29390df1eda690398b5b7c42f08014e977af6063d8d4575254b",
+    "ProtectiveWithdrawal/Cards/Definitions/D_negative_v1.lean": "8458876bb09f47489a7987e14c29bbe7f65f59a268784f9cc08eb9a721baeb3d",
+    "ProtectiveWithdrawal/Cards/Definitions/D_offers_v1.lean": "4aa6ddbebf3c606137dd38bd299c1b41f2d7ab3103b03f18ac333c5b9cbdce33",
+    "ProtectiveWithdrawal/Cards/Definitions/D_packed_v1.lean": "5f77716307228028ede92cd37ccb9021c2cdddacb1732a25d7a4464f9d0b8f82",
+    "ProtectiveWithdrawal/Cards/Definitions/D_plan_v1.lean": "7abde11993fd534b4c7ddee8ede4493318a6a826a0997d6f14f4731f08900389",
+    "ProtectiveWithdrawal/Cards/Definitions/D_pools_v1.lean": "32aba06a12d02d1fe3e980974e47fa0653ddc4e4c76e7002e6af812ec59ac3c9",
+    "ProtectiveWithdrawal/Cards/Definitions/D_quiet_v1.lean": "c03b0f4124c6b267cbe7b69af3bf39ba69c315330e01f5151b4371ea76379a3d",
+    "ProtectiveWithdrawal/Cards/Definitions/D_recovery_v1.lean": "1682cc84bf5f7f7a9d3e4008f4934f81c40f6045c7debdec095f2244ed48cbb4",
+    "ProtectiveWithdrawal/Cards/Definitions/D_registration_v1.lean": "29b9ce6fbdb2d1f225aa159abecab2c8faafe9ae248f1f8bee379c18b3882083",
+    "ProtectiveWithdrawal/Cards/Definitions/D_row_v1.lean": "2264d3e1950f13a5151299104b2f0fbb67759ec1195824ca2765700874a723f1",
+    "ProtectiveWithdrawal/Cards/Definitions/D_schedule_v1.lean": "04cc7842ca98baaa98ef1be5ea905e6fd055db5dcd8a29bc492a3dfd05f0955c",
+    "ProtectiveWithdrawal/Cards/Definitions/D_stages_v1.lean": "a100033812043d3b243e19ddef6e3fd866784d0f88e4dd474e048033c563d881",
+    "ProtectiveWithdrawal/Cards/Definitions/D_waiting_v1.lean": "2e8515948831c2105e2a6ce805295cd20a546d6c13041efecce1c23f84e1a750",
+    "ProtectiveWithdrawal/Cards/Definitions/D_wide_a_v1.lean": "970284324aeef745cd0ba15a2aa52982298f22a9fac329f93b429dabab8b4405",
+    "ProtectiveWithdrawal/Cards/Definitions/D_wide_b_v1.lean": "0f1763b8a3059cee2f8eab23e6dbdc938ca315bf84b895ece7c154510f7e29f2",
+    "ProtectiveWithdrawal/Cards/Definitions/D_wide_c_v1.lean": "edf1ee3e3f9bfd3e7a4aa863bcc4a16909f655a7dc83edee561ee4d0e46ab15c",
+    "ProtectiveWithdrawal/Cards/Definitions/D_wide_d_v1.lean": "4eb2eff56bbdaebeaf33f26d41bc3e31a80d56fb0e6b9ebf23513d31f37b0cce",
+    "ProtectiveWithdrawal/Cards/Definitions/D_wide_e_v1.lean": "0633bead64c171f6aea7a0b0abdedc16f71bd81d70272e4b5b693573ae4d8aa0",
+    "ProtectiveWithdrawal/Cards/Definitions/D_wide_masks_v1.lean": "129b6f2f6fa366d6d5f13adca969a05a806b81423e6a2115e7e4cced4175a96b",
+    "ProtectiveWithdrawal/Cards/Definitions/D_wide_source_v1.lean": "068b52a207bbcbf9cd7e4733ce821a2999db6285e168c74f223133fdcb7af0f7",
+    "ProtectiveWithdrawal/Cards/Definitions/D_wide_v1.lean": "37996163a5f485c73d4b4cdffb433083054e63f5f47670e4d54deecfe7ac8996",
+    "ProtectiveWithdrawal/Cards/Solutions/S_affordable_v1.lean": "58196e96e0d8e760ed746410f5673b1756a12ad55eb50e9e6a9612fc04f083a1",
+    "ProtectiveWithdrawal/Cards/Solutions/S_all_replies_v1.lean": "5f17d45bb7c61b96e5543abfb8360f861b47799c94c0b4bdc5e9a8f5701df369",
+    "ProtectiveWithdrawal/Cards/Solutions/S_any_pairs_v1.lean": "2fc7800094e07260fe02d0dc4f47e5e5fa31d323391c2005168700a7025e5e45",
+    "ProtectiveWithdrawal/Cards/Solutions/S_arena_v1.lean": "a0aeab90652307c6fb178d37865b61a0c5f5f02ec031db1afda807d0b48902cf",
+    "ProtectiveWithdrawal/Cards/Solutions/S_band_log_v1.lean": "3fa75f2d943a1770188502d5e839d1b6b579b779aefe0dc755bf40d5d1e47882",
+    "ProtectiveWithdrawal/Cards/Solutions/S_bands_v1.lean": "ff734bf11caa958a47de976f0463be23cb0111a60b57d26d47257b7f75dad11e",
+    "ProtectiveWithdrawal/Cards/Solutions/S_barrier_v1.lean": "e13983735bdcbda2d6db8362309961d29a3962453596b3591c43023d3c3383ef",
+    "ProtectiveWithdrawal/Cards/Solutions/S_best_response_v1.lean": "5dfdc4448e4088b27c3457fa04c33ba4b68a57895505c39bf6ead6d5d2d529a9",
+    "ProtectiveWithdrawal/Cards/Solutions/S_block_policy_v1.lean": "1afc3ec62ede16aa4c8e359fc5957a7eeced3b8f88844585a34835acbc6abed9",
+    "ProtectiveWithdrawal/Cards/Solutions/S_block_queue_v1.lean": "b835d6da446acbeabee249a17a9f0e03b744769b709356de5d6e9d5e8f83c5ff",
+    "ProtectiveWithdrawal/Cards/Solutions/S_block_staff_v1.lean": "392d528687c0d16d9447e5e4d901032210a4ebf83f6e9cd4cbb4f10d1a581f43",
+    "ProtectiveWithdrawal/Cards/Solutions/S_block_weight_v1.lean": "1501cdd394011f3d20125249697ab288a94036df62f3802639ca749f8d6e614c",
+    "ProtectiveWithdrawal/Cards/Solutions/S_both_rules_v1.lean": "371ab436794512d70584f9bb07bffe339073c31145771c4f0da8a0f516fb26cb",
+    "ProtectiveWithdrawal/Cards/Solutions/S_box_count_v1.lean": "d18da747036f7c36d991376ee2910f8a2d45eb79587c61ab4aaa232eaf4cc080",
+    "ProtectiveWithdrawal/Cards/Solutions/S_charge_tree_v1.lean": "5aef23d1dae51e72527785fa05614a781eba103b718a3a8f07b241de4244d7a6",
+    "ProtectiveWithdrawal/Cards/Solutions/S_checked_corners_v1.lean": "f86c30a0600d2debc5bca72b0f9db1ef75709a0031e664aeb58a73712f528dc6",
+    "ProtectiveWithdrawal/Cards/Solutions/S_coherence_v1.lean": "2e0db1369e5837d5010cab6f2377178934f95fff9ece5f47927108eef9260a31",
+    "ProtectiveWithdrawal/Cards/Solutions/S_commitment_v1.lean": "fd394016f1fa7bdf20382712f37fa5358bad023759552366edd65027a382bcdd",
+    "ProtectiveWithdrawal/Cards/Solutions/S_count_from_corners_v1.lean": "be83165d9782ef842defcfa631822786239bc51c9648540e2a72cc59f064415e",
+    "ProtectiveWithdrawal/Cards/Solutions/S_cut_window_v1.lean": "9b25136531568e8e71a13c8e564b20b2e4bfa3da8086c11c012f20c203432276",
+    "ProtectiveWithdrawal/Cards/Solutions/S_cycle_count_v1.lean": "9358d329a7465eb4301063e3b51b188777e7b014b36acb2abfa3ccb57caab72c",
+    "ProtectiveWithdrawal/Cards/Solutions/S_day_layout_v1.lean": "5b6f3bec0536b37081570dde616ba6f341adbaf6246e4c758aed43d5abac8d3a",
+    "ProtectiveWithdrawal/Cards/Solutions/S_day_sum_v1.lean": "f723779933ac551dd3092ee7620050d03b46a9558f805bdab5b00c3e5308293e",
+    "ProtectiveWithdrawal/Cards/Solutions/S_delay_v1.lean": "037db998be3008c5926abb8607865d6d047102f0d802cc15ce7da3c97a234726",
+    "ProtectiveWithdrawal/Cards/Solutions/S_departments_v1.lean": "4f0908167c37e7be28988734b753d1d2cdf82c9c3ee7303ca490c130509996fc",
+    "ProtectiveWithdrawal/Cards/Solutions/S_depth_barrier_v1.lean": "c1a90b5f515a798f57e7a3db43de76872a90bc73111594275ab12ded7bd5b836",
+    "ProtectiveWithdrawal/Cards/Solutions/S_disc_mass_v1.lean": "4705886b169f2ee60a136d016c00354129c616827448e07af46d62be51482a01",
+    "ProtectiveWithdrawal/Cards/Solutions/S_discount_policy_v1.lean": "34f01b9335edc2809635ea85b00c390a6a1994040f63b28aec78b28593de5213",
+    "ProtectiveWithdrawal/Cards/Solutions/S_drop_v1.lean": "6468bc49059d21096aedc7b9647ae07a310d1ee520f1c57d045990af40182c43",
+    "ProtectiveWithdrawal/Cards/Solutions/S_eligibility_v1.lean": "1c7c90ff2ba338a7945b94b8ebfe4808a42d80a7dc90331d785c8412d5f8d806",
+    "ProtectiveWithdrawal/Cards/Solutions/S_erasure_v1.lean": "2056f41553b37b84c7beaf1dfc1f29d1b232a7bb942f44a094b1bdb63dda4c57",
+    "ProtectiveWithdrawal/Cards/Solutions/S_even_v1.lean": "2e6ef0c6bb68fd59b9bae974567e9ba9dae369bda33b6d4ac6d4e0ee59967b9e",
+    "ProtectiveWithdrawal/Cards/Solutions/S_exact_blocks_v1.lean": "7b6e0976baff956d8db2e855c5b6856a028ffaa9aafda26dd45d16f5238edd08",
+    "ProtectiveWithdrawal/Cards/Solutions/S_exact_names_v1.lean": "5fc5f508bbc882b3bb17db333acfb3ba0989bd1ab2f58f6c1c3dfef7e7b187ac",
+    "ProtectiveWithdrawal/Cards/Solutions/S_exact_score_v1.lean": "78432bc3e6474506f78c56b41263359dd867ae9f377ee47c60d3d644c887c084",
+    "ProtectiveWithdrawal/Cards/Solutions/S_exact_trace_v1.lean": "5170843254056826da653a36550dc9fbccfe7e9c9b94801ee472c574b018b02e",
+    "ProtectiveWithdrawal/Cards/Solutions/S_exchange_v1.lean": "360e6256e357a9ce5032ddcf89d39c785a4c486d1ec09052858e3743a2fae1de",
+    "ProtectiveWithdrawal/Cards/Solutions/S_fifo_v1.lean": "8de8287c7def45d1d290f32e240b04ad67faee83bcf2a4e12994e5b9fe52f3a6",
+    "ProtectiveWithdrawal/Cards/Solutions/S_fifteen_v1.lean": "db5eaebd782e7435b2972a0771b3e0e88189d1e325fe0deb1d7bc3520ee0a7b0",
+    "ProtectiveWithdrawal/Cards/Solutions/S_finite_tree_v1.lean": "f205b28d61c03ec1cd7c532f78645d87da5186d1acce58300708e94dba779f66",
+    "ProtectiveWithdrawal/Cards/Solutions/S_five_backlog_v1.lean": "4b0f51408c4f655d5c19e3211ca1ea17f8eb0c16ad84dffe84e70bef384b89a8",
+    "ProtectiveWithdrawal/Cards/Solutions/S_five_v1.lean": "90f7a4f9f96b99bb8f32f8d95d800565b0325d6afd59594e707652c5e1d174da",
+    "ProtectiveWithdrawal/Cards/Solutions/S_followup_v1.lean": "ee219066125ac96f75a85b9987fa1d88635bbe4ddaac825e30fe2a9c4fe4160a",
+    "ProtectiveWithdrawal/Cards/Solutions/S_frequency_v1.lean": "08217e2f2b70afb0d65b953169a8ba6d4155da40a909996ca0fd01cf356db897",
+    "ProtectiveWithdrawal/Cards/Solutions/S_gap_window_v1.lean": "4a4d96ec1299d28a19449f9d1b7f8b00390ac4f12d085c0619747de3791e3367",
+    "ProtectiveWithdrawal/Cards/Solutions/S_general_deadline_v1.lean": "9059155985568ce685e83a54805817617e3c27316723ce6bc809be1c0f6de90a",
+    "ProtectiveWithdrawal/Cards/Solutions/S_greedy_count_v1.lean": "efc0ffa942a378fd1c3fbe4a5ebc7abe522c9c626530c32e98f746856c987bd9",
+    "ProtectiveWithdrawal/Cards/Solutions/S_group_trace_v1.lean": "91026579e2fd11272a68993b90e9cf301d3325657fe16c683dc9c9e21e9c0e97",
+    "ProtectiveWithdrawal/Cards/Solutions/S_handover_example_v1.lean": "bd9c9a74fbb205d46ebf6fc19129b24982ee2db65deb18d91c3dd831419d2922",
+    "ProtectiveWithdrawal/Cards/Solutions/S_harmonic_v1.lean": "e325b3fe9b5fab8757ca36470bece9fb26ad0a93a8a8f775a7cff0b0cfd70304",
+    "ProtectiveWithdrawal/Cards/Solutions/S_indifference_v1.lean": "7d6ad7446597de07afc5d00e22537f500b492c7143803681649df4f1ea2b99e7",
+    "ProtectiveWithdrawal/Cards/Solutions/S_interval_v1.lean": "a98721d71b8e08d1337739db3945cad99b3f1209865679df8d73d35b3351dc0e",
+    "ProtectiveWithdrawal/Cards/Solutions/S_level_order_v1.lean": "8d1cfdfb7ef94f520b7f7592859daddde007b37f20c388371ec793fb6c635b65",
+    "ProtectiveWithdrawal/Cards/Solutions/S_list_count_v1.lean": "8cd06b62b0c3c976d30173568804c25a6a313f10012176d2651905ba022a0dc6",
+    "ProtectiveWithdrawal/Cards/Solutions/S_lottery_v1.lean": "09255ee94108525343716580d1c1855a63206182c1b8f82723ab4212e1429d71",
+    "ProtectiveWithdrawal/Cards/Solutions/S_low_dates_v1.lean": "99a4bb76bb597f05cbe2f86260ed586bba21e7c5a049c18384aaa721c9464eaf",
+    "ProtectiveWithdrawal/Cards/Solutions/S_lower_bridge_v1.lean": "63b82a147c85dde79a2ce8d95ad40665c6f3cf43f9b88ceb08edf3b06afaa657",
+    "ProtectiveWithdrawal/Cards/Solutions/S_minimal_pool_v1.lean": "213cbcc303f78799cdbf142e34cba3a9d305136d0804597d587f46b9be1f202d",
+    "ProtectiveWithdrawal/Cards/Solutions/S_mixed_zero_v1.lean": "6f332f7e1a1a9db663ed7b05d79125eb4cd6fbaec7b6b39831eec81bb58e7462",
+    "ProtectiveWithdrawal/Cards/Solutions/S_negative_rows_v1.lean": "a535a5c330999ca6d1f77c991a30b8a1ce68cfe37237b606e776bb6448206bf9",
+    "ProtectiveWithdrawal/Cards/Solutions/S_negative_sound_v1.lean": "f0edc67195e6d300464512debe4cbd4f71cdee35c69059e629a34ca1cfbf1076",
+    "ProtectiveWithdrawal/Cards/Solutions/S_negotiation_v1.lean": "befe349fc3f9a6ae40ffd1295e4b33075dba1c3c990c83d91fde0b29fc34b1fa",
+    "ProtectiveWithdrawal/Cards/Solutions/S_odd_pool_v1.lean": "7b17974e354460ddf2c20034b2d85485045b6eccb7c6d575067013efacec90a7",
+    "ProtectiveWithdrawal/Cards/Solutions/S_offer_examples_v1.lean": "43462adfd77373f7546ed5374b9ad8f58cbd12810ece6054f695cd71742ca97a",
+    "ProtectiveWithdrawal/Cards/Solutions/S_offer_tools_v1.lean": "44b75ec2043b665592076383961fc5b240b6244b99e8b7fbcd58833ea7b668be",
+    "ProtectiveWithdrawal/Cards/Solutions/S_oldest_v1.lean": "621ee19511842b21119445cbc4820c7b8630f8743a83fc8b11ccf682552bcd96",
+    "ProtectiveWithdrawal/Cards/Solutions/S_one_slot_v1.lean": "1dc363f948fb9975a52f8782048510c727ad193b1127575ccbe51db9f9c6fe37",
+    "ProtectiveWithdrawal/Cards/Solutions/S_outside_count_v1.lean": "f76e869931f15acac5f3e677d82050a9b8a046a2fd1464fbf4ffd7d62ceeb5f6",
+    "ProtectiveWithdrawal/Cards/Solutions/S_pack_proof_v1.lean": "c1c4feb969ec92cb84dfb70dbda6ba5ae67f50d159d8575d05b93711b033b1ce",
+    "ProtectiveWithdrawal/Cards/Solutions/S_packed_stages_v1.lean": "d98c2f6f08b77a2954e1ffda21116ba64a4bd0e5e49a019b6a552516738c7e46",
+    "ProtectiveWithdrawal/Cards/Solutions/S_pair_cost_v1.lean": "4a193a3c58695f820d5ed97ac4ac582aeb17ee6b6fe91b857b37b43a95695419",
+    "ProtectiveWithdrawal/Cards/Solutions/S_pairing_v1.lean": "cff58f33695f2bf246d9aa5383719422505caf020912438366505ab5d54ad92a",
+    "ProtectiveWithdrawal/Cards/Solutions/S_parity_window_v1.lean": "4199db5b29dc435c5ba1fc95fc1fca7a9860c0c69908d1c73ef1f92734e4cbc3",
+    "ProtectiveWithdrawal/Cards/Solutions/S_periodic_count_v1.lean": "c05bfb727f82273ef6da1b28ff87a6141ef78e87b6b61b3848e8d30b5808f2f7",
+    "ProtectiveWithdrawal/Cards/Solutions/S_plan_count_v1.lean": "6da94a8bd251ad4e1448a4df6798fdc966f7a2238443fdfd9c8654cafc58f9a4",
+    "ProtectiveWithdrawal/Cards/Solutions/S_policy_count_v1.lean": "dc5114ebe9d976b53fbeb064f339cf639e4618e606de20a9a0375822d90dc235",
+    "ProtectiveWithdrawal/Cards/Solutions/S_pool_blocks_v1.lean": "373cf0ef5df29ebe3c0bab9370a75b9a4dd70003e14284f1834bdb977e29293a",
+    "ProtectiveWithdrawal/Cards/Solutions/S_positive_levels_v1.lean": "d7a0c56473caaf97c80bbf82528123e37b823368833494d1a0e1e55e3a5fade4",
+    "ProtectiveWithdrawal/Cards/Solutions/S_positive_trace_v1.lean": "38b29a6512603f4c817e82ed9718567bbc2bc1262e7129f6089dafc49fb92620",
+    "ProtectiveWithdrawal/Cards/Solutions/S_power_mean_v1.lean": "4535333be1994fcf625e0126710b3ddba19e87687dcbbf7155a63864e86883b3",
+    "ProtectiveWithdrawal/Cards/Solutions/S_power_potential_v1.lean": "282654d1a892217a5005f395daf18bef8b3740c1e4ad77d8610bf6544d245fb9",
+    "ProtectiveWithdrawal/Cards/Solutions/S_public_model_v1.lean": "b4aa5117a84f07222cbca9cec8aad0dcb4389aa3acec25605d065df1efb15952",
+    "ProtectiveWithdrawal/Cards/Solutions/S_queue_sizes_v1.lean": "011303d7b7f7e37967d96c25759665d1b01e75bfbfd2b3ef54094b3aeac9e83a",
+    "ProtectiveWithdrawal/Cards/Solutions/S_quiet_boxes_v1.lean": "e513c8b7e5457987f233ea98c0d7f92d39473c2231a72d92a8d5a93c145e0eb9",
+    "ProtectiveWithdrawal/Cards/Solutions/S_quiet_count_v1.lean": "2b2e2a8eacdce5a3b7773f6961048f376a9998d8cbe1d57522310bf73007a857",
+    "ProtectiveWithdrawal/Cards/Solutions/S_quiet_data_v1.lean": "1dae22ad09b939f710a3c57019b5c3c47366ea8dd7c8015989d75094755342b5",
+    "ProtectiveWithdrawal/Cards/Solutions/S_quiet_fixed_v1.lean": "f3a0777950b6c675c1a1e33851f2ad1fd49aa4e1e581707faeaa373c364ddf8d",
+    "ProtectiveWithdrawal/Cards/Solutions/S_quiet_tail_v1.lean": "abc395d29acd5cfeaffdae75b109629558b2dab3fc82360ec490c4fd923d0c97",
+    "ProtectiveWithdrawal/Cards/Solutions/S_quiet_window_v1.lean": "596efca9e5e7ba303114a67881100acdded37bc206c6863982dd2080ed1de5b3",
+    "ProtectiveWithdrawal/Cards/Solutions/S_rank_depth_v1.lean": "5c0c1523857dfc67817aa7727226a1f23afcd49a2aca6f8b37634cfc125061a4",
+    "ProtectiveWithdrawal/Cards/Solutions/S_ranks_first_v1.lean": "0318f1f2d13ceeacfc4fb77e63696622ec6ad12b1d0920b62ff4d5b39b919d53",
+    "ProtectiveWithdrawal/Cards/Solutions/S_ranks_last_v1.lean": "f50926bc1b602c468f645ebd88ca6403a2218c829dc01a40e103b61a5734c0d0",
+    "ProtectiveWithdrawal/Cards/Solutions/S_rate_need_v1.lean": "e6704d63bdc52eb5677f8145fe8a19889ea80cf6f016509869ba8111efc61119",
+    "ProtectiveWithdrawal/Cards/Solutions/S_real_frequency_v1.lean": "e20ba4cd10144d1d65e37361ecaf92e76ddcb89331ef05e3444a73ad1faf9b22",
+    "ProtectiveWithdrawal/Cards/Solutions/S_realize_v1.lean": "157f0564cb34a2f206fc357ba9c19a380f21413603d79a4e19a50baecd6d1192",
+    "ProtectiveWithdrawal/Cards/Solutions/S_recovery_example_v1.lean": "b486836f15eabb6f3cc0fca99fa705f1ee113c459fd794c69f50d2e3d7562e1f",
+    "ProtectiveWithdrawal/Cards/Solutions/S_recovery_v1.lean": "95dcee51adf061656896787febefeb78d1d32cccde621ccd2e0e951a3f3dfe86",
+    "ProtectiveWithdrawal/Cards/Solutions/S_reg_cost_v1.lean": "bd82967e2207e0b0c2d7cb5f8bec9b7a755a1ec98a44c68e4b20df9cde995cd1",
+    "ProtectiveWithdrawal/Cards/Solutions/S_replies_v1.lean": "ea1ee2903830f96c8c83574153fd6f3c59407fce8bdb65ee5c1b47652a4b87d1",
+    "ProtectiveWithdrawal/Cards/Solutions/S_roster_v1.lean": "b80c060c32ba18409d67d112a15c556d85783a4a93a6d9bb763100c0602907ac",
+    "ProtectiveWithdrawal/Cards/Solutions/S_rotation_v1.lean": "5c569f59ed6baaa9c17e5dda80c9369de68b2c91e06d7d63b8677ff5b6adf414",
+    "ProtectiveWithdrawal/Cards/Solutions/S_second_question_v1.lean": "95b6a8e4a706326a75ab49b5b35ff397b53f79a3f3d3c7334d7e26c29dc1a25b",
+    "ProtectiveWithdrawal/Cards/Solutions/S_shift_freq_v1.lean": "213cecf1ae105ff3cd379ab22e1c9fe80122dfb762b1efa9b2a11137d66b506f",
+    "ProtectiveWithdrawal/Cards/Solutions/S_shrink_v1.lean": "89d70681f7638e6d32634168ec223694c38492c4f5da04a333833f65697ba12c",
+    "ProtectiveWithdrawal/Cards/Solutions/S_single_gaps_v1.lean": "6aa2ddf7618f9b70b359c3cff69b7f28a5eb380dd4ac822c9da34fcdaf945279",
+    "ProtectiveWithdrawal/Cards/Solutions/S_single_lower_v1.lean": "13d38636945606ead6fc4f61f12ed2e6533ae084b857fdd236893d0802b4d6dd",
+    "ProtectiveWithdrawal/Cards/Solutions/S_single_trace_v1.lean": "743aa3789e9de0d912ffe51dab3f0146faca2632659f5c04148f20d4ef8c7ba3",
+    "ProtectiveWithdrawal/Cards/Solutions/S_small_boxes_v1.lean": "9b1b4fe059b7a4da663618ec191334e018cf6fd42da30c532313fe9d48039e0d",
+    "ProtectiveWithdrawal/Cards/Solutions/S_spacing_v1.lean": "8a0800b18e24c8b105cd948a12467bc87cb2c216f26f7602c129073ff61b1dad",
+    "ProtectiveWithdrawal/Cards/Solutions/S_split_gaps_v1.lean": "cec14620fd82eddde5938664c868b260c5fe7b18b3c64b7488d0a545f6bad846",
+    "ProtectiveWithdrawal/Cards/Solutions/S_spread_load_v1.lean": "41c468eded55e81674de3eef474ec505e37ef0149afcd9a8dadca67854cea0fd",
+    "ProtectiveWithdrawal/Cards/Solutions/S_stage_eleven_v1.lean": "0ed35884c4aae7fb84f6db479d1b616dd1829a3b69ca5895996ef0601708c724",
+    "ProtectiveWithdrawal/Cards/Solutions/S_stage_ten_v1.lean": "ff941b72269ea35eed4321a3661fc7dcc55a7d08bf6401e7031e4e44cd60bf70",
+    "ProtectiveWithdrawal/Cards/Solutions/S_terminal_v1.lean": "3e357d543df302210968cecbfc9472a4006483e0303477e2ace8a298691181ba",
+    "ProtectiveWithdrawal/Cards/Solutions/S_three_common_v1.lean": "7e06f047133b06995debb14d0ab8da23599b5bbab607811b85f8bde83a6aee4f",
+    "ProtectiveWithdrawal/Cards/Solutions/S_three_low_v1.lean": "cf36d411de3aafdb759b57e2e0ff4085c0a6f923db67ca94c7f599a90686fb97",
+    "ProtectiveWithdrawal/Cards/Solutions/S_three_personal_v1.lean": "45a0b3e8b358f5c7e01acb7db2121c229a3b72f0371698638e9f2ac5e575ab8b",
+    "ProtectiveWithdrawal/Cards/Solutions/S_three_residues_v1.lean": "a8ee7d95a378f7696b474658070234e8ff3d77c4086e513f7bab4c44205be9a8",
+    "ProtectiveWithdrawal/Cards/Solutions/S_three_v1.lean": "a9f7769bb681bd46d45bb9b97b6f3f45565f20b63bf3dacd2e38c75a8fca8e21",
+    "ProtectiveWithdrawal/Cards/Solutions/S_threshold_v1.lean": "cbb7b33b161a3094c94ab9632d75ab9103d4eba767a4cda6b361fec2edbaf032",
+    "ProtectiveWithdrawal/Cards/Solutions/S_tokens_v1.lean": "b6fb6af991fd6f9ab81b0fb494303ce7333777f4c2837f6227e2af24803b5078",
+    "ProtectiveWithdrawal/Cards/Solutions/S_trace_log_v1.lean": "9e366945aa72db1f29c472b0e2f079219ed8f290d75e9ed10bfd56f59ea9de4e",
+    "ProtectiveWithdrawal/Cards/Solutions/S_tree_policy_v1.lean": "a5cad1d4bd622c7c0a7f7b47bf3cd22dc53630044e6da5f510b782779834f1ca",
+    "ProtectiveWithdrawal/Cards/Solutions/S_two_offers_v1.lean": "85aa6d5f55e5833f9b8a699f2cfa9076160a19f5310574473dfead7027bb46b9",
+    "ProtectiveWithdrawal/Cards/Solutions/S_unanimity_v1.lean": "bec9a4ca68c19f5c816d8e797c824639ba0fa8435a76d1d9e259fecf5c4e7a77",
+    "ProtectiveWithdrawal/Cards/Solutions/S_uniform_blocks_v1.lean": "dac7b2222552587d571b1e6f857483e23daaede2dc659975dd2851ec86539bcc",
+    "ProtectiveWithdrawal/Cards/Solutions/S_uniform_trace_v1.lean": "9ab2965c9a725b5e0e40e1a2a1d9b0c2c01b7f4a7fcc4fca9aef099f1943045f",
+    "ProtectiveWithdrawal/Cards/Solutions/S_upper_invariant_v1.lean": "3fb2c090828cd05c9089e8fde0f18d0cfb5fd1bc242c8a62ae2535c576d1e7a9",
+    "ProtectiveWithdrawal/Cards/Solutions/S_upper_lift_v1.lean": "72c3a912b2f47dd03b4af7ed8662d0f19fa9e32889f69a0c5d41928b74ba26a8",
+    "ProtectiveWithdrawal/Cards/Solutions/S_volunteer_v1.lean": "c5ecb317e8120baae8d7c6f7d82043983ce61446f3130a16c12db6018dc36060",
+    "ProtectiveWithdrawal/Cards/Solutions/S_whole_log_v1.lean": "ceff3aca2c44b2472ce4a082bfd6ea47f7c21e4daf2ac8da9ce40f5619925883",
+    "ProtectiveWithdrawal/Cards/Solutions/S_whole_policy_v1.lean": "4fe4e5ca42ed519826ed9e49575a1ce3684350002b9e03f11da14d8415b49a71",
+    "ProtectiveWithdrawal/Cards/Solutions/S_wide_a_v1.lean": "f1d1f89bde12d0238da60f9bd0730403bf9f7f3298ba8ed805e40f1382ac49e9",
+    "ProtectiveWithdrawal/Cards/Solutions/S_wide_b_v1.lean": "a8590fafae1cd831a01215491f24c7032cb65f3faed800dac710fd40e2846db9",
+    "ProtectiveWithdrawal/Cards/Solutions/S_wide_boxes_v1.lean": "17a9bfb46f9dce3c6c47ce291413c7bead617442be9c2baf0f8144cfc1ad7a0a",
+    "ProtectiveWithdrawal/Cards/Solutions/S_wide_c_v1.lean": "5eb61a08a474c156d0087e64975fb81dfd342beb5ee8699d3e336c328f118f3d",
+    "ProtectiveWithdrawal/Cards/Solutions/S_wide_count_v1.lean": "e4c293ee5bd0196981af993bc2996a4c2bd41b0189b76b979c12332402c7d286",
+    "ProtectiveWithdrawal/Cards/Solutions/S_wide_d_v1.lean": "9b55665cbac52c1906fc048e5ea09eb9661b12839a9c4be61ec7c6fefe304600",
+    "ProtectiveWithdrawal/Cards/Solutions/S_wide_e_v1.lean": "b8dce3f7b6f4bd41b570bbe2026b1dd9ad097ee00a602282b5fa277a622d4960",
+    "ProtectiveWithdrawal/Cards/Solutions/S_wide_masks_v1.lean": "882396d69128b028c13b2f2b44a2bdcc198fc332c11b9053165208d6767c2c2b",
+    "ProtectiveWithdrawal/Cards/Solutions/S_width_v1.lean": "c5037ede8d8c0f2807fba021b084a683be7ae5899859200010f3862d36485203",
+    "ProtectiveWithdrawal/Cards/Solutions/S_window_class_v1.lean": "68008e612d23e902303e540ad99f061dcdf126a92968f7487067620c34088f9a",
+    "ProtectiveWithdrawal/Cards/Solutions/S_window_lift_v1.lean": "496d24ecfbab29976baecb2b807e617cb86e3bff62fabcef0f0bf1dab5666bc3",
+    "ProtectiveWithdrawal/Cards/Solutions/S_winning_states_v1.lean": "1ded07aa485ab669835b28bea600647b032269ed40a0463f3aa1d8886d9591d3",
+    "ProtectiveWithdrawal/Cards/Solutions/S_work_process_v1.lean": "3a0474220fc5696e00f7a24379f7340b83de19815cd919212358a2352233ca6f",
+    "ProtectiveWithdrawal/Cards/Solutions/S_work_v1.lean": "ff2c49aa9a1d6c20852ff7239df4d9087df5cd035c8183292afb7c029ff0ebaf",
+    "ProtectiveWithdrawal/Cards/Theorems/T_affordable.lean": "07c61d1aba4e6ed37d53f1bbc8a56f7b88334f522336bc13757d1e30485920e6",
+    "ProtectiveWithdrawal/Cards/Theorems/T_all_replies.lean": "7c5a0a1adda08d8182b6fb21316cac284cc29581a6cfd96576cdc87ea9f58e9a",
+    "ProtectiveWithdrawal/Cards/Theorems/T_any_pairs.lean": "c032b4d6e598212402a3fe84079760893836d3798abb2b8f015244726e233347",
+    "ProtectiveWithdrawal/Cards/Theorems/T_arena.lean": "552e0340e9d98d799612727e0322cf256b76a556d0084cf6df10e4debfe7f88b",
+    "ProtectiveWithdrawal/Cards/Theorems/T_band_log.lean": "997bd93eff72e934cfd5d6b32529f80bb9e98a3da864f9058bd4baa6fb00ecbe",
+    "ProtectiveWithdrawal/Cards/Theorems/T_bands.lean": "b1910f1c19b2b308cc0741a2ed4b8e1b749ef96f53f668cf36cd59e5e41d15f5",
+    "ProtectiveWithdrawal/Cards/Theorems/T_barrier.lean": "b8838534a1c429838197bd5b28224d977810807f61b53ee6be28e1240b5e11a0",
+    "ProtectiveWithdrawal/Cards/Theorems/T_best_response.lean": "7dbb8143897b3dcbdfc2f611198fb212d830b9d3a2e06e221804fe414138c084",
+    "ProtectiveWithdrawal/Cards/Theorems/T_block_policy.lean": "de4a29e7aab938fcfa378ccef5ef7eb82abfc202547e1af6f51ef9d6f40d6ce3",
+    "ProtectiveWithdrawal/Cards/Theorems/T_block_queue.lean": "25e4086ffb45c91caf75d46290ff63a5bd2b6435a348438bf66d568d17d6f134",
+    "ProtectiveWithdrawal/Cards/Theorems/T_block_staff.lean": "e37b6de43483808d66f0dbd53416257574e84947eddccfe7fcefbc9a7c96cb59",
+    "ProtectiveWithdrawal/Cards/Theorems/T_block_weight.lean": "1f717800f2a86100b61af5d283996d10288455eefdabb5a71d5df7c12aeb979f",
+    "ProtectiveWithdrawal/Cards/Theorems/T_both_rules.lean": "fd6f7ca4dc9c3d08c918a0a1775048252cbbb001b703dff7a2b003ad641407cd",
+    "ProtectiveWithdrawal/Cards/Theorems/T_box_count.lean": "cff247d30fd55577e9ff96e53af93ea49a7ae267c5a71b000535af94d9f09309",
+    "ProtectiveWithdrawal/Cards/Theorems/T_charge_tree.lean": "65a5f2976f1a84b8a3ee340b66c1f02b4b0f94871bbf8a65969d7b91718cbe73",
+    "ProtectiveWithdrawal/Cards/Theorems/T_checked_corners.lean": "d6aa5a32a0c73e87642aeb4a95b8f7022c74fe37fd596832eecaee1658d1d940",
+    "ProtectiveWithdrawal/Cards/Theorems/T_coherence.lean": "e9e645d07df05642dc79de26d3c3b6f1f0cbb7c81e06c2b64201ab579f106aa2",
+    "ProtectiveWithdrawal/Cards/Theorems/T_commitment.lean": "a7ba13f218cfc1f730ab6d3a88e4faa610806b6be4127501c7ae641cc1069743",
+    "ProtectiveWithdrawal/Cards/Theorems/T_count_from_corners.lean": "bd8741a8c08716dc74973c1d60efaece019a38c82cf5bb460757815258b55d2a",
+    "ProtectiveWithdrawal/Cards/Theorems/T_cut_window.lean": "abcfc075ec7515fd765df614770d65ef5df7e963350462454c9ce5b1d78bd0cd",
+    "ProtectiveWithdrawal/Cards/Theorems/T_cycle_count.lean": "84278ce227d4b0a38babba16353f229811f45d7c7b3cc8cabd557d29e69de34e",
+    "ProtectiveWithdrawal/Cards/Theorems/T_day_layout.lean": "ad914237cb2948b95c97982eb0dbd6dd218ff0b28646470659963ae654697750",
+    "ProtectiveWithdrawal/Cards/Theorems/T_day_sum.lean": "37ab6c47b6589a79e2d08ab25bd405d01212345f0aacaba3694e6b0019e85f2a",
+    "ProtectiveWithdrawal/Cards/Theorems/T_delay.lean": "10072c7ae93966c9c1cd163da05a79e2ff6356a8c0e1c7cc2a4d99801817aa63",
+    "ProtectiveWithdrawal/Cards/Theorems/T_departments.lean": "168c0bce530f806dbf3cd367479bf757a4a9bbca8356c07671904eac195c028b",
+    "ProtectiveWithdrawal/Cards/Theorems/T_depth_barrier.lean": "3f3b685b16afd7f4ba245185d62aaed2df0c7969d88ce67ec06d18f69e54b895",
+    "ProtectiveWithdrawal/Cards/Theorems/T_disc_mass.lean": "e862c77955432e51dd595a371c41a99242328f05b137e926ce5ec7126112af34",
+    "ProtectiveWithdrawal/Cards/Theorems/T_discount_policy.lean": "fed28f4f268381f5e69964a9a30f52125e7b887701b51276f41c74bacd79064d",
+    "ProtectiveWithdrawal/Cards/Theorems/T_drop.lean": "a9c56feb620a7845a950b8c48af587ba90a5397a141c0db30ac995dea6822ac9",
+    "ProtectiveWithdrawal/Cards/Theorems/T_eligibility.lean": "038b70550ef32b531962fedecc77fda78341a8932e33df0ba4842d9238c165c9",
+    "ProtectiveWithdrawal/Cards/Theorems/T_erasure.lean": "515090b69cad026f2d3b3bafb36f1a585befef2bb9725d087937273577d6a09b",
+    "ProtectiveWithdrawal/Cards/Theorems/T_even.lean": "e7db45760f5d74ce4ee5a298ee8baa7b9232ac0a39d6834afce84caf2a98ff63",
+    "ProtectiveWithdrawal/Cards/Theorems/T_exact_blocks.lean": "adf6a12fbf60ea0e506f985f8e67c248231e20e020bee17936465f3103dc9b8d",
+    "ProtectiveWithdrawal/Cards/Theorems/T_exact_names.lean": "be111ddfc97d80b1728b57b42e64d9de386a94f992ff130ccb3ee5cb7e7fccba",
+    "ProtectiveWithdrawal/Cards/Theorems/T_exact_score.lean": "02140212d66d919e562082e30f411423753411cab11682e0ad383a77c35077d5",
+    "ProtectiveWithdrawal/Cards/Theorems/T_exact_trace.lean": "31ee5086e5dbd28d5a652b8fed8e3af5fe6ed838a11f794172fd3aa1a6ed83b0",
+    "ProtectiveWithdrawal/Cards/Theorems/T_exchange.lean": "6f2a5660264b528ba4c090ae1272a6c3e37a3e74bbfad4652d3922e37f3392ed",
+    "ProtectiveWithdrawal/Cards/Theorems/T_fifo.lean": "048826b220e16151c34ba8a0e6de574730d9ca710de037e99bedcace6da8381c",
+    "ProtectiveWithdrawal/Cards/Theorems/T_fifteen.lean": "e480e40986976c2494c0458ae0651513a54b068c1f785fa8cbdae9a85f11f9de",
+    "ProtectiveWithdrawal/Cards/Theorems/T_finite_tree.lean": "41c6d1c60851128437beb386c8407b60f6998a56cce8b50e785d2edd032f03a5",
+    "ProtectiveWithdrawal/Cards/Theorems/T_five.lean": "e67bc4c4f88c5b4a2dcb88be30ad2e806857cd4895674f0cb27fdff4b7bd0f1e",
+    "ProtectiveWithdrawal/Cards/Theorems/T_five_backlog.lean": "925a6b7be9cb9937dcac1b2c9c855be8d281c7902c8cc869f77f97a0037b1ab2",
+    "ProtectiveWithdrawal/Cards/Theorems/T_followup.lean": "0763ef7c548a22cd66a7dfa85f59274b98d8c53b1119867b7c9da6d9cbbcfa16",
+    "ProtectiveWithdrawal/Cards/Theorems/T_frequency.lean": "11c5a79e00d4bb1e48e592c6e939b3d720dc36f48080590b1e456b13e3b16caa",
+    "ProtectiveWithdrawal/Cards/Theorems/T_gap_window.lean": "b38e5c6fa2ee68ae4f2b1c95ccb81c6df7319b6fef90ab0c8ee812d3fe64805c",
+    "ProtectiveWithdrawal/Cards/Theorems/T_general_deadline.lean": "1105ccf9859d2f3835b8b07b7eb184b4fa1c7eb84591f1217c6d655614191c60",
+    "ProtectiveWithdrawal/Cards/Theorems/T_greedy_count.lean": "ab57db43e08d8187832b05f11cb876004a89f3260947eed173eed0bf8708a406",
+    "ProtectiveWithdrawal/Cards/Theorems/T_group_trace.lean": "1f32995e9056059e352f91cab2a38b28b910514706fca20cd23c1a1f73d3145c",
+    "ProtectiveWithdrawal/Cards/Theorems/T_handover_example.lean": "214188225335142b21607dd5316acf0788077ea169c370c0e6d6582772f5144d",
+    "ProtectiveWithdrawal/Cards/Theorems/T_harmonic.lean": "f6bbc47380c5ae1b19854545486e5e2a3fac0c014b911429bfe0689b1c615f69",
+    "ProtectiveWithdrawal/Cards/Theorems/T_indifference.lean": "b93d8eb1aa57bb9a192b3b0d68969ffcc20974d383f60ee293e1c7ee843c247b",
+    "ProtectiveWithdrawal/Cards/Theorems/T_interval.lean": "3611352188bcc89aea6ea0b3c194c28f7dc6be0704acee235fcdf8c6341547e3",
+    "ProtectiveWithdrawal/Cards/Theorems/T_level_order.lean": "a73992c3cc367aab74fab8e294a2b31200b94de2a27445e1b69f6c21ecec6d48",
+    "ProtectiveWithdrawal/Cards/Theorems/T_list_count.lean": "20645233d6ce7f1f9af304c0e9414b518230d0861a974cee53c35e382537a2bf",
+    "ProtectiveWithdrawal/Cards/Theorems/T_lottery.lean": "14f803dddc8ee2de497fac03fcd11cfaa47491cb2e74d59608343589eaaedbe5",
+    "ProtectiveWithdrawal/Cards/Theorems/T_low_dates.lean": "79c3889af6d133481fea6a94424240722803d371e1c3fb85c736b18ebee8c9d7",
+    "ProtectiveWithdrawal/Cards/Theorems/T_lower_bridge.lean": "346059ee92516013d4c8edc91dfbc2426d67d20a7e3387a6d8302a2e99fc0223",
+    "ProtectiveWithdrawal/Cards/Theorems/T_minimal_pool.lean": "c138525ea7420b484bd34b41ea3af33a1cdc7652e459b88e52c7f4554c3f5932",
+    "ProtectiveWithdrawal/Cards/Theorems/T_mixed_zero.lean": "0cf8e1a6606aa54b7cff96b62e29ea91b0cfcbadf6f6075389ef04247e171728",
+    "ProtectiveWithdrawal/Cards/Theorems/T_negative_rows.lean": "33452be20090938aee31ef8275cb7e578401ea7078d0d13dec517bf35af7222f",
+    "ProtectiveWithdrawal/Cards/Theorems/T_negative_sound.lean": "1b26aeb17a3597335d14360d106e3e2d51923301e2acf16d95d2053649d4b9f9",
+    "ProtectiveWithdrawal/Cards/Theorems/T_negotiation.lean": "b3dc9da0f9a0ae9d1181e83e4d03bd7dd9de22a779def7ac8c005b6c73c40b33",
+    "ProtectiveWithdrawal/Cards/Theorems/T_odd_pool.lean": "31c7dfeb1fb6dfd37e9a5e5fcc5177de3b79395b7f4f4cd16d99cf157d0e29a6",
+    "ProtectiveWithdrawal/Cards/Theorems/T_offer_examples.lean": "cc513d3f81f9710e2f4366cccb86aabf468317df725b683a150898498132f7f5",
+    "ProtectiveWithdrawal/Cards/Theorems/T_offer_tools.lean": "715fcd8cc237b8e706d3f0204473990b224b16346ada5e4be43b1ba7c7839bfe",
+    "ProtectiveWithdrawal/Cards/Theorems/T_oldest.lean": "347a6bcfc763ac3fae723a95dbb1c4b748cf22c1c23ab0b5c576621217c821dc",
+    "ProtectiveWithdrawal/Cards/Theorems/T_one_slot.lean": "2dae57262fd764c579adf558d674b34cf0e157e3d18040466901dfeaeafe1353",
+    "ProtectiveWithdrawal/Cards/Theorems/T_outside_count.lean": "92a3bfa8dc654d0782879a51db8761144807335fdf6cc26b17fad6d101cde689",
+    "ProtectiveWithdrawal/Cards/Theorems/T_pack_proof.lean": "840c1082761cf2265d9dd50df9c55c24b5389845a7a44ba5925f53b32dcf05c8",
+    "ProtectiveWithdrawal/Cards/Theorems/T_packed_stages.lean": "a73dc3eaf0d2f8515c8bf0dedaf1ad9782a2db2527496b0e401ef647bd1f05f5",
+    "ProtectiveWithdrawal/Cards/Theorems/T_pair_cost.lean": "527a71fbb8df49af58d1fe0b8945d29c9053b53611945506ef8edfebbe016f6e",
+    "ProtectiveWithdrawal/Cards/Theorems/T_pairing.lean": "189f55c6f3121cea2e5ce9d15376665b4e270496579f60a2a1d7e00945105cf1",
+    "ProtectiveWithdrawal/Cards/Theorems/T_parity_window.lean": "61fc9c9cae685bd1bac3f18b9b5600b36fa67a0660bb8e29771e52f1f6c8bd7f",
+    "ProtectiveWithdrawal/Cards/Theorems/T_periodic_count.lean": "db05dabbc7a0ecf6391488b9701319bcef635c0d1d98d3ecba9edb55c77e14f3",
+    "ProtectiveWithdrawal/Cards/Theorems/T_plan_count.lean": "1b5056f0504c69df744ebe0b5d0fa4fedac09e928959ba6cc0ed974a8da96489",
+    "ProtectiveWithdrawal/Cards/Theorems/T_policy_count.lean": "d9535a62ffbc53119a98a6c2c6f5d64579465754cd8823444dd7226bc15f645b",
+    "ProtectiveWithdrawal/Cards/Theorems/T_pool_blocks.lean": "5748e3e3430c6dbea0623f924d5806bc312079c5ecdc710325aa42b1bcf07386",
+    "ProtectiveWithdrawal/Cards/Theorems/T_positive_levels.lean": "2fcdb593b4e363cdfa0f91d17a4b0c0356a3a9aae88e14bf72c6d642a0970d7f",
+    "ProtectiveWithdrawal/Cards/Theorems/T_positive_trace.lean": "496e7ba4ce5b0d29a3f86b4f0180991fb239c65c1b5c99a2b962fb525d02d511",
+    "ProtectiveWithdrawal/Cards/Theorems/T_power_mean.lean": "1f3d5a04f86d7f73f684fa7b2bb91910f859070cab4332a535d4b308e8c10a0f",
+    "ProtectiveWithdrawal/Cards/Theorems/T_power_potential.lean": "439a26f726759f11610ddb28883ebc06633bd01f730fbd03f4fb39ac8b61b875",
+    "ProtectiveWithdrawal/Cards/Theorems/T_public_model.lean": "200d156682af307e71aed7eb43b363b636e23ba146e2eb15925a1209f74f8d3d",
+    "ProtectiveWithdrawal/Cards/Theorems/T_queue_sizes.lean": "695034b4d9b3f2a1f72fd6bf69495b4bf86206e0f91fc852a9149f9015eece59",
+    "ProtectiveWithdrawal/Cards/Theorems/T_quiet_boxes.lean": "31ee43efd5135104d28c0602d2aef583314d6a9060ccd331c7af4cbe3bbfe720",
+    "ProtectiveWithdrawal/Cards/Theorems/T_quiet_count.lean": "cf80c4177e21990528d25f1dd4897b6afa31681fe9cb704ae50d38fa3d11b55e",
+    "ProtectiveWithdrawal/Cards/Theorems/T_quiet_data.lean": "94da0f5977dd2266c374308c62d48908190baaca26de68c1f9b13a598fad8b05",
+    "ProtectiveWithdrawal/Cards/Theorems/T_quiet_fixed.lean": "22f56e655123be395ab19058e3f2a029bc257d5c2b61a4e5057a02ad07f67218",
+    "ProtectiveWithdrawal/Cards/Theorems/T_quiet_tail.lean": "5b445f4572ba2a8f42d1951688f0a8ae4874996fa60c64f50792a214d1cba4d7",
+    "ProtectiveWithdrawal/Cards/Theorems/T_quiet_window.lean": "de982ce9561cd2fd940edc9f3ae5150f01513f4111114ec2444e1bc722148a2d",
+    "ProtectiveWithdrawal/Cards/Theorems/T_rank_depth.lean": "e3d1997f9a68c4a9e6cd06ee1dee6d15e028a5dbd8de54e43cb55d57a93c06f5",
+    "ProtectiveWithdrawal/Cards/Theorems/T_ranks_first.lean": "908df6c5f33967ad5e516e4d3145241b3574059311a6bba4a4fc7ac1b5f280af",
+    "ProtectiveWithdrawal/Cards/Theorems/T_ranks_last.lean": "ff0938610f46e5b7a00ac35ea386d21f340dc575f56324aec05c729e06ed3869",
+    "ProtectiveWithdrawal/Cards/Theorems/T_rate_need.lean": "5fe3edbcbabda6cbc98a09add35dab93ddc24ddb59ec0113773f0f702b7af70d",
+    "ProtectiveWithdrawal/Cards/Theorems/T_real_frequency.lean": "1444c4c0c2b6b330a45c0493c6eb67c45e0f85755a85b28352e3b4a0ae08c49b",
+    "ProtectiveWithdrawal/Cards/Theorems/T_realize.lean": "ca43091f178e791a4af67fec712db5b2ece680117ddd4e91dd14b64f04514d4e",
+    "ProtectiveWithdrawal/Cards/Theorems/T_recovery.lean": "8a92e66428221e5bc310547a7fc901820ac54e91f0ae05368a60ff4537f5d924",
+    "ProtectiveWithdrawal/Cards/Theorems/T_recovery_example.lean": "f2ee7ecf398292bf8dde6e7b75278d2a2483e90dfb1f2e1b2a3e1ec393359929",
+    "ProtectiveWithdrawal/Cards/Theorems/T_reg_cost.lean": "ec570071ff02ae63ade4e3d1c065f69a66fe48762fecd92caec69617b18f8f7f",
+    "ProtectiveWithdrawal/Cards/Theorems/T_replies.lean": "2c89b941a1f601b691abf550c0c02bdace793732be30cc82f1b4454fb414a07c",
+    "ProtectiveWithdrawal/Cards/Theorems/T_roster.lean": "2b02701c314f62c68186a9161f4344deacb8a5272062b5b20220dbb49e2891e6",
+    "ProtectiveWithdrawal/Cards/Theorems/T_rotation.lean": "10dc864df16d6120e547d7e197060f5ef092889f1a7770c6838f76f623373522",
+    "ProtectiveWithdrawal/Cards/Theorems/T_second_question.lean": "d2b687d16bc9d45d251c7ad51ea6520f8c00dd12b6782bcd354fc3d8634a60bc",
+    "ProtectiveWithdrawal/Cards/Theorems/T_shift_freq.lean": "9cbb6c69672309a5b16c5aa084423a9e9fc746b5d17abdd43f06462d545dcf52",
+    "ProtectiveWithdrawal/Cards/Theorems/T_shrink.lean": "dc02585c9b01e51e6f2bcadae2b290221eb1bdaa4964b0dec12e985a2396034c",
+    "ProtectiveWithdrawal/Cards/Theorems/T_single_gaps.lean": "95155382f2027676c787629d60de1e7fe2d7ac5c43338b01c9bf41390e3698b7",
+    "ProtectiveWithdrawal/Cards/Theorems/T_single_lower.lean": "1851df54a91924ffe6a148ff3e94045934e990da8ebb46e73698d822b1c5f7e2",
+    "ProtectiveWithdrawal/Cards/Theorems/T_single_trace.lean": "da13a379c40bce3272b9aa934ad0466cef0ee12e50665935c745fd7f7e794443",
+    "ProtectiveWithdrawal/Cards/Theorems/T_small_boxes.lean": "3d35953c57e0cb900ff9e8a6a0aba39fee21c818097d3fd75a93f1eed440af97",
+    "ProtectiveWithdrawal/Cards/Theorems/T_spacing.lean": "09bb74c8d1f3fe63a2cec8db5700cbbbb95a6d9345f45e8e2e520bc88af31754",
+    "ProtectiveWithdrawal/Cards/Theorems/T_split_gaps.lean": "d868d3777cbf27aa87196e1241fefe333322b0c47a1f869b4d7adf65020f5c48",
+    "ProtectiveWithdrawal/Cards/Theorems/T_spread_load.lean": "40e71854df61b4a21aa5755a6493b54355ca97859da8b68bc35cee686dccd906",
+    "ProtectiveWithdrawal/Cards/Theorems/T_stage_eleven.lean": "5fdbf958a0bfb0b909588f3b5801312ad0dbb7f0d2dcd052875020cbf88a1123",
+    "ProtectiveWithdrawal/Cards/Theorems/T_stage_ten.lean": "e929757d55321fd7f74a1cc10f2cc50fdf9b4817f885d0d6d743c202e7c943b7",
+    "ProtectiveWithdrawal/Cards/Theorems/T_terminal.lean": "2b03133e6fd71cfe55a95b9c2eb63d23c6d4c16510dc6e37cfb744fe4434f1b1",
+    "ProtectiveWithdrawal/Cards/Theorems/T_three.lean": "ce2b0bda437c08687d1ddff682c6ba304a50ee107c501e307cf738a0cc7f6c48",
+    "ProtectiveWithdrawal/Cards/Theorems/T_three_common.lean": "7963452103f168d508e89892d7a17d8e0627e01649040df5c5cb08712bac2efe",
+    "ProtectiveWithdrawal/Cards/Theorems/T_three_low.lean": "25f4cb85b1b6507f8cbe5c04cac9c58a837eb1c4656e01e61ff5b42e156fe5dd",
+    "ProtectiveWithdrawal/Cards/Theorems/T_three_personal.lean": "1c2401c08e113dddaaf0aae94c8bb4c4e60a3ec4cbabe7863a900d8e8ffed97f",
+    "ProtectiveWithdrawal/Cards/Theorems/T_three_residues.lean": "761b200145fe69846155ff26bb5a95864556bd3cdfb551056109786690d0fc8e",
+    "ProtectiveWithdrawal/Cards/Theorems/T_threshold.lean": "9c961b424e8cfd9a1e8b1405af4c671e22fa603f4076efdc55c0f0a40825b703",
+    "ProtectiveWithdrawal/Cards/Theorems/T_tokens.lean": "4da60c994560a921becdb4f5ccb99115e37094417319a67c61488aba6e30d7a7",
+    "ProtectiveWithdrawal/Cards/Theorems/T_trace_log.lean": "d7d03c0cc90dd9fb31dc7332d2a7cea429e3ad42dfb879bb7de9b59578155679",
+    "ProtectiveWithdrawal/Cards/Theorems/T_tree_policy.lean": "44b1427ac7714709770e3cec90c80feb2dcc7bc3f2266d8c37f318a143806d7d",
+    "ProtectiveWithdrawal/Cards/Theorems/T_two_offers.lean": "c849ee846bd45056cdd36a95c4c8acae2f034ce2e9498ad39bb01470f31c6edc",
+    "ProtectiveWithdrawal/Cards/Theorems/T_unanimity.lean": "66bde0d8ca792685103159956da5bc42611dfb8ffc44a3fe909549726bd541c0",
+    "ProtectiveWithdrawal/Cards/Theorems/T_uniform_blocks.lean": "eeb68faf3020493c89812d07ca65fe1a26c42a8c619ef1c6a9fb144adc268251",
+    "ProtectiveWithdrawal/Cards/Theorems/T_uniform_trace.lean": "0f5f735eb20abf01b51e99913eee0bc14d803c9f6a1513e4e2e9722e7c2cb075",
+    "ProtectiveWithdrawal/Cards/Theorems/T_upper_invariant.lean": "f53e994128228b58d0b650b274aedac9fc327ff0c26e2dceacf0491461d6d06b",
+    "ProtectiveWithdrawal/Cards/Theorems/T_upper_lift.lean": "c01c66e3eac1dc54953e52a5bcd2cbc0990018499139d1fd9bfd37bd88557531",
+    "ProtectiveWithdrawal/Cards/Theorems/T_volunteer.lean": "f959800cbb5e45cfc1213ebed262d9e77f3b17a75c05c3fe4ca2bd8f152173f8",
+    "ProtectiveWithdrawal/Cards/Theorems/T_whole_log.lean": "3e4a3648b7689f7523b84a714a0933ed952d39903e2d29a8bd33fa4a47a969e6",
+    "ProtectiveWithdrawal/Cards/Theorems/T_whole_policy.lean": "7c2bc9df5d3ba7971aef8d9b8afe24e183098f0c1f025af2259e4c65ef36ef96",
+    "ProtectiveWithdrawal/Cards/Theorems/T_wide_a.lean": "75280a6a8d1b23c28db281f4a7f35e949bad838ea5c842b4363fd779e4329b0d",
+    "ProtectiveWithdrawal/Cards/Theorems/T_wide_b.lean": "3af8971768608599d262ea0755f15ae2e83ab57cddda1f8803b6d5a1b6c51245",
+    "ProtectiveWithdrawal/Cards/Theorems/T_wide_boxes.lean": "759584f044f4a92ea5143bd5bc31b4a75acb77dc4a3a4dcce5c5646816d8d3f8",
+    "ProtectiveWithdrawal/Cards/Theorems/T_wide_c.lean": "18efb0c0f5df88397327466a1c5379b51ffee97a0ecaaac0822ab11549c93a7b",
+    "ProtectiveWithdrawal/Cards/Theorems/T_wide_count.lean": "a2621d948205d221302fef0dffb58f7ecc23b5f5cddab92a2d0ef88e301948e4",
+    "ProtectiveWithdrawal/Cards/Theorems/T_wide_d.lean": "0168b6a9e4015a5849e611104a6101f67284d4d580280b3b80eb701ad96ef368",
+    "ProtectiveWithdrawal/Cards/Theorems/T_wide_e.lean": "a58a6c1c97b8d403bf96193e98e863938f8652c1aaf171af1d4c48feadbdc650",
+    "ProtectiveWithdrawal/Cards/Theorems/T_wide_masks.lean": "c1000fb2791acfb54e94e5e24bc19064bd7960e948466160fee3d5c6744fcc95",
+    "ProtectiveWithdrawal/Cards/Theorems/T_width.lean": "fa9beb925f4d93d623026f053a21b6eabedc20839e14c99ee9e7c03cd5061e78",
+    "ProtectiveWithdrawal/Cards/Theorems/T_window_class.lean": "d23459e18552c19f61d85a11c831bad8d8c2e13d3fdae84c5cfced100fc288fc",
+    "ProtectiveWithdrawal/Cards/Theorems/T_window_lift.lean": "4755532d4cb69ffca6b62f0080e6f62a1a9a4ff8de9fe55f10cc050424d9daad",
+    "ProtectiveWithdrawal/Cards/Theorems/T_winning_states.lean": "335aab19968d4f1d4dfb630db2744fcc8f35030c71b07ff08699878847a8c373",
+    "ProtectiveWithdrawal/Cards/Theorems/T_work.lean": "28366d3775b6e9d6c85ae79509f47ab4de02ddcc6f7f43364ff72c3fab129154",
+    "ProtectiveWithdrawal/Cards/Theorems/T_work_process.lean": "8d57b1f01cbafe1530af253173ce1b31ef22f20f3a66990f8ce79ba75455268d",
+    "ProtectiveWithdrawal.lean": "d30662922ed7097060a7e2ac61f01b2a20edeb5ab786d2de13bca5bce517e7a1",
+    "Solution.lean": "aae00a238a62e5be248000089d6d88492ce7af066744fd445f60ebbf33b805f4",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lakefile.toml": "c03eebea67131daeafe0c34d1085a4762a3e616774ad768f885999dbbc1edd90",
+    "lake-manifest.json": "d9a0a01a044eb4aa4bfbe1012a752a65d25992baac716dacdb9f41bccd8337fb",
+    "comparator.json": "730fe54a7e8aecaa21895631d7522e379afb88fc788a81f4bdfccbf93c41d814"
+  },
+  "definitions": [
+    "ProtectiveWithdrawal.Cards.PWReader",
+    "ProtectiveWithdrawal.Cards.PWStream",
+    "ProtectiveWithdrawal.Cards.PWPolicy",
+    "ProtectiveWithdrawal.Cards.PWDist",
+    "ProtectiveWithdrawal.Cards.PWAllowable",
+    "ProtectiveWithdrawal.Cards.PWLegal",
+    "ProtectiveWithdrawal.Cards.PWCausal",
+    "ProtectiveWithdrawal.Cards.PWBoundedLoads",
+    "ProtectiveWithdrawal.Cards.PWFeasible",
+    "ProtectiveWithdrawal.Cards.PWMinimum",
+    "ProtectiveWithdrawal.Cards.PWWindow",
+    "ProtectiveWithdrawal.Cards.PWAt",
+    "ProtectiveWithdrawal.Cards.PWAuth",
+    "ProtectiveWithdrawal.Cards.PWOddGaps",
+    "ProtectiveWithdrawal.Cards.PWOutside",
+    "ProtectiveWithdrawal.Cards.PWDept",
+    "ProtectiveWithdrawal.Cards.PWPair",
+    "ProtectiveWithdrawal.Cards.PWPoolWindow",
+    "ProtectiveWithdrawal.Cards.PWPoolCount",
+    "ProtectiveWithdrawal.Cards.PWWinSet",
+    "ProtectiveWithdrawal.Cards.PWRecFeasible",
+    "ProtectiveWithdrawal.Cards.PWRecState",
+    "ProtectiveWithdrawal.Cards.PWRecStep",
+    "ProtectiveWithdrawal.Cards.PWRecSafe",
+    "ProtectiveWithdrawal.Cards.PWRecGame",
+    "ProtectiveWithdrawal.Cards.PWRegistration",
+    "ProtectiveWithdrawal.Cards.PWRegLegal",
+    "ProtectiveWithdrawal.Cards.PWRegPool",
+    "ProtectiveWithdrawal.Cards.PWRegSuccess",
+    "ProtectiveWithdrawal.Cards.PWRegPayoff",
+    "ProtectiveWithdrawal.Cards.PWRegBestResponse",
+    "ProtectiveWithdrawal.Cards.PWRegPureNash",
+    "ProtectiveWithdrawal.Cards.PWRegExpected",
+    "ProtectiveWithdrawal.Cards.PWAgreement",
+    "ProtectiveWithdrawal.Cards.PWHasAgreement",
+    "ProtectiveWithdrawal.Cards.PWRegFixedPayoff",
+    "ProtectiveWithdrawal.Cards.PWRegMixedNash",
+    "ProtectiveWithdrawal.Cards.PWNames",
+    "ProtectiveWithdrawal.Cards.PWCharge",
+    "ProtectiveWithdrawal.Cards.PWOfferSuccess",
+    "ProtectiveWithdrawal.Cards.PWMinimalList",
+    "ProtectiveWithdrawal.Cards.PWOfferMode",
+    "ProtectiveWithdrawal.Cards.PWOfferMode.whole",
+    "ProtectiveWithdrawal.Cards.PWOfferMode.individual",
+    "ProtectiveWithdrawal.Cards.PWOfferMode.single",
+    "ProtectiveWithdrawal.Cards.PWReport",
+    "ProtectiveWithdrawal.Cards.PWHides",
+    "ProtectiveWithdrawal.Cards.PWLists",
+    "ProtectiveWithdrawal.Cards.PWSize",
+    "ProtectiveWithdrawal.Cards.PWWidth",
+    "ProtectiveWithdrawal.Cards.PWLaw",
+    "ProtectiveWithdrawal.Cards.PWMechanism",
+    "ProtectiveWithdrawal.Cards.PWLawOK",
+    "ProtectiveWithdrawal.Cards.PWDiscounted",
+    "ProtectiveWithdrawal.Cards.PWUtility",
+    "ProtectiveWithdrawal.Cards.PWTruthful",
+    "ProtectiveWithdrawal.Cards.PWMechanismOK",
+    "ProtectiveWithdrawal.Cards.PWDelayOK",
+    "ProtectiveWithdrawal.Cards.PWDelay",
+    "ProtectiveWithdrawal.Cards.PWAbsent",
+    "ProtectiveWithdrawal.Cards.PWErases",
+    "ProtectiveWithdrawal.Cards.PWTraceOK",
+    "ProtectiveWithdrawal.Cards.PWTrace",
+    "ProtectiveWithdrawal.Cards.PWTraceCutoff",
+    "ProtectiveWithdrawal.Cards.PWActive",
+    "ProtectiveWithdrawal.Cards.PWDemand",
+    "ProtectiveWithdrawal.Cards.PWDay",
+    "ProtectiveWithdrawal.Cards.PWDay.holder",
+    "ProtectiveWithdrawal.Cards.PWDay.first",
+    "ProtectiveWithdrawal.Cards.PWDay.own",
+    "ProtectiveWithdrawal.Cards.PWDay.give",
+    "ProtectiveWithdrawal.Cards.PWDay.back",
+    "ProtectiveWithdrawal.Cards.PWDayOK",
+    "ProtectiveWithdrawal.Cards.PWSum",
+    "ProtectiveWithdrawal.Cards.PWExact",
+    "ProtectiveWithdrawal.Cards.PWCover",
+    "ProtectiveWithdrawal.Cards.PWTaskPolicy",
+    "ProtectiveWithdrawal.Cards.PWTaskCausal",
+    "ProtectiveWithdrawal.Cards.PWRefusals",
+    "ProtectiveWithdrawal.Cards.PWOffered",
+    "ProtectiveWithdrawal.Cards.PWReturned",
+    "ProtectiveWithdrawal.Cards.PWQueues",
+    "ProtectiveWithdrawal.Cards.PWPath",
+    "ProtectiveWithdrawal.Cards.PWSchedule"
+  ],
+  "targets": [
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_public_model",
+      "proof": "ProtectiveWithdrawal.Cards.C_public_model",
+      "claim": "claim-01",
+      "passage": "§2–2.1",
+      "challenge_line": 313,
+      "solution_line": 10
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_even",
+      "proof": "ProtectiveWithdrawal.Cards.C_even",
+      "claim": "claim-01",
+      "passage": "§2–2.1",
+      "challenge_line": 344,
+      "solution_line": 41
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.recurring_relief",
+      "proof": "ProtectiveWithdrawal.Cards.C_eligibility",
+      "claim": "claim-02",
+      "passage": "Theorem 3.1",
+      "challenge_line": 357,
+      "solution_line": 54
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_gap_window",
+      "proof": "ProtectiveWithdrawal.Cards.C_gap_window",
+      "claim": "claim-02",
+      "passage": "Theorem 3.1",
+      "challenge_line": 366,
+      "solution_line": 63
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_fifteen",
+      "proof": "ProtectiveWithdrawal.Cards.C_fifteen",
+      "claim": "claim-03",
+      "passage": "§3.1",
+      "challenge_line": 378,
+      "solution_line": 75
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_exchange",
+      "proof": "ProtectiveWithdrawal.Cards.C_exchange",
+      "claim": "claim-03",
+      "passage": "§3.1",
+      "challenge_line": 411,
+      "solution_line": 108
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_both_rules",
+      "proof": "ProtectiveWithdrawal.Cards.C_both_rules",
+      "claim": "claim-03",
+      "passage": "§3.1",
+      "challenge_line": 426,
+      "solution_line": 123
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_recovery",
+      "proof": "ProtectiveWithdrawal.Cards.C_recovery",
+      "claim": "claim-04",
+      "passage": "§3.3 / A.3",
+      "challenge_line": 440,
+      "solution_line": 137
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_terminal",
+      "proof": "ProtectiveWithdrawal.Cards.C_terminal",
+      "claim": "claim-04",
+      "passage": "§3.3 / A.3",
+      "challenge_line": 445,
+      "solution_line": 142
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_all_replies",
+      "proof": "ProtectiveWithdrawal.Cards.C_all_replies",
+      "claim": "claim-04",
+      "passage": "§3.3 / A.3",
+      "challenge_line": 462,
+      "solution_line": 159
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_quiet_fixed",
+      "proof": "ProtectiveWithdrawal.Cards.C_quiet_fixed",
+      "claim": "claim-04",
+      "passage": "§3.3 / A.3",
+      "challenge_line": 470,
+      "solution_line": 167
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_quiet_count",
+      "proof": "ProtectiveWithdrawal.Cards.C_quiet_count",
+      "claim": "claim-04",
+      "passage": "§3.3 / A.3",
+      "challenge_line": 476,
+      "solution_line": 173
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_stage_eleven",
+      "proof": "ProtectiveWithdrawal.Cards.C_stage_eleven",
+      "claim": "claim-04",
+      "passage": "§3.3 / A.3",
+      "challenge_line": 482,
+      "solution_line": 179
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_stage_ten",
+      "proof": "ProtectiveWithdrawal.Cards.C_stage_ten",
+      "claim": "claim-04",
+      "passage": "§3.3 / A.3",
+      "challenge_line": 491,
+      "solution_line": 188
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_winning_states",
+      "proof": "ProtectiveWithdrawal.Cards.C_winning_states",
+      "claim": "claim-04",
+      "passage": "§3.3 / A.3",
+      "challenge_line": 500,
+      "solution_line": 197
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_real_frequency",
+      "proof": "ProtectiveWithdrawal.Cards.C_real_frequency",
+      "claim": "claim-04",
+      "passage": "§3.3 / A.3",
+      "challenge_line": 516,
+      "solution_line": 213
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_recovery_example",
+      "proof": "ProtectiveWithdrawal.Cards.C_recovery_example",
+      "claim": "claim-04",
+      "passage": "§3.3 / A.3",
+      "challenge_line": 527,
+      "solution_line": 224
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_departments",
+      "proof": "ProtectiveWithdrawal.Cards.C_departments",
+      "claim": "claim-05",
+      "passage": "A.1",
+      "challenge_line": 558,
+      "solution_line": 255
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_affordable",
+      "proof": "ProtectiveWithdrawal.Cards.C_affordable",
+      "claim": "claim-06",
+      "passage": "A.2",
+      "challenge_line": 569,
+      "solution_line": 266
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_minimal_pool",
+      "proof": "ProtectiveWithdrawal.Cards.C_minimal_pool",
+      "claim": "claim-06",
+      "passage": "A.2",
+      "challenge_line": 581,
+      "solution_line": 278
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_three_residues",
+      "proof": "ProtectiveWithdrawal.Cards.C_three_residues",
+      "claim": "claim-06",
+      "passage": "A.2",
+      "challenge_line": 592,
+      "solution_line": 289
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_any_pairs",
+      "proof": "ProtectiveWithdrawal.Cards.C_any_pairs",
+      "claim": "claim-06",
+      "passage": "A.2",
+      "challenge_line": 601,
+      "solution_line": 298
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_commitment",
+      "proof": "ProtectiveWithdrawal.Cards.C_commitment",
+      "claim": "claim-07",
+      "passage": "Theorem 4.1",
+      "challenge_line": 614,
+      "solution_line": 311
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_volunteer",
+      "proof": "ProtectiveWithdrawal.Cards.C_volunteer",
+      "claim": "claim-07",
+      "passage": "Theorem 4.1",
+      "challenge_line": 629,
+      "solution_line": 326
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_negotiation",
+      "proof": "ProtectiveWithdrawal.Cards.C_negotiation",
+      "claim": "claim-07",
+      "passage": "Theorem 4.1",
+      "challenge_line": 637,
+      "solution_line": 334
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_delay",
+      "proof": "ProtectiveWithdrawal.Cards.C_delay",
+      "claim": "claim-08",
+      "passage": "Theorem C.1",
+      "challenge_line": 662,
+      "solution_line": 359
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_offer_examples",
+      "proof": "ProtectiveWithdrawal.Cards.C_offer_examples",
+      "claim": "claim-08",
+      "passage": "Theorem C.1",
+      "challenge_line": 681,
+      "solution_line": 378
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_harmonic",
+      "proof": "ProtectiveWithdrawal.Cards.C_harmonic",
+      "claim": "claim-08",
+      "passage": "Theorem C.1",
+      "challenge_line": 692,
+      "solution_line": 389
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_indifference",
+      "proof": "ProtectiveWithdrawal.Cards.C_indifference",
+      "claim": "claim-08",
+      "passage": "Theorem C.1",
+      "challenge_line": 701,
+      "solution_line": 398
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_finite_tree",
+      "proof": "ProtectiveWithdrawal.Cards.C_finite_tree",
+      "claim": "claim-08",
+      "passage": "Theorem C.1",
+      "challenge_line": 724,
+      "solution_line": 421
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_erasure",
+      "proof": "ProtectiveWithdrawal.Cards.C_erasure",
+      "claim": "claim-09",
+      "passage": "Theorem D.1",
+      "challenge_line": 740,
+      "solution_line": 437
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_exact_names",
+      "proof": "ProtectiveWithdrawal.Cards.C_exact_names",
+      "claim": "claim-09",
+      "passage": "Theorem D.1",
+      "challenge_line": 758,
+      "solution_line": 455
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_single_lower",
+      "proof": "ProtectiveWithdrawal.Cards.C_single_lower",
+      "claim": "claim-09",
+      "passage": "Theorem D.1",
+      "challenge_line": 767,
+      "solution_line": 464
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_second_question",
+      "proof": "ProtectiveWithdrawal.Cards.C_second_question",
+      "claim": "claim-10",
+      "passage": "§6.1",
+      "challenge_line": 781,
+      "solution_line": 478
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_work",
+      "proof": "ProtectiveWithdrawal.Cards.C_work",
+      "claim": "claim-10",
+      "passage": "§6.1",
+      "challenge_line": 805,
+      "solution_line": 502
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_work_process",
+      "proof": "ProtectiveWithdrawal.Cards.C_work_process",
+      "claim": "claim-10",
+      "passage": "§6.1",
+      "challenge_line": 826,
+      "solution_line": 523
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_followup",
+      "proof": "ProtectiveWithdrawal.Cards.C_followup",
+      "claim": "claim-11",
+      "passage": "Theorem 6.1",
+      "challenge_line": 849,
+      "solution_line": 547
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_three",
+      "proof": "ProtectiveWithdrawal.Cards.C_three",
+      "claim": "claim-11",
+      "passage": "Theorem 6.1",
+      "challenge_line": 858,
+      "solution_line": 556
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_five",
+      "proof": "ProtectiveWithdrawal.Cards.C_five",
+      "claim": "claim-11",
+      "passage": "Theorem 6.1",
+      "challenge_line": 863,
+      "solution_line": 561
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_one_slot",
+      "proof": "ProtectiveWithdrawal.Cards.C_one_slot",
+      "claim": "claim-11",
+      "passage": "Theorem 6.1",
+      "challenge_line": 874,
+      "solution_line": 572
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_uniform_blocks",
+      "proof": "ProtectiveWithdrawal.Cards.C_uniform_blocks",
+      "claim": "claim-11",
+      "passage": "Theorem 6.1",
+      "challenge_line": 883,
+      "solution_line": 581
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_general_deadline",
+      "proof": "ProtectiveWithdrawal.Cards.C_general_deadline",
+      "claim": "claim-11",
+      "passage": "Theorem 6.1",
+      "challenge_line": 899,
+      "solution_line": 597
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_three_low",
+      "proof": "ProtectiveWithdrawal.Cards.C_three_low",
+      "claim": "claim-11",
+      "passage": "Theorem 6.1",
+      "challenge_line": 909,
+      "solution_line": 607
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_queue_sizes",
+      "proof": "ProtectiveWithdrawal.Cards.C_queue_sizes",
+      "claim": "claim-11",
+      "passage": "Theorem 6.1",
+      "challenge_line": 919,
+      "solution_line": 617
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_five_backlog",
+      "proof": "ProtectiveWithdrawal.Cards.C_five_backlog",
+      "claim": "claim-11",
+      "passage": "Theorem 6.1",
+      "challenge_line": 930,
+      "solution_line": 629
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_fifo",
+      "proof": "ProtectiveWithdrawal.Cards.C_fifo",
+      "claim": "claim-11",
+      "passage": "Theorem 6.1",
+      "challenge_line": 955,
+      "solution_line": 654
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_realize",
+      "proof": "ProtectiveWithdrawal.Cards.C_realize",
+      "claim": "claim-11",
+      "passage": "Theorem 6.1",
+      "challenge_line": 966,
+      "solution_line": 665
+    },
+    {
+      "name": "ProtectiveWithdrawal.Cards.paper_handover_example",
+      "proof": "ProtectiveWithdrawal.Cards.C_handover_example",
+      "claim": "claim-11",
+      "passage": "Theorem 6.1",
+      "challenge_line": 974,
+      "solution_line": 673
+    }
+  ],
+  "proofs": {
+    "ProtectiveWithdrawal.Cards.C_affordable": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_block_weight",
+        "ProtectiveWithdrawal.Cards.C_eligibility",
+        "ProtectiveWithdrawal.Cards.C_odd_pool",
+        "ProtectiveWithdrawal.Cards.C_outside_count",
+        "ProtectiveWithdrawal.Cards.C_single_gaps",
+        "ProtectiveWithdrawal.Cards.C_split_gaps"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_all_replies": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_pack_proof",
+        "ProtectiveWithdrawal.Cards.C_replies"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_any_pairs": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_affordable",
+        "ProtectiveWithdrawal.Cards.C_outside_count"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_arena": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_pack_proof"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_band_log": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_bands",
+        "ProtectiveWithdrawal.Cards.C_disc_mass",
+        "ProtectiveWithdrawal.Cards.C_shrink"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_bands": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_coherence",
+        "ProtectiveWithdrawal.Cards.C_plan_count"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_barrier": {
+      "uses": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_best_response": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_block_policy": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_block_staff",
+        "ProtectiveWithdrawal.Cards.C_pairing",
+        "ProtectiveWithdrawal.Cards.C_spacing"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_block_queue": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_block_staff": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_day_layout",
+        "ProtectiveWithdrawal.Cards.C_shift_freq",
+        "ProtectiveWithdrawal.Cards.C_tokens"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_block_weight": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_both_rules": {
+      "uses": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_box_count": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_charge_tree": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_power_mean",
+        "ProtectiveWithdrawal.Cards.C_power_potential"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_checked_corners": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_level_order",
+        "ProtectiveWithdrawal.Cards.C_negative_rows",
+        "ProtectiveWithdrawal.Cards.C_negative_sound",
+        "ProtectiveWithdrawal.Cards.C_positive_levels"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_coherence": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_cut_window"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_commitment": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_lottery",
+        "ProtectiveWithdrawal.Cards.C_mixed_zero",
+        "ProtectiveWithdrawal.Cards.C_unanimity"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_count_from_corners": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_packed_stages",
+        "ProtectiveWithdrawal.Cards.C_terminal"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_cut_window": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_parity_window"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_cycle_count": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_periodic_count"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_day_layout": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_day_sum": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_frequency"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_delay": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_band_log",
+        "ProtectiveWithdrawal.Cards.C_tree_policy",
+        "ProtectiveWithdrawal.Cards.C_two_offers",
+        "ProtectiveWithdrawal.Cards.C_whole_log",
+        "ProtectiveWithdrawal.Cards.C_whole_policy"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_departments": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_eligibility",
+        "ProtectiveWithdrawal.Cards.C_odd_pool",
+        "ProtectiveWithdrawal.Cards.C_outside_count",
+        "ProtectiveWithdrawal.Cards.C_three_residues"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_depth_barrier": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_rank_depth",
+        "ProtectiveWithdrawal.Cards.C_ranks_first",
+        "ProtectiveWithdrawal.Cards.C_ranks_last",
+        "ProtectiveWithdrawal.Cards.C_replies"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_disc_mass": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_discount_policy": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_disc_mass",
+        "ProtectiveWithdrawal.Cards.C_offer_tools"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_drop": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_disc_mass"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_eligibility": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_greedy_count",
+        "ProtectiveWithdrawal.Cards.C_policy_count",
+        "ProtectiveWithdrawal.Cards.C_quiet_tail",
+        "ProtectiveWithdrawal.Cards.C_quiet_window",
+        "ProtectiveWithdrawal.Cards.C_spread_load",
+        "ProtectiveWithdrawal.Cards.C_window_lift"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_erasure": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_band_log",
+        "ProtectiveWithdrawal.Cards.C_exact_trace",
+        "ProtectiveWithdrawal.Cards.C_positive_trace",
+        "ProtectiveWithdrawal.Cards.C_single_trace",
+        "ProtectiveWithdrawal.Cards.C_trace_log"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_even": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_best_response"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_exact_blocks": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_realize"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_exact_names": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_offer_tools",
+        "ProtectiveWithdrawal.Cards.C_outside_count",
+        "ProtectiveWithdrawal.Cards.C_uniform_trace",
+        "ProtectiveWithdrawal.Cards.C_width"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_exact_score": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_coherence",
+        "ProtectiveWithdrawal.Cards.C_plan_count"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_exact_trace": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_exact_score",
+        "ProtectiveWithdrawal.Cards.C_offer_tools"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_exchange": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_eligibility",
+        "ProtectiveWithdrawal.Cards.C_odd_pool",
+        "ProtectiveWithdrawal.Cards.C_window_class"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_fifo": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_fifteen": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_affordable",
+        "ProtectiveWithdrawal.Cards.C_departments",
+        "ProtectiveWithdrawal.Cards.C_eligibility",
+        "ProtectiveWithdrawal.Cards.C_minimal_pool"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_finite_tree": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_charge_tree",
+        "ProtectiveWithdrawal.Cards.C_disc_mass",
+        "ProtectiveWithdrawal.Cards.C_offer_tools",
+        "ProtectiveWithdrawal.Cards.C_width"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_five": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_block_policy",
+        "ProtectiveWithdrawal.Cards.C_block_queue",
+        "ProtectiveWithdrawal.Cards.C_exact_blocks",
+        "ProtectiveWithdrawal.Cards.C_low_dates",
+        "ProtectiveWithdrawal.Cards.C_rate_need",
+        "ProtectiveWithdrawal.Cards.C_shift_freq",
+        "ProtectiveWithdrawal.Cards.C_spacing"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_five_backlog": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_block_policy",
+        "ProtectiveWithdrawal.Cards.C_block_queue",
+        "ProtectiveWithdrawal.Cards.C_low_dates",
+        "ProtectiveWithdrawal.Cards.C_queue_sizes",
+        "ProtectiveWithdrawal.Cards.C_shift_freq",
+        "ProtectiveWithdrawal.Cards.C_spacing"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_followup": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_eligibility",
+        "ProtectiveWithdrawal.Cards.C_general_deadline",
+        "ProtectiveWithdrawal.Cards.C_rate_need",
+        "ProtectiveWithdrawal.Cards.C_three"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_frequency": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_gap_window": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_general_deadline": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_uniform_blocks"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_greedy_count": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_group_trace": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_bands",
+        "ProtectiveWithdrawal.Cards.C_disc_mass",
+        "ProtectiveWithdrawal.Cards.C_drop",
+        "ProtectiveWithdrawal.Cards.C_shrink"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_handover_example": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_harmonic": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_bands",
+        "ProtectiveWithdrawal.Cards.C_disc_mass"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_indifference": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_disc_mass",
+        "ProtectiveWithdrawal.Cards.C_offer_tools"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_interval": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_level_order": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_pack_proof",
+        "ProtectiveWithdrawal.Cards.C_packed_stages",
+        "ProtectiveWithdrawal.Cards.C_terminal"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_list_count": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_width"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_lottery": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_reg_cost"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_low_dates": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_lower_bridge": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_minimal_pool": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_eligibility",
+        "ProtectiveWithdrawal.Cards.C_outside_count",
+        "ProtectiveWithdrawal.Cards.C_pair_cost",
+        "ProtectiveWithdrawal.Cards.C_window_class"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_mixed_zero": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_negative_rows": {
+      "uses": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_negative_sound": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_level_order",
+        "ProtectiveWithdrawal.Cards.C_rank_depth",
+        "ProtectiveWithdrawal.Cards.C_ranks_first",
+        "ProtectiveWithdrawal.Cards.C_ranks_last",
+        "ProtectiveWithdrawal.Cards.C_replies"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_negotiation": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_fifteen",
+        "ProtectiveWithdrawal.Cards.C_lottery",
+        "ProtectiveWithdrawal.Cards.C_mixed_zero",
+        "ProtectiveWithdrawal.Cards.C_reg_cost"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_odd_pool": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_offer_examples": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_bands",
+        "ProtectiveWithdrawal.Cards.C_offer_tools",
+        "ProtectiveWithdrawal.Cards.C_two_offers",
+        "ProtectiveWithdrawal.Cards.C_whole_policy",
+        "ProtectiveWithdrawal.Cards.C_width"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_offer_tools": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_eligibility",
+        "ProtectiveWithdrawal.Cards.C_minimal_pool",
+        "ProtectiveWithdrawal.Cards.C_outside_count"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_oldest": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_one_slot": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_shift_freq"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_outside_count": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_pack_proof": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_packed_stages": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_pack_proof",
+        "ProtectiveWithdrawal.Cards.C_terminal"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_pair_cost": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_pairing": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_parity_window": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_periodic_count": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_plan_count": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_policy_count": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_cycle_count"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_pool_blocks": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_positive_levels": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_replies"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_positive_trace": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_list_count",
+        "ProtectiveWithdrawal.Cards.C_offer_tools",
+        "ProtectiveWithdrawal.Cards.C_uniform_trace"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_power_mean": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_power_potential": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_public_model": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_interval",
+        "ProtectiveWithdrawal.Cards.C_roster",
+        "ProtectiveWithdrawal.Cards.C_rotation"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_queue_sizes": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_quiet_boxes": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_quiet_count": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_box_count",
+        "ProtectiveWithdrawal.Cards.C_quiet_boxes",
+        "ProtectiveWithdrawal.Cards.C_quiet_data"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_quiet_data": {
+      "uses": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_quiet_fixed": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_quiet_boxes"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_quiet_tail": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_quiet_window": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_rank_depth": {
+      "uses": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_ranks_first": {
+      "uses": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_ranks_last": {
+      "uses": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_rate_need": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_day_sum"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_real_frequency": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_realize": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_recovery": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_arena",
+        "ProtectiveWithdrawal.Cards.C_barrier",
+        "ProtectiveWithdrawal.Cards.C_lower_bridge",
+        "ProtectiveWithdrawal.Cards.C_ranks_first",
+        "ProtectiveWithdrawal.Cards.C_ranks_last",
+        "ProtectiveWithdrawal.Cards.C_replies",
+        "ProtectiveWithdrawal.Cards.C_threshold",
+        "ProtectiveWithdrawal.Cards.C_upper_lift"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_recovery_example": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_reg_cost": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_departments",
+        "ProtectiveWithdrawal.Cards.C_minimal_pool",
+        "ProtectiveWithdrawal.Cards.C_outside_count"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_replies": {
+      "uses": [],
+      "axioms": [
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_roster": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_best_response"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_rotation": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_second_question": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_day_sum",
+        "ProtectiveWithdrawal.Cards.C_shift_freq"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_shift_freq": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_eligibility",
+        "ProtectiveWithdrawal.Cards.C_frequency",
+        "ProtectiveWithdrawal.Cards.C_window_lift"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_shrink": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_disc_mass"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_single_gaps": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_single_lower": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_band_log",
+        "ProtectiveWithdrawal.Cards.C_erasure",
+        "ProtectiveWithdrawal.Cards.C_group_trace"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_single_trace": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_list_count",
+        "ProtectiveWithdrawal.Cards.C_offer_tools",
+        "ProtectiveWithdrawal.Cards.C_uniform_trace"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_small_boxes": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_box_count"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_spacing": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_split_gaps": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_spread_load": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_interval"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_stage_eleven": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_checked_corners",
+        "ProtectiveWithdrawal.Cards.C_count_from_corners",
+        "ProtectiveWithdrawal.Cards.C_small_boxes"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_stage_ten": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_checked_corners",
+        "ProtectiveWithdrawal.Cards.C_count_from_corners",
+        "ProtectiveWithdrawal.Cards.C_wide_boxes"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_terminal": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_depth_barrier",
+        "ProtectiveWithdrawal.Cards.C_pack_proof"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_three": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_low_dates",
+        "ProtectiveWithdrawal.Cards.C_oldest",
+        "ProtectiveWithdrawal.Cards.C_realize",
+        "ProtectiveWithdrawal.Cards.C_shift_freq",
+        "ProtectiveWithdrawal.Cards.C_three_common",
+        "ProtectiveWithdrawal.Cards.C_three_personal"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_three_common": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_oldest"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_three_low": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_shift_freq"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_three_personal": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_oldest",
+        "ProtectiveWithdrawal.Cards.C_shift_freq",
+        "ProtectiveWithdrawal.Cards.C_spacing"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_three_residues": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_threshold": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_tokens": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_trace_log": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_group_trace"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_tree_policy": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_charge_tree",
+        "ProtectiveWithdrawal.Cards.C_discount_policy",
+        "ProtectiveWithdrawal.Cards.C_offer_tools",
+        "ProtectiveWithdrawal.Cards.C_width"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_two_offers": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_discount_policy",
+        "ProtectiveWithdrawal.Cards.C_offer_tools"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_unanimity": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_reg_cost"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_uniform_blocks": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_block_policy",
+        "ProtectiveWithdrawal.Cards.C_block_queue",
+        "ProtectiveWithdrawal.Cards.C_low_dates",
+        "ProtectiveWithdrawal.Cards.C_realize",
+        "ProtectiveWithdrawal.Cards.C_shift_freq"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_uniform_trace": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_offer_tools"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_upper_invariant": {
+      "uses": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_upper_lift": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_outside_count",
+        "ProtectiveWithdrawal.Cards.C_upper_invariant"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_volunteer": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_departments",
+        "ProtectiveWithdrawal.Cards.C_reg_cost"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_whole_log": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_whole_policy": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_discount_policy",
+        "ProtectiveWithdrawal.Cards.C_offer_tools"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_wide_a": {
+      "uses": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_wide_b": {
+      "uses": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_wide_boxes": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_wide_a",
+        "ProtectiveWithdrawal.Cards.C_wide_b",
+        "ProtectiveWithdrawal.Cards.C_wide_c",
+        "ProtectiveWithdrawal.Cards.C_wide_count",
+        "ProtectiveWithdrawal.Cards.C_wide_d",
+        "ProtectiveWithdrawal.Cards.C_wide_e",
+        "ProtectiveWithdrawal.Cards.C_wide_masks"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_wide_c": {
+      "uses": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_wide_count": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_wide_d": {
+      "uses": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_wide_e": {
+      "uses": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_wide_masks": {
+      "uses": [],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_width": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_coherence",
+        "ProtectiveWithdrawal.Cards.C_plan_count"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_window_class": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_odd_pool",
+        "ProtectiveWithdrawal.Cards.C_pool_blocks",
+        "ProtectiveWithdrawal.Cards.C_three_residues"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_window_lift": {
+      "uses": [
+        "ProtectiveWithdrawal.Cards.C_rotation"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_winning_states": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_work": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "ProtectiveWithdrawal.Cards.C_work_process": {
+      "uses": [],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  }
+}
