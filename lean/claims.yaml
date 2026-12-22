@@ -14,7 +14,21 @@ claims:
       - 146
     kind: "Model"
     related_passages: []
-    informal_statement: "On each odd directed cycle of size 2k+1 with k positive and an allowance larger than one half, characterize the daily equilibria for any fixed offer and count breaks and covered shifts in safe rosters. For arbitrary work sequences the loads from zero equal the attained maximum over suffixes. With no requests, one sequence of offers, equilibrium rosters and corresponding loads respects a real bound B for all times and all readers if and only if 2k ≤ B. This statement does not concern the feasibility of a requested break. On a cycle of length 2k with k positive, there exists an alternating assignment that covers every check and permits no profitable unilateral deviation without an allowance."
+    informal_statement: >-
+      On an odd cycle of n = 2k+1 readers, k ≥ 1, work costs 1/2. Rest costs one if the predecessor
+      rests and zero otherwise. At most one reader is offered an allowance greater than 1/2, payable
+      only for work. A roster is a Nash equilibrium exactly when there is a holder e and precisely
+      the readers at odd clockwise distances from e rest. Every check is then covered and only e
+      works alongside a working predecessor. In any roster that covers every check, the number z of
+      breaks and the number c of workers with a working predecessor satisfy 2z+c = n. If c ≤ 2 then
+      z = k and c = 1. From zero, work adds k and rest removes up to k+1. For any work sequence, the
+      load of reader i at T is the maximum of k(T−s) − n b_i(s,T) over 0 ≤ s ≤ T, where b_i(s,T)
+      counts breaks in [s,T). Without requests a sequence of equilibria keeps every load at most B
+      forever exactly when B ≥ 2k.
+
+      For every k ≥ 1, a cycle of 2k readers admits an alternating work and rest roster with no
+      allowance. Work costs 1/2 and rest costs one when the predecessor rests and zero otherwise.
+      Every check is covered and no reader can gain by changing action alone.
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_public_model"
       - "ProtectiveWithdrawal.Cards.C_even"
@@ -77,7 +91,19 @@ claims:
         lines_v1_1:
           - 234
           - 286
-    informal_statement: "Theorem 3.1. For every permitted set of requesters a finite capacity is feasible precisely when g times the number of authorized holders is at least 2k+1 for each such reader. Whenever feasible, a minimum exists and is at most 4k(k+1). With all readers allowed to ask the minimum is at least 4k+1, and it equals 4k+1 precisely when each clockwise window of g positions meets the authorized set of every reader. Every cyclic window hits the allowed set exactly when a finite largest positive gap exists and is at most the window length. This includes the empty and singleton sets and zero-length windows."
+    informal_statement: >-
+      Theorem 3.1. Let n = 2k+1 with k ≥ 1. Each authorized set A_i may contain only holders e for
+      which the clockwise distance from e to i is odd. Fix an integer g ≥ 3. Successive requests
+      across the group must be at least g rounds apart. For any permitted requester set R, a single
+      causal policy can honor every legal stream under one finite load bound exactly when g|A_i| ≥ n
+      for every i in R. Whenever feasible, the least bound is attained and is at most 4k(k+1). If
+      all readers may ask, every feasible bound is at least 4k+1. The minimum is 4k+1 exactly when
+      every cyclic window of g positions meets every A_i.
+
+      For any k ≥ 0 and integer g ≥ 0 on a cycle of length n = 2k+1, every cyclic window of g
+      positions meets every A_i exactly when each A_i has a largest positive gap between consecutive
+      members and that gap is at most g. The empty set has no such gap, a singleton has gap n and
+      the window condition fails at g = 0.
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_eligibility"
       - "ProtectiveWithdrawal.Cards.C_gap_window"
@@ -146,7 +172,32 @@ claims:
         lines_v1_1:
           - 280
           - 286
-    informal_statement: "All four departmental regimes, the spacing and single-request guarantees, and the 30 and 3 minimum repairs are obtained for the fifteen readers. In Figure 2, each list gives reader 1 five eligible holders. The largest gaps are six and four, respectively. The first minimum is finite but above 29 and the second is 29. When reader 1 requests a break under both exclusions, only reader 9 is eligible. When reader 1 requests every fifth round, the loads of readers 8 and 9 cannot both stay bounded."
+    informal_statement: >-
+      On the 15-cycle let U = {0,1,5,6,10,11}, V = {2,3,7,8,12,13} and O = {4,9,14}. With all
+      readers able to request and g = 5, the full pool gives each reader seven eligible holders.
+      Keeping O and either department gives four or five. All three pools have minimum capacity 29.
+      With O alone each reader has one or two choices and no reader has a finite recurring guarantee
+      even as sole requester. For reader 1 the full set is {0,3,5,7,9,11,13}. Removing U leaves
+      {3,7,9,13}, removing V leaves {0,5,9,11}, and removing both leaves 9, so 1 rests and 0 works.
+      One causal policy at capacity 29 works for every stream with at most one request and every
+      pool containing O. For O alone and g ≥ 3, finite capacity for everyone is possible exactly
+      when g ≥ 15, with minimum 29. At g = 5, restoring finite capacity for everyone requires at
+      least four additions to O. Exactly 30 sets of four work, including {0,1,2,3}. That extension
+      has odd gaps and gives each reader three or four eligible holders. The coefficient of x² in
+      (1+3x+x²)³ is 30. Restoring 29 takes at least six, attained only by adding U, V or
+      {0,3,5,8,10,13}.
+
+      On the 15-cycle with all readers allowed to ask and g = 5, S = {0,3,4,9,10,13,14} has odd
+      successive gaps and admits a finite minimum. Compare S plus {8,11} with S plus {8,5}. Both use
+      {3,8,13} from department V. Reader 1 has eligible sets {0,3,9,11,13} and {0,3,5,9,13}, with
+      largest gaps six and four. Positions 4 through 8 miss the first set. The second pool excludes
+      precisely residues 1 and 2 modulo five and meets the window test for everyone. The first
+      minimum is finite and greater than 29. The second is 29.
+
+      Under both exclusions on the 15-cycle, only holder 9 in the remaining pool {4,9,14} grants
+      reader 1 a break. Suppose 1 asks at every date 5j starting at zero. For any holder sequence
+      honoring those requests, with zero initial loads, work adding seven and rest removing up to
+      eight, X_8(5j)+X_9(5j) ≥ 10j for every j ≥ 0. No finite bound holds for both readers.
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_fifteen"
       - "ProtectiveWithdrawal.Cards.C_exchange"
@@ -245,7 +296,61 @@ claims:
         lines_v1_1:
           - 609
           - 641
-    informal_statement: "With five-round spacing and both departmental restrictions, a finite capacity for recovery R at least 8 exists exactly when R is at least 10.5. The least capacity is attained throughout that range. It equals 24.5 at R = 10.5. The quiet and full iterates decrease and are downward closed. Each contains every family satisfying the game closure conditions and containing zero. After five quiet steps, the twelfth full iterate is empty. Starting from zero, for each of the fifteen first holders exactly 252 ordered four-day continuations stay within six and end in the fifth quiet iterate. This includes all three forced holders. Starting with the full cube of loads through four, the fifth and sixth quiet iterates agree on every natural load vector. Exactly 1,918,868,854 distinct load vectors survive five quiet iterations starting from the full cube. With the load update of Appendix A.3, five quiet predecessor steps and then eleven full steps leave exactly 128,948 distinct starting states. After five quiet steps and ten full predecessor steps the cube contains exactly 30,181,884 surviving states. From any winning initial load vector, the coordinator can keep the next request date in the winning set. Every winning state lies in the cube and survives all quiet and full predecessor tests. For real recovery, bound the break counts and the allowance frequency on the edge between readers 8 and 9. The lower estimate includes the initial phase of the five-round schedule. The coordinate changes preserve the break condition. The table satisfies the prefix and endpoint bounds and gives the stated five-round trajectory at readers 8 and 9."
+    informal_statement: >-
+      For the 15 readers with both restrictions, any reader may ask and successive requests are at
+      least five rounds apart. On request dates the holder must be eligible and belong to {4,9,14}.
+      Start from zero, add seven for work and remove up to R for rest. For real R ≥ 8 a causal
+      policy can honor every legal request stream with a common finite load bound exactly when R ≥
+      10.5. For every R ≥ 10.5 the least capacity is attained and at most 24.5. It equals 24.5 at R
+      = 10.5.
+
+      In Appendix A.3, measure each load in units of 3.5 so work adds two and rest removes up to
+      three. Let X = {0,1,2,3,4}^15. Q(S) consists of states in X from which some one-round choice
+      ends in S. Every single step from X keeps all loads at most six. For Φ(S) also require that
+      each forced holder in {4,9,14} admits four further choices ending in S with every prefix
+      bounded by six. Q and Φ are monotone and Φ(S) ⊆ Q(S). The sequences Q^n(X) and Φ^j(Q^5(X))
+      decrease and are downward closed. Each iterate contains any W containing zero with W ⊆ Φ(W).
+      Yet Φ^12(Q^5(X)) is empty.
+
+      In the scaled 15-reader game of Appendix A.3, start at zero and fix any one of the 15 possible
+      first holders. Exactly 252 ordered sequences of four subsequent holders keep every load at
+      most six throughout the five rounds and end in Q^5(X), the fifth quiet iterate of X =
+      {0,1,2,3,4}^15.
+
+      With 15 integer loads, work adding two and rest removing up to three, let Q(S) select vectors
+      in X = {0,1,2,3,4}^15 with a one-round choice leading to S. Then Q^5(X) = Q^6(X) as sets of
+      nonnegative integer load vectors.
+
+      In Appendix A.3 the fifth quiet iterate Q^5(X) of X = {0,1,2,3,4}^15 has exactly 1,918,868,854
+      distinct load vectors. Each quiet step chooses one holder, adds two for work and removes up to
+      three for rest.
+
+      In the 15-reader game of Appendix A.3, Φ^11(Q^5(X)) contains exactly 128,948 states. Each Φ
+      step requires both a quiet move and a safe five-round response for each of the forced holders
+      4, 9 and 14. Loads may reach six during a response but must be at most four in its target set.
+
+      In the 15-reader game of Appendix A.3, Φ^10(Q^5(X)) contains exactly 30,181,884 states. Start
+      from X = {0,1,2,3,4}^15, take five quiet predecessor steps and then ten steps testing a quiet
+      move and a five-round response to each of 4, 9 and 14 at scaled capacity six.
+
+      Let W consist of all initial load vectors from which some causal policy can honor every legal
+      request stream on the 15-cycle with both exclusions and g = 5 while keeping scaled loads at
+      most six. Each vector may have its own policy. Then W ⊆ X = {0,1,2,3,4}^15, and W ⊆ Φ(S) ⊆
+      Q(S) whenever W ⊆ S. Thus W is contained in every Q^n(X) and every Φ^j(Q^5(X)).
+
+      On the 15-cycle take any holder sequence for T rounds with nonnegative initial loads, work
+      adding seven, rest replacing x by max(0,x−R) and each final load at most B. Let b_i count
+      breaks and N count rounds with holder 9. Then 7T ≤ (7+R)b_i+B for each i, N+b_8+b_9 = T and
+      (7+R)N ≤ (R−7)T+2B. For any integer phase s ≥ 0, if every t in [0,T) with s+t divisible by
+      five uses an eligible outsider for reader 1, then T+((s+4) mod 5) ≤ 5N+((s+T+4) mod 5).
+
+      For the 15-cycle in units of 3.5, rotations preserve the break rule and reflecting i to c−i
+      sends holder e to c+1−e. From h = (3,5,3,5,3,5,3,5,3,5,3,5,2,4,1), holder 0 gives loads at
+      most h_{i+1}, with strict inequality at i = 1. For every first label e the corresponding
+      five-round row in Section 3.3 keeps every load at most seven and leaves the load at i bounded
+      by h_{10−i} for e < 4 or h_i otherwise, with indices modulo 15. Reader 1 forces holder 9 under
+      both restrictions. The row (9,4,3,2,1) takes the pair of loads at 8 and 9 through (3,5),
+      (5,7), (7,4), (4,6), (6,3), (3,5).
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_recovery"
       - "ProtectiveWithdrawal.Cards.C_terminal"
@@ -464,7 +569,14 @@ claims:
       - 557
     kind: "Result"
     related_passages: []
-    informal_statement: "The three-point criterion and the minimum when at least one department remains. With only outsiders, no single reader retains a recurring guarantee at the prescribed spacing. A full turn between requests restores the minimum."
+    informal_statement: >-
+      On any odd cycle of size n = 2k+1 ≥ 3, a triple contains an eligible holder for every reader
+      exactly when all three cyclic gaps are odd. Now take a ≥ 2 departments, odd r ≥ 3, g = 2a+1
+      and n = rg. Department j occupies residues 2j and 2j+1 modulo g, and outsiders occupy residue
+      g−1. With minimum request gap g, any pool containing all outsiders and at least one whole
+      department attains minimum capacity 4k+1 for all readers. Outsiders alone give each reader
+      (r−1)/2 or (r+1)/2 eligible holders and fail to guarantee repeated breaks to any reader, even
+      if only that reader may ask. With minimum gap n, outsiders alone attain 4k+1 for all readers.
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_departments"
     status: "proved"
@@ -520,7 +632,44 @@ claims:
         lines_v1_1:
           - 193
           - 230
-    informal_statement: "At least r+1 additional names are necessary. At that size the odd-gap test is both necessary and sufficient. The number of successful choices is positive and given by the coefficient formula. Keeping capacity 4k+1 requires at least 2r exceptions. With exactly 2r, the pools correspond to pairs of departments 0 ≤ j ≤ h < a. There are a(a+1)/2 such pools. Each occurrence of a department contributes r names. All four departmental regimes, the spacing and single-request guarantees, and the 30 and 3 minimum repairs are obtained for the fifteen readers. For a periodic pool with residues u, v and the outside residue, in increasing order, each window of one period contains three names. In every such window the three cyclic gaps are odd exactly when u is even and v is odd. For any choice of (r+1)/2 outside names, adding the next two clockwise names after each is a minimum repair for finite capacity."
+    informal_statement: >-
+      On the 15-cycle let U = {0,1,5,6,10,11}, V = {2,3,7,8,12,13} and O = {4,9,14}. With all
+      readers able to request and g = 5, the full pool gives each reader seven eligible holders.
+      Keeping O and either department gives four or five. All three pools have minimum capacity 29.
+      With O alone each reader has one or two choices and no reader has a finite recurring guarantee
+      even as sole requester. For reader 1 the full set is {0,3,5,7,9,11,13}. Removing U leaves
+      {3,7,9,13}, removing V leaves {0,5,9,11}, and removing both leaves 9, so 1 rests and 0 works.
+      One causal policy at capacity 29 works for every stream with at most one request and every
+      pool containing O. For O alone and g ≥ 3, finite capacity for everyone is possible exactly
+      when g ≥ 15, with minimum 29. At g = 5, restoring finite capacity for everyone requires at
+      least four additions to O. Exactly 30 sets of four work, including {0,1,2,3}. That extension
+      has odd gaps and gives each reader three or four eligible holders. The coefficient of x² in
+      (1+3x+x²)³ is 30. Restoring 29 takes at least six, attained only by adding U, V or
+      {0,3,5,8,10,13}.
+
+      Let a ≥ 2, r ≥ 3 odd and n = 2k+1 = r(2a+1). Keep all r outsiders at residue 2a modulo 2a+1.
+      For requests by anyone with minimum gap 2a+1, any pool with finite capacity needs at least r+1
+      additional names. With exactly r+1 additions it works if and only if all cyclic gaps of the
+      entire pool are odd. The number of such minimum extensions is positive and equals the
+      coefficient of x^((r+1)/2) in (Σ_{t=0}^a binom(a+t,2t) x^t)^r.
+
+      Let a ≥ 2, r ≥ 3 odd and n = 2k+1 = r(2a+1). When everyone may ask and requests are at least
+      2a+1 rounds apart, a pool containing all outsiders needs at least 2r additional names to
+      attain minimum capacity 4k+1. Equality holds exactly for pools with residues 2a, 2j and 2h+1
+      modulo 2a+1, where 0 ≤ j ≤ h < a. There are a(a+1)/2 such pools. Department j supplies r
+      even-residue names and h supplies r odd-residue names, so a single department supplies all 2r
+      when j = h.
+
+      Let n = 2k+1 = r(2a+1) for a ≥ 2 and odd r ≥ 3. Keep the three residue classes u, v and 2a
+      modulo 2a+1, where 0 ≤ u < v < 2a. Every window of 2a+1 consecutive positions contains exactly
+      three retained names. Their successive gaps on the full n-cycle are all odd exactly when u is
+      even and v is odd.
+
+      Let a ≥ 2, r ≥ 3 odd and n = 2k+1 = r(2a+1). From the r outsiders of residue 2a modulo 2a+1
+      choose any (r+1)/2. Such choices exist. Keep all outsiders and add the next two clockwise
+      positions after each chosen outsider. These are r+1 distinct new names. The pool of 2r+1 has
+      odd cyclic gaps and supports finite capacity for all readers at minimum spacing 2a+1. No
+      extension of the outsiders uses fewer additions for that guarantee.
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_fifteen"
       - "ProtectiveWithdrawal.Cards.C_affordable"
@@ -658,7 +807,35 @@ claims:
         lines_v1_1:
           - 364
           - 368
-    informal_statement: "All signatures allow agreement exactly when total value covers 2r. For the stated equal values and a = r every signature is necessary, a uniform lottery strictly benefits all departments, and zero registration is the only equilibrium without commitment, including independent mixing. If both values exceed six and actions are binary, at least one volunteer is necessary and sufficient for success. The pure equilibria have exactly one volunteer. For individual choices the two numerical value pairs have the stated equilibria. A common public lottery gives both departments an expected gain of one half and leaves a strict incentive to withdraw after selection."
+    informal_statement: >-
+      Theorem 4.1. Take a ≥ 2 departments, odd r ≥ 3, n = 2k+1 = r(2a+1) and minimum request gap g =
+      2a+1. Department j occupies residues 2j and 2j+1 modulo g. The outsiders in residue g−1 remain
+      available. Each department may register any subset of its 2r members at unit cost per name.
+      Success restores capacity 4k+1 for all readers. A department receives its value only on
+      success and pays its registration cost in either outcome. In an agreement every draw of a
+      finite public lottery succeeds, signers earn nonnegative expected payoffs and each nonsigner
+      plays a best response after each draw. If every department has strictly positive value v_j for
+      success, an agreement with all signatures exists exactly when Σ_j v_j ≥ 2r. Now assume a = r
+      and every v_j = 2+ε with 0 < ε < 1/(a−1). Every agreement then requires all signatures.
+      Selecting one department uniformly to register all its members, with the others registering
+      nobody, gives each department a strictly positive expected payoff. Without commitment zero
+      registration is the unique equilibrium in pure or independent mixed strategies.
+
+      In the 15-reader model with g = 5 and target capacity 29, each of the two departments may
+      register either all six members at unit cost or none. If both value success strictly above
+      six, a profile succeeds exactly when at least one volunteers, and is a pure Nash equilibrium
+      exactly when one volunteers and the other does not.
+
+      With 15 readers, g = 5, capacity 29 and individual registrations at unit cost, success takes
+      at least six names. At six the only possible cost splits are (0,6), (3,3) and (6,0). For
+      values (3.5,3.5), zero registration is a pure equilibrium. So is the successful profile in
+      which U supplies {0,5,10} and V supplies {3,8,13}. At (4.5,2.5), success is impossible if
+      neither department spends more than its value. A department strictly prefers dropping its
+      nonempty list if its own cost exceeds its value or the other department stays within budget.
+      Zero registration is the unique pure or independent mixed equilibrium and leaves only holder 9
+      for reader 1. With both signatures, assigning all six registrations to U with probability 2/3
+      and to V otherwise always succeeds. Expected costs are four and two, expected gains are 1/2
+      each, and the selected department would strictly prefer to withdraw after the draw.
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_commitment"
       - "ProtectiveWithdrawal.Cards.C_volunteer"
@@ -770,7 +947,49 @@ claims:
         lines_v1_1:
           - 771
           - 884
-    informal_statement: "Least deadlines are attained for whole departments and under both minimality conventions for individual offers. The theorem gives the exact whole-department formula, equality with unrestricted individual offers at two departments, the uniformities of the logarithmic estimates and the limiting ratio. The fifteen-reader example gives the same sharp deadline test for both offer rules and least wait 3 at discount 9/10. Minimal lists have minimum size 2r and, for a at least 4r−2, maximum size 4r−2. When a ≥ K = 4r − 2 and b = ⌊a/K⌋, every admissible individual or single-offer deadline satisfies λ₀ H ≥ (K/v) Σ_{s=2}^b 1/s ≥ (K/v)(log b − 1), with or without minimality. For two departments, a floor of 3/4 on expected discounts forces the same payoff at full reporting and after one's own complete withdrawal. For whole offers a fair coin with both suppliers and the latest date with one supplier suffice whenever δ^H ≤ 3/4. The number of nonincreasing positive charge profiles gives a finite rounded deadline and a truthful mechanism for either list rule, with either convention about the empty profile."
+    informal_statement: >-
+      Theorem C.1. Let a ≥ 2, r ≥ 3 odd, n = r(2a+1), v = 4r, 0 < δ < 1 and λ₀ = log(1/δ), with
+      natural logarithms. A single mechanism must serve all legal reports. In the whole-department
+      model both availability and offers are all or nothing. In the individual model each department
+      may offer any subset of its available names. For each feasible report it selects a successful
+      list S and a common date T from 0 through H on every draw. Infeasible reports yield zero. With
+      S_j the names selected from department j, hiding names cannot raise its expected payoff
+      E[δ^T(v−|S_j|)] for fixed reports by the others. The least worst-case deadlines are attained
+      for whole departments and for individual offers with or without an inclusion-minimality
+      requirement. With all-or-nothing offers the least deadline is W = ⌈(Σ_{s=2}^a
+      −log(1−1/(2s)))/λ₀⌉. Let I be the least deadline with individual offers and no minimality
+      requirement. When a = 2, I = W. As a grows, λ₀ W = (1/2) log a + O_δ(1) uniformly in odd r ≥
+      3. For fixed r and δ, λ₀ I = (1−1/(2r)) log a + O_{r,δ}(1), with a common error bound for the
+      two choices of minimality. For unrestricted individual lists, I/W tends to 2−1/r.
+
+      In the truthful offer model with 0 < δ < 1, two departments and r = 3, a deadline H works for
+      whole offers exactly when 24δ^H ≤ 18. The same test holds separately for individual offers,
+      with no minimality requirement in either test. Both least deadlines are three at δ = 9/10.
+      More generally for a ≥ 2, odd r ≥ 3 and n = r(2a+1), the smallest inclusion-minimal successful
+      list has size 2r. For a ≥ 4r−2 the largest has size 4r−2.
+
+      For odd r ≥ 3 let K = 4r−2, v = 4r, a ≥ K, b = ⌊a/K⌋ and λ₀ = log(1/δ) with 0 < δ < 1. Every
+      truthful deadline H for individual offers or for at most one available name per department
+      satisfies λ₀ H ≥ (K/v) Σ_{s=2}^b 1/s ≥ (K/v)(log b−1). Both inequalities hold with or without
+      requiring inclusion-minimal lists.
+
+      For two departments, odd r ≥ 3, v = 4r and 0 < δ < 1, consider any truthful whole or
+      individual offer mechanism with deadline H, with or without list minimality. When both offer
+      all their members, the two payoffs sum to at most 3v/2. Each department gets at least as much
+      as after hiding all its names, which yields at least δ^H v. If δ^H = 3/4 or every feasible
+      report has expected discount at least 3/4, each department earns 3v/4 in expectation both when
+      everyone offers all names and when it alone withholds all its names. When δ^H ≤ 3/4, a
+      whole-offer mechanism can choose one full department by a fair coin at date zero if both
+      offer, use a sole supplier at H and make no agreement if both offers are empty. In this
+      mechanism a department earns 3v/4 in expectation at full reporting and δ^H v after withholding
+      all its names against a full offer. A sole supplier earns a strictly positive payoff.
+
+      For odd r ≥ 3 let K = 4r−2, c = K/(4r) and M be the number of nonincreasing lists of integers
+      from 1 to 2r with sum at most K, either counting or omitting the empty list. Then 1 ≤ M < ∞.
+      For a ≥ 2 and 0 < δ < 1, individual offers admit a truthful mechanism with deadline H = ⌈(c
+      log a + log M)/log(1/δ)⌉, with or without requiring inclusion-minimal successful lists. On
+      every feasible report the expected discount lies between a^(−c)/M and one. Thus H bounds the
+      least deadline from above.
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_delay"
       - "ProtectiveWithdrawal.Cards.C_offer_examples"
@@ -932,7 +1151,31 @@ claims:
         lines_v1_1:
           - 962
           - 974
-    informal_statement: "Least deadlines are attained. Their order under individual offers is uniform over tolerances in the unit interval. The sharper lower bound holds at power tolerances, with an endpoint estimate in the single-offer model. For the number M of minimal successful lists, 2 ≤ M ≤ Σ_{j=1}^K binom(2ra,j). For 0 < η ≤ 1, every H with δ^H ≤ η/M works for individual offers. The least H satisfying this sufficient condition is the ceiling of log(M/η)/log(1/δ). The band estimate, the uniform lower bound down to zero tolerance and the sharper lower bound at any fixed positive power hold with at most one offer per department."
+    informal_statement: >-
+      Theorem D.1. Take a ≥ 2, odd r ≥ 3, n = r(2a+1), v = 4r, K = 4r−2, 0 < δ < 1 and λ₀ =
+      log(1/δ). As in Theorem C.1, a single mechanism must work across reports and no department may
+      gain in expectation by hiding names. Require inclusion-minimal successful lists. For every
+      feasible report and each offered name omitted with positive probability, the joint law of list
+      and start date conditional on omission must be within total variation η of the law after
+      deleting that offer. For every η ≥ 0 the least worst-case deadlines exist and are attained
+      both for individual offers (H_η) and for at most one available name per department (S_η). As a
+      grows with r and δ fixed, uniformly for 0 ≤ η ≤ 1, H_η = Θ_{r,δ}(log a + min{a, log(1/η)}),
+      with the minimum term equal to a at η = 0. For each fixed γ > 0, λ₀ H_{a^(−γ)} ≥ ((K−1)/v + γ)
+      log a − O_{r,δ,γ}(1). In the single-offer model, uniformly for η ≥ a^(−1/v), λ₀ S_η = (K/v)
+      log a + O_{r,δ}(1).
+
+      For a ≥ 2 and odd r ≥ 3 on the r(2a+1)-cycle, let M count all inclusion-minimal successful
+      lists from the full set of departmental names. Then 2 ≤ M ≤ Σ_{j=1}^{4r−2} binom(2ra,j). For 0
+      < δ < 1 and 0 < η ≤ 1, every integer H ≥ 0 satisfying δ^H ≤ η/M allows a truthful
+      individual-offer mechanism with minimal lists and conditional erasure tolerance η. The least H
+      satisfying this sufficient condition is ⌈log(M/η)/log(1/δ)⌉.
+
+      For odd r ≥ 3 and 0 < δ < 1, put v = 4r, K = 4r−2 and λ₀ = log(1/δ). Let S_η be the least
+      truthful deadline under conditional erasure with minimal lists and at most one available name
+      per department. For a ≥ K and η ≥ 0, λ₀ S_η ≥ (K/v)(log a−log(2K)). For all sufficiently large
+      a, uniformly for 0 ≤ η ≤ 1, S_η ≥ c(log a + min{a, log(1/η)}) for some c > 0 depending only on
+      r and δ, with the minimum term a at zero. For each fixed γ > 0 and a ≥ K, λ₀ S_{a^(−γ)} ≥
+      ((K−1)/v + γ) log a − C for a constant C depending only on r, δ and γ.
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_erasure"
       - "ProtectiveWithdrawal.Cards.C_exact_names"
@@ -1037,7 +1280,31 @@ claims:
       - 455
     kind: "Result"
     related_passages: []
-    informal_statement: "At full intake k+1 without refusals, with unrestricted eligibility, g=3 and capacity 4k+1, handovers plus idle slots equal pending checks on every prefix. The number pending is at most D rounds of intake. A causal policy meets deadline four by assigning one claim per worker and checking the preceding shift’s claim on return. For a common offspring mean 0 ≤ μ < 1 and finite mean hours h, expected generation sizes are q times successive powers of μ. Total expected work is finite and equals qh/(1−μ). The two examples have the same initial cost and totals of 80 and 120 hours. For measurable nonnegative review times with one assigned parent per follow-up, a common finite mean duration and offspring mean 0 ≤ μ < 1 give the stated generation sizes in expectation and finite expected total work. The mean assumptions may be conditional on occurrence or pooled within each generation."
+    informal_statement: >-
+      Let k ≥ 1, n = 2k+1 and w = k+1. All eligible holders are available, the request gap is at
+      least three, capacity is 4k+1, refusals are excluded and each round brings w claims. Each
+      worker has two slots and a handover uses both. On any legal path meeting deadline D ≥ 1, the
+      first T rounds have wT first readings. Handovers plus idle slots equal pending checks, at most
+      wD. A causal policy with no handovers gives every worker one new reading per shift and the
+      previous shift's check whenever there is one. Under that policy every reader works in each
+      four-round window, so deadline four suffices.
+
+      Start with exactly q reviews of mass one each and no others in generation zero. In a countable
+      array of possible reviews, each occurrence has mass p between zero and one, contributes
+      expected time ph and sends total mass pμ to its children. Each child's mass is the sum sent to
+      it. For finite h ≥ 0 and 0 ≤ μ < 1, generation j has mass qμ^j. Expected work is qh initially,
+      qh/(1−μ) in total and qhμ/(1−μ) later. The triples (q,h,μ) = (30,2,1/4) and (60,1,1/2) both
+      cost 60 hours initially. Follow-ups take 20 and 60 hours respectively, putting the totals of
+      80 and 120 on opposite sides of a 100-hour budget. A hypothetical 15-hour specialist
+      requirement fits within 80 hours but exceeds a specialist’s 10 available hours.
+
+      On any probability space start with exactly q reviews and countably many labels per
+      generation. Occurrences, hours and parent assignments are measurable. Hours are nonnegative
+      and vanish for absent reviews. Each actual follow-up has one actual parent in the preceding
+      generation. Assume finite mean duration h ≥ 0 and mean number of children 0 ≤ μ < 1. Each mean
+      condition may hold per review conditional on occurrence or in aggregate within each
+      generation. Generation j then has expected size qμ^j. Expected work is finite and equals
+      qh/(1−μ), of which qh is initial and qhμ/(1−μ) is later work.
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_second_question"
       - "ProtectiveWithdrawal.Cards.C_work"
@@ -1143,7 +1410,97 @@ claims:
         lines_v1_1:
           - 645
           - 738
-    informal_statement: "For a given capacity and arrival rate, a single causal policy meets a finite common deadline exactly when the roster capacity is feasible and the rate is at most k+1−1/(2L). This also gives the formulation in terms of the minimum capacity. With three readers and refusals allowed daily, for every feasible roster capacity and each rate from zero through 3/2 there is a causal policy meeting deadline 21. For five readers with unrestricted eligibility, g=3, L=5, capacity 9 and rate 29/10, one policy achieves a common deadline of 24 and a return deadline of 19. The least positive common deadline lies between 2 and 24. Every feasible roster can be preserved at rate k+1 and deadline one when a handover costs a single slot. A block parameter depending only on k, L and B suffices whenever k or L is at least two. At each rate from zero through k+1−1/(2L), every feasible causal roster can be kept. One scheduling policy for that rate and roster meets the common deadline (4m+n+1)T and the return deadline 2T−1. With at least three workers or refusal spacing at least two, every feasible capacity supports all rates up to the threshold. For each such rate there is a policy giving both a common deadline of (4m+n+1)T and a return deadline of 2T−1 for a suitable T=2Lm. At rates from zero through one and with three readers, every feasible roster admits a causal two-slot plan completing all checks on the next day with another worker, including when a refusal is possible every day. For an initially empty queue, service before arrivals adds at most one to a uniform interval excess bound. Daily balance and block alternation give the bound 4m+n. For T=10, m=1 and n=5, the bound improves to seven if the reader never returns a check earlier in the same block as a double reading by that reader. For each rate in the block construction one policy achieves both deadlines while each ordinary queue has at most 4m+n pending checks. In the five-reader example at rate 29/10, a single policy achieves deadlines 24 and 19 with at most seven pending ordinary checks per reader. The cumulative inequalities hold exactly when arrivals and completions with the same number match in both directions, uniquely and within the deadline. The same causal policy works in either description. Given a positive deadline, a causal policy that covers all arrival intervals in both queues yields an exact schedule for that deadline. The holder and first readings are preserved and the check counts can only decrease. At three workers, the ordinary, low and double dates admit three, two and three first readings. A checks B’s return on the low date and B checks A’s on the double date. The last two dates admit five first readings and both handovers within the slot limits."
+    informal_statement: >-
+      Theorem 6.1. Let n = 2k+1 with k ≥ 1. All readers may ask for a break, with a minimum gap g ≥
+      3 across the group. Each authorized holder for i must give i a break. Loads start at zero,
+      work adds k and rest removes up to k+1. Fix capacity B and 0 ≤ λ ≤ k+1. In round t ≥ 0 exactly
+      ⌊(t+1)λ⌋ − ⌊tλ⌋ claims require a first reading. Each reading generates exactly one check. The
+      coordinator knows today's request and past refusals. Each of the k+1 workers has two slots. A
+      first reading or a check by its original reader costs one slot. A handover uses both slots of
+      a different worker in one shift. After seeing the assignments, at most one reader may return
+      one check generated by their own first readings that day. Another worker must complete a
+      returned check. The minimum gap L ≥ 1 between refusals applies to the entire group. One causal
+      policy can meet a common finite integer deadline D ≥ 1 for every legal history, completing
+      each check from round t between t+1 and t+D, exactly when a causal roster policy is feasible
+      for all readers at B and λ ≤ k+1−1/(2L). Equivalently the least feasible roster capacity must
+      exist and be at most B, with the same rate bound.
+
+      In Theorem 6.1 with three readers, g ≥ 3 and any compatible holder sets admitting a roster at
+      B for everyone, allow a refusal every round (L = 1). At each rate 0 ≤ λ ≤ 3/2 with intake
+      ⌊(t+1)λ⌋ − ⌊tλ⌋, a causal schedule with two-slot handovers meets a common deadline of 21
+      rounds.
+
+      With five readers, unrestricted eligibility, g = 3, B = 9, group refusal gap L = 5 and
+      two-slot handovers, the floor rule at λ = 29/10 gives two first readings on multiples of ten,
+      including zero, and three otherwise. A single causal policy finishes every check within 24
+      rounds of its first reading and every returned check within 19. Deadline one fails. The least
+      positive common deadline exists and lies between 2 and 24 inclusive.
+
+      Let k ≥ 1 on the (2k+1)-cycle with g ≥ 3, group refusal gap L ≥ 1 and compatible authorized
+      sets. Given any causal policy that meets all readers' requests and the capacity bound B,
+      reduce the cost of a handover to one slot. A causal schedule can keep that policy's holder
+      choices, assign each active worker one first reading every round and complete every check the
+      next round, even with refusals. This attains rate k+1.
+
+      Let n = 2k+1, k ≥ 1 and L ≥ 1, with k ≥ 2 or L ≥ 2. For each real capacity B one can choose an
+      integer m ≥ 1 with Lm > n²+(n−1)B and set T = 2Lm. The same choice works for every g ≥ 3,
+      every compatible family of holder sets, every feasible causal roster for all readers at B and
+      every rate 0 ≤ λ ≤ k+1−1/(2L). With the intake rule of Theorem 6.1, two-slot handovers and
+      group refusal gap L, each such roster and rate admit a causal schedule preserving the roster
+      on every legal play. All checks finish within (4m+n+1)T rounds and returns within 2T−1.
+
+      In Theorem 6.1 let n = 2k+1, k ≥ 1, g ≥ 3 and L ≥ 1, with k ≥ 2 or L ≥ 2. Suppose the
+      authorized sets are compatible and capacity B is feasible for all readers. At each rate 0 ≤ λ
+      ≤ k+1−1/(2L) with the prescribed floor intake, there exist an integer m ≥ 1 and a causal
+      policy with two-slot handovers. For T = 2Lm the same policy meets deadline (4m+n+1)T for all
+      checks and 2T−1 for returned checks under group refusal gap L.
+
+      For three readers, g ≥ 3, compatible holder sets and 0 ≤ λ ≤ 1 with intake ⌊(t+1)λ⌋ − ⌊tλ⌋,
+      any feasible causal roster at B for all readers can be preserved. Even with daily refusals, a
+      causal policy hands every check to a different worker on the next day. Each such handover
+      takes both slots, for ordinary and returned checks alike.
+
+      Let nonnegative integer counts satisfy q(0) = 0 and q(t+1) = max(0,q(t)−S_t)+A_t with S_t ≤ 1.
+      If arrivals exceed service opportunities by at most a fixed nonnegative integer C on every
+      interval, then q ≤ C+1. For a separate bound, divide time from zero into blocks of length T ≥
+      1. Let R_t and z_t count returns and double readings. Suppose A_t+R_t ≤ S_t+2z_t each day,
+      each block has at most m doubles and, on every interval of whole blocks, twice the doubles in
+      the interval shifted one block forward are at most the returns in the original interval plus
+      n−1, with n ≥ 1. Then q ≤ 4m+n. For T = 10, m = 1 and n = 5 this improves to seven if no
+      double reading has a return earlier in its block for that reader.
+
+      For n = 2k+1 with k ≥ 1 and L ≥ 1 and either k ≥ 2 or L ≥ 2, there exists an integer m ≥ 1
+      depending only on k, L and B with Lm > n²+(n−1)B. Put T = 2Lm. In the two-slot model of
+      Theorem 6.1 with g ≥ 3, group refusal gap L and compatible holder sets, every feasible causal
+      roster at B for all readers and each rate 0 ≤ λ ≤ k+1−1/(2L) admit the following joint
+      guarantee for intake ⌊(t+1)λ⌋ − ⌊tλ⌋. One causal policy preserves that roster on legal plays,
+      meets deadlines (4m+n+1)T overall and 2T−1 for returns, never hands over ordinary checks and
+      keeps each ordinary queue at most 4m+n. For five readers with unrestricted eligibility, g = 3,
+      B = 9, L = 5 and λ = 29/10, a single policy gives deadline 24 for all checks, deadline 19 for
+      returns and at most seven pending ordinary checks per reader, again without ordinary
+      handovers.
+
+      Let A(t) and S(t) be cumulative arrivals and completions strictly before t, from nonnegative
+      integer daily counts. For any integer D ≥ 0, S(t+1) ≤ A(t) and A(t) ≤ S(t+D) for all t exactly
+      when numbering both streams from zero matches each arrival at t to a unique completion in
+      [t+1,t+D] and each completion to a unique corresponding arrival. Applying this test to both
+      queues of each reader preserves exactly the same causal policies for every handover cost and
+      refusal mode.
+
+      Let D ≥ 1. Suppose a causal policy meets the roster and slot constraints and, for every
+      reader's ordinary and returned queues on every legal play, arrivals on each interval [a,b) are
+      at most the service reservations on [a+1,b+D). For any handover cost and refusal mode there is
+      a causal policy giving exact service within D rounds, strictly after arrival. It keeps every
+      holder and first reading and never increases any daily count of own checks, ordinary handovers
+      or returned checks.
+
+      In Figure 3 the five-reader cycle has holder 0 and workers A, B, C at 0, 2, 4. On an ordinary
+      date each reads one new claim and checks one of their own. On a low date A handles B's return
+      while B and C each read one new claim and check one of their own. On a double date A reads
+      twice, B handles A's return and C reads one new claim and checks one of their own. Each
+      handover takes both slots of its recipient. The three assignments use exactly two slots per
+      worker, with three, two and three first readings respectively, so the low and double dates
+      together admit five.
     lean_targets:
       - "ProtectiveWithdrawal.Cards.C_followup"
       - "ProtectiveWithdrawal.Cards.C_three"

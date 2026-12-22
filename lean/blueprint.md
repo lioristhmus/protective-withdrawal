@@ -4,16 +4,49 @@
 
 ## Reading the five numbered theorems
 
-The paper starts with $n=2k+1$ readers. In the roster and scheduling results, $k\ge1$ and requests are separated by at least $g\ge3$ rounds. The eligible set $A_i$ consists of possible allowance holders whose rosters give reader $i$ a break.
+The [roster model](../protective-withdrawal-v1.1.md#L114-L162) has $n=2k+1$ readers with $k\ge1$. A holder $e$ gives reader $i$ a break exactly when the clockwise distance from $e$ to $i$ is odd. The authorized set $A_i$ may be any subset of those holders. Loads start at zero. Work adds $k$ and a break removes up to $k+1$. Each policy sees the current break request before choosing a roster.
 
-- **Theorem 3.1.** For a specified set of requesters, a finite capacity exists exactly when $g\,\#A_i\ge n$ for each requester. The proof gives an attained minimum of at most $4k(k+1)$. If everyone may ask, the minimum is at least $4k+1$ whenever it exists. Equality requires, and follows from, an eligible holder in every cyclic window of length $g$ for every reader.
-- **Theorem 4.1.** For $a\ge2$ departments, odd $r\ge3$ and $n=r(2a+1)$, an agreement with all departments signing exists exactly when the sum of their positive values is at least $2r$. When $a=r$ and every value is $2+\varepsilon$ with $0<\varepsilon<1/(a-1)$, every signature is necessary. A uniform lottery gives each department a positive expected payoff. Without commitment every pure or independent mixed equilibrium gives no registration.
-- **Theorem 6.1.** With two-slot handovers and a group refusal spacing of $L\ge1$, one causal policy meets a common finite deadline exactly when the roster capacity is feasible and the nonnegative rate is at most $k+1-1/(2L)$. Both formulations, feasibility and the attained minimum, appear in the statement.
+### Recurring relief and advance commitment
 
-For the deadline results below, $0<\delta<1$, $\lambda_0=\log(1/\delta)$, $a\ge2$ and $r\ge3$ is odd. Each mechanism works across the entire report domain.
+**Theorem 3.1.** Fix an integer minimum gap $g\ge3$ between successive break requests across the group. For any set $R$ of permitted requesters, a finite capacity exists exactly when $g|A_i|\ge n$ for every $i\in R$. The least capacity is then attained and at most $4k(k+1)$. When everyone may ask, the minimum is at least $4k+1$ whenever finite. It equals $4k+1$ exactly when every cyclic window of $g$ positions meets each $A_i$.
 
-- **Theorem C.1.** The exact formula for whole departments gives $\lambda_0 H_{\mathrm{whole}}=\tfrac12\log a+O_\delta(1)$ uniformly in $r$. For individual offers the coefficient of $\log a$ is $1-1/(2r)$, with bounded error for fixed $r,\delta$, whether or not minimality is required. Without the minimality restriction the ratio of individual to whole deadlines tends to $2-1/r$.
-- **Theorem D.1.** For individual offers, the least deadline has order $\log a+\min\{a,\log(1/\eta)\}$ uniformly for $0\le\eta\le1$, with the second term defined as $a$ at zero. The sharper lower bound at $\eta=a^{-\gamma}$ and the estimate for at most one offer per department have their own quantifiers in the same statement.
+**Theorem 4.1.** The [registration game](../protective-withdrawal-v1.1.md#L346-L374) has $a\ge2$ departments, odd $r\ge3$, $g=2a+1$ and $n=rg$. Each department pays one unit per registered name even if registration fails. Success restores the minimum capacity $4k+1$ for everyone. Assume every department values success at $v_j>0$. A lottery with all signatures that succeeds on every draw and gives each signer nonnegative expected payoff exists exactly when $\sum_j v_j\ge2r$.
+
+Now suppose $a=r$ and every $v_j=2+\varepsilon$ with $0<\varepsilon<1/(a-1)$. Every successful agreement requires all signatures even when nonsigners can choose their best responses after the draw. Selecting one department uniformly to register all its members gives everyone strictly positive expected payoff. Without commitment the only pure or independent mixed equilibrium is zero registration.
+
+### Scheduling follow-up checks
+
+**Theorem 6.1.** In the [scheduling model](../protective-withdrawal-v1.1.md#L478-L498), everyone may ask for a break and successive requests are at least $g\ge3$ rounds apart. For $0\le\lambda\le k+1$, round $t$ requires exactly $\lfloor(t+1)\lambda\rfloor-\lfloor t\lambda\rfloor$ first readings. Each first reading generates one check. Each worker has two slots. A first reading and a check by its original reader each take one slot. A handover uses both slots of another worker in a single round.
+
+After the assignments, at most one first reader may return one new check. A different worker must complete it. The minimum gap $L\ge1$ between refusals applies across the whole group. One causal policy can complete every check from round $t$ in rounds $t+1$ through $t+D$, for a single finite integer $D\ge1$ on every legal history, exactly when the roster is feasible at $B$ and $\lambda\le k+1-1/(2L)$. Equivalently, the least feasible roster capacity must exist and be at most $B$, with the same rate bound.
+
+### Private availability and unused offers
+
+In the [offer model](../protective-withdrawal-v1.1.md#L392-L400), use the departments of Theorem 4.1 with $v=4r$, $0<\delta<1$ and $\lambda_0=\log(1/\delta)$. A single mechanism must work across all legal reports. On feasible reports it announces a successful list $S$ and a common start date $T$ between zero and the deadline on every draw. Infeasible reports yield zero. Hiding names cannot improve a department's expected payoff $\mathbb E[\delta^T(v-|S_j|)]$ for fixed reports by the others.
+
+**Theorem C.1.** Write $W$ and $I$ for the least worst-case deadlines for whole departments and for individual offers without a minimality restriction. Both minima are attained, as is the minimum for individual offers requiring inclusion-minimal lists. For $a=2$ we have $I=W$. In general,
+
+$$
+W=\left\lceil\frac{1}{\lambda_0}\sum_{s=2}^a-\log\left(1-\frac{1}{2s}\right)\right\rceil.
+$$
+
+As $a$ grows, $\lambda_0 W=\tfrac12\log a+O_\delta(1)$ uniformly over odd $r\ge3$. For fixed $r,\delta$, $\lambda_0 I=(1-1/(2r))\log a+O_{r,\delta}(1)$. The individual estimate also holds with inclusion-minimal lists. For unrestricted individual offers, $I/W\to2-1/r$.
+
+**Theorem D.1.** Use inclusion-minimal lists. For every feasible report and every offered name with positive probability of omission, compare the joint law of the list and date conditional on omission with the law after deleting that offer. Their [total variation distance](../protective-withdrawal-v1.1.md#L888-L914) must be at most $\eta$. For each $\eta\ge0$ the least deadline is attained both for individual offers ($H_\eta$) and when each department has at most one available name ($S_\eta$).
+
+Put $K=4r-2$. For fixed $r,\delta$ as $a$ grows, uniformly for $0\le\eta\le1$,
+
+$$
+H_\eta=\Theta_{r,\delta}\left(\log a+\min\{a,\log(1/\eta)\}\right),
+$$
+
+where the minimum term is $a$ at $\eta=0$. For each fixed $\gamma>0$,
+
+$$
+\lambda_0 H_{a^{-\gamma}}\ge\left(\frac{K-1}{v}+\gamma\right)\log a-O_{r,\delta,\gamma}(1).
+$$
+
+With [at most one available name per department](../protective-withdrawal-v1.1.md#L962-L964), $\lambda_0 S_\eta=(K/v)\log a+O_{r,\delta}(1)$ uniformly for $\eta\ge a^{-1/v}$. The proof index below links the separate lower bounds to their wider ranges of tolerance.
 
 ## Paper and proof index
 
