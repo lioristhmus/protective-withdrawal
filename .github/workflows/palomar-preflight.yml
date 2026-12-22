@@ -1,10 +1,10 @@
 name: Palomar full preflight
-run-name: Check all 48 statements at 5f36cbcc0199
+run-name: Check all 48 statements at 5c60ed96401a
 
 on:
   push:
     branches:
-      - palomar-preflight
+      - palomar-preflight-r1
 
 permissions:
   contents: read
@@ -12,12 +12,12 @@ permissions:
 jobs:
   palomar-preflight:
     if: github.event.created && github.repository == 'lioristhmus/protective-withdrawal'
-    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@d066dabad07f4926a9cc6e51c0a69424d3305af0
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@44e9b92236abf993fa0e97c7d01046bd661a8d61
     with:
       repository: lioristhmus/protective-withdrawal
-      commit: '5f36cbcc01990f2bbddf09fc65f0b98efebe5a4f'
-      pipeline_commit: 'd066dabad07f4926a9cc6e51c0a69424d3305af0'
-      request_id: pwall48dec22
+      commit: '5c60ed96401a4938688ec94e6df218f255e536e5'
+      pipeline_commit: '44e9b92236abf993fa0e97c7d01046bd661a8d61'
+      request_id: pwall48rev01
       mode: full
       execution_profile: palomar-standard-v1
       options: '{"project_path":"lean","comparator_config_path":"lean/comparator.json","formalization_metadata_path":"lean/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
