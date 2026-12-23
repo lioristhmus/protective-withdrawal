@@ -2,7 +2,9 @@
 
 *Individual agency, institutional authority and the dispute over Levent Alpöge’s Lean releases*
 
-**Lior Isthmus** · Paper version 1.1 · 21 December 2026
+**Lior Isthmus** · [ORCID](https://orcid.org/0009-0004-7908-9876) · Paper version 1.1 · 21 December 2026
+
+[Zenodo DOI 10.5281/zenodo.25473359](https://doi.org/10.5281/zenodo.25473359) · [Hexagon 2612.06372v1](https://hexagonmath.org/2612.06372v1) · [Palomar 000204 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000204&version=1)
 
 [Read the paper (PDF, 36 pages)](protective-withdrawal-v1.1.pdf) · [Markdown](protective-withdrawal-v1.1.md) · [LaTeX](protective-withdrawal-v1.1.tex) · [References](references-v1.1.json) · [Lean proofs](lean/README.md) · [Verification](VERIFICATION.md)
 
@@ -12,7 +14,7 @@ Could the mathematician who explained a proof have left the work to someone else
 
 The extended [Lean companion](lean/README.md) gives [one command](lean/README.md#reproduce-the-comparison) for a clean project build and three-kernel checking. [Start with the paper](lean/blueprint.md#paper-and-proof-index) to trace any of the 48 formal conclusions to its assumptions, proof and comparison target. The proof graph includes all 146 closed results. [Local verification record](lean/RESULTS.md) · [Statement of scope](lean/formalization.yaml) · [Claim table](paper-lean-v1.1.tsv)
 
-The paper, figures and finite-check programs are unchanged. The [archived v1.1 companion](https://doi.org/10.5281/zenodo.25473359) described on page 34 compared Theorem 3.1 with a separate specification. The enlarged comparison was prepared after that release. It has no registry endorsement.
+The paper and [Zenodo archive](https://doi.org/10.5281/zenodo.25473359) describe the original Comparator check for Theorem 3.1. The [extended Lean companion](https://github.com/lioristhmus/protective-withdrawal/releases/tag/lean-v1.1.2) compares all 48 statements in one run. On 22 December 2026, [Palomar registered the results](https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000204&version=1) after Lean, con-ron and NanoDa accepted the proofs. [Read the 48 statements](https://palomar-registry.org/render?id=PALOMAR-2026-12-22-000204&version=1) or [inspect the registered source](https://github.com/lioristhmus/protective-withdrawal/tree/5c60ed96401a4938688ec94e6df218f255e536e5/lean).
 
 ## What changed in v1.1
 
@@ -41,6 +43,8 @@ The two open questions are in §§5.2 and 6.2. Section 7 returns to the deadline
 
 ## Figures and reproduction
 
+To compile the paper, download the complete LaTeX source from [GitHub](https://github.com/lioristhmus/protective-withdrawal/releases/download/v1.1/protective-withdrawal-v1.1-hexagon.zip) or [Zenodo](https://zenodo.org/api/records/25473359/files/protective-withdrawal-v1.1-hexagon.zip/content). Both archives contain `manuscript.tex` and the three figure PDFs. The [Hexagon source download](https://hexagonmath.org/src/2612.06372v1) currently contains the TeX file alone.
+
 | Figure | Editable TikZ | Vector PDF | Markdown preview |
 | --- | --- | --- | --- |
 | 1. Eligible allowance holders | [Source](figures/allowance-cycle.tex) | [PDF](figures/allowance-cycle.pdf) | [PNG](figures/allowance-cycle.png) |
@@ -51,6 +55,6 @@ The two open questions are in §§5.2 and 6.2. Section 7 returns to the deadline
 
 ## Citation and licenses
 
-Lior Isthmus. *When Protection Requires Withdrawal*. Version 1.1, 2026. [BibTeX](citation.bib) · [CITATION.cff](CITATION.cff)
+Lior Isthmus. *When Protection Requires Withdrawal*. Version 1.1, 2026. [10.5281/zenodo.25473359](https://doi.org/10.5281/zenodo.25473359) · [BibTeX](citation.bib) · [CITATION.cff](CITATION.cff)
 
 The paper, figures and documentation use [CC BY 4.0](LICENSE-CC-BY-4.0.txt). The Lean and Python code uses [Apache 2.0](LICENSE-APACHE-2.0). See [LICENSE](LICENSE) and [lean/LICENSE](lean/LICENSE) for the terms that apply to each file.

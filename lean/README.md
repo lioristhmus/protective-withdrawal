@@ -2,7 +2,7 @@
 
 Lean companion to [Lior Isthmus, *When Protection Requires Withdrawal*, v1.1](../protective-withdrawal-v1.1.pdf)
 
-[Proof guide](blueprint.md) · [Paper passages](../paper-lean-v1.1.tsv) · [Claim index](claims.yaml) · [Verification record](RESULTS.md) · [Registry preparation](PALOMAR.md)
+[Proof guide](blueprint.md) · [Paper passages](../paper-lean-v1.1.tsv) · [Claim index](claims.yaml) · [Verification record](RESULTS.md) · [Palomar record](https://palomar-registry.org/entry?id=PALOMAR-2026-12-22-000204&version=1) · [Registration details](PALOMAR.md)
 
 ## Reproduce the comparison
 
